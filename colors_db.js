@@ -1,6 +1,6 @@
 /**
  * Chinese Traditional Colors Database (Browser Global Format)
- * Total: 384 colors grouped by 24 Solar Terms
+ * Total: 543 colors (384 from the 24 Solar Terms + 159 Wada)
  */
 
 window.hueFamilies = {
@@ -44,25 +44,7 @@ window.colorsDatabase = [
     "authorHant": "湯顯祖",
     "sentenceFromHans": "有友人怜予乏劝 为黄山白岳之游",
     "sentenceFromHant": "有友人憐予乏勸 為黃山白嶽之遊",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FFEE6F",
-      "#FFFBC7",
-      "#F7EEAD",
-      "#FEDC5E"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#DA9233",
-      "#C67915",
-      "#DDB078"
-    ],
-    "recommendedComplements": [
-      "#757CBB",
-      "#454659",
-      "#45465E",
-      "#A4ABD6"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "松花",
@@ -90,25 +72,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "酬殷明佐见赠五云裘歌",
     "sentenceFromHant": "酬殷明佐見贈五雲裘歌",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FFF799",
-      "#FEDC5E",
-      "#FFFBC7",
-      "#F7EEAD"
-    ],
-    "recommendedNeighbors": [
-      "#C67915",
-      "#DA9233",
-      "#DDB078",
-      "#E18A3B"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#757CBB",
-      "#454659",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "缃叶",
@@ -136,25 +100,7 @@ window.colorsDatabase = [
     "authorHant": "李嶠",
     "sentenceFromHans": "荷",
     "sentenceFromHant": "荷",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#ECE093",
-      "#D6BC46",
-      "#E1D279",
-      "#F2C867"
-    ],
-    "recommendedNeighbors": [
-      "#B7D332",
-      "#9EBC19",
-      "#E18A3B",
-      "#D08635"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "苍黄",
@@ -182,25 +128,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "李夫人歌",
     "sentenceFromHant": "李夫人歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#ECD452",
-      "#D6BC46",
-      "#D3A237",
-      "#D6C560"
-    ],
-    "recommendedNeighbors": [
-      "#9EBC19",
-      "#D08635",
-      "#E18A3B",
-      "#D9883D"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#757CBB",
-      "#2C2F3B",
-      "#454659"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "天缥",
@@ -228,25 +156,7 @@ window.colorsDatabase = [
     "authorHant": "吳敬梓",
     "sentenceFromHans": "腊月将之宣城留别蘧门",
     "sentenceFromHant": "臘月將之宣城留別蘧門",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#B1D5C8",
-      "#99BCAC",
-      "#A6BAB1",
-      "#80A492"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#5DA39D",
-      "#3D8E86",
-      "#B2B6B6"
-    ],
-    "recommendedComplements": [
-      "#B83570",
-      "#5C4F55",
-      "#814662",
-      "#602641"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "沧浪",
@@ -274,25 +184,7 @@ window.colorsDatabase = [
     "authorHant": "玄奘",
     "sentenceFromHans": "大唐西域记",
     "sentenceFromHant": "大唐西域記",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#99BCAC",
-      "#D5EBE1",
-      "#A6BAB1",
-      "#80A492"
-    ],
-    "recommendedNeighbors": [
-      "#B2B6B6",
-      "#A4C9CC",
-      "#509296",
-      "#6CA8AF"
-    ],
-    "recommendedComplements": [
-      "#CB5C83",
-      "#928187",
-      "#903754",
-      "#DE82A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "苍筤",
@@ -320,25 +212,7 @@ window.colorsDatabase = [
     "authorHant": "王應鬥",
     "sentenceFromHans": "题邹氏盆景四绝",
     "sentenceFromHant": "題鄒氏盆景四絕",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#A6BAB1",
-      "#80A492",
-      "#B1D5C8",
-      "#819D8E"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#5DA39D",
-      "#3D8E86",
-      "#B2B6B6"
-    ],
-    "recommendedComplements": [
-      "#B83570",
-      "#5C4F55",
-      "#814662",
-      "#602641"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "缥碧",
@@ -366,25 +240,7 @@ window.colorsDatabase = [
     "authorHant": "李煜",
     "sentenceFromHans": "子夜歌",
     "sentenceFromHant": "子夜歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#819D8E",
-      "#99BCAC",
-      "#A6BAB1",
-      "#6B7D73"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#5DA39D",
-      "#3D8E86",
-      "#698E6A"
-    ],
-    "recommendedComplements": [
-      "#CC73A0",
-      "#B95A89",
-      "#A76283",
-      "#5C4F55"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "流黄",
@@ -412,25 +268,7 @@ window.colorsDatabase = [
     "authorHant": "江淹",
     "sentenceFromHans": "别赋",
     "sentenceFromHant": "別賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#81663B",
-      "#896D47",
-      "#94784F",
-      "#7C623F"
-    ],
-    "recommendedNeighbors": [
-      "#938F4C",
-      "#A46244",
-      "#955A42",
-      "#92905D"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "栗壳",
@@ -458,25 +296,7 @@ window.colorsDatabase = [
     "authorHant": "陶安",
     "sentenceFromHans": "葆和观",
     "sentenceFromHant": "葆和觀",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#694B3C",
-      "#804C2E",
-      "#7C5B3E",
-      "#945635"
-    ],
-    "recommendedNeighbors": [
-      "#AA8534",
-      "#B3934B",
-      "#BFA670",
-      "#95302E"
-    ],
-    "recommendedComplements": [
-      "#547689",
-      "#D4E5EF",
-      "#106898",
-      "#4994C4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "龙战",
@@ -504,25 +324,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "观饮飞斩蛟龙图赞",
     "sentenceFromHant": "觀飲飛斬蛟龍圖贊",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#644D31",
-      "#81663B",
-      "#7C623F",
-      "#7C461E"
-    ],
-    "recommendedNeighbors": [
-      "#72453A",
-      "#B15A43",
-      "#662B1F",
-      "#8F3D2C"
-    ],
-    "recommendedComplements": [
-      "#1E2732",
-      "#354E6B",
-      "#88ABDA",
-      "#A3BBDB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青骊",
@@ -550,25 +352,7 @@ window.colorsDatabase = [
     "authorHant": "盧楠",
     "sentenceFromHans": "少年行二首",
     "sentenceFromHant": "少年行二首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5B3222",
-      "#68361A",
-      "#81492C",
-      "#804C2E"
-    ],
-    "recommendedNeighbors": [
-      "#95302E",
-      "#6D5C3D",
-      "#822327",
-      "#662B2F"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "海天霞",
@@ -596,25 +380,7 @@ window.colorsDatabase = [
     "authorHant": "史夢蘭",
     "sentenceFromHans": "宫词",
     "sentenceFromHant": "宮詞",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F8C6B5",
-      "#EE7959",
-      "#F29A76",
-      "#E67762"
-    ],
-    "recommendedNeighbors": [
-      "#F091A0",
-      "#DD6B7B",
-      "#DB9C5E",
-      "#F6BEC8"
-    ],
-    "recommendedComplements": [
-      "#32788A",
-      "#006D87",
-      "#87C0CA",
-      "#284852"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "缙云",
@@ -642,25 +408,7 @@ window.colorsDatabase = [
     "authorHant": "史遊",
     "sentenceFromHans": "急就篇",
     "sentenceFromHant": "急就篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#ED6D46",
-      "#EF845D",
-      "#ED6D3D",
-      "#E67762"
-    ],
-    "recommendedNeighbors": [
-      "#DA9233",
-      "#DDB078",
-      "#F091A0",
-      "#DD6B7B"
-    ],
-    "recommendedComplements": [
-      "#284852",
-      "#32788A",
-      "#006D87",
-      "#B2BFC3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "纁黄",
@@ -688,25 +436,7 @@ window.colorsDatabase = [
     "authorHant": "張問陶",
     "sentenceFromHans": "潼关",
     "sentenceFromHant": "潼關",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BA5B49",
-      "#A64036",
-      "#CB523E",
-      "#B15A43"
-    ],
-    "recommendedNeighbors": [
-      "#BD8253",
-      "#9F6027",
-      "#DC6B82",
-      "#7C5B3E"
-    ],
-    "recommendedComplements": [
-      "#13393E",
-      "#87C0CA",
-      "#5AA4AE",
-      "#6CA8AF"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "珊瑚赫",
@@ -734,25 +464,7 @@ window.colorsDatabase = [
     "authorHant": "皮日休",
     "sentenceFromHans": "春夕酒醒",
     "sentenceFromHant": "春夕酒醒",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D12920",
-      "#B93A26",
-      "#9E2A22",
-      "#D24735"
-    ],
-    "recommendedNeighbors": [
-      "#BC6E37",
-      "#7C461E",
-      "#9F6027",
-      "#E18A3B"
-    ],
-    "recommendedComplements": [
-      "#108B96",
-      "#A4C9CC",
-      "#6CA8AF",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "盈盈",
@@ -780,25 +492,7 @@ window.colorsDatabase = [
     "authorHant": "辛棄疾",
     "sentenceFromHans": "青玉案·元夕",
     "sentenceFromHant": "青玉案·元夕",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#ECB0C1",
-      "#DE82A7",
-      "#F6BEC8",
-      "#EFC4CE"
-    ],
-    "recommendedNeighbors": [
-      "#CE93BF",
-      "#DAA9A9",
-      "#E60012",
-      "#CD7372"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#B1D5C8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "水红",
@@ -826,25 +520,7 @@ window.colorsDatabase = [
     "authorHant": "曾廉",
     "sentenceFromHans": "浣溪纱·前题",
     "sentenceFromHant": "浣溪紗·前題",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EFC4CE",
-      "#E3ADB9",
-      "#DD7694",
-      "#DE82A7"
-    ],
-    "recommendedNeighbors": [
-      "#F0CFE3",
-      "#E4B8D5",
-      "#D12920",
-      "#D24735"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#88BFB8",
-      "#D5EBE1",
-      "#99BCAC"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "苏梅",
@@ -872,25 +548,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "定风波·红梅",
     "sentenceFromHant": "定風波·紅梅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DC6B82",
-      "#CB5C83",
-      "#DE82A7",
-      "#ECB0C1"
-    ],
-    "recommendedNeighbors": [
-      "#F0CFE3",
-      "#D12920",
-      "#D24735",
-      "#A64036"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#88BFB8",
-      "#D5EBE1",
-      "#99BCAC"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫茎屏风",
@@ -918,25 +576,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "池上小宴问程秀才",
     "sentenceFromHant": "池上小宴問程秀才",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#995D7F",
-      "#B95A89",
-      "#814662",
-      "#9D858F"
-    ],
-    "recommendedNeighbors": [
-      "#6B5458",
-      "#CE8892",
-      "#C35C6A",
-      "#C25160"
-    ],
-    "recommendedComplements": [
-      "#80A492",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄河琉璃",
@@ -964,25 +604,7 @@ window.colorsDatabase = [
     "authorHant": "紀坤",
     "sentenceFromHans": "渡黄河作",
     "sentenceFromHant": "渡黃河作",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#DB9B34",
-      "#DA9233",
-      "#E18A3B",
-      "#D3A237"
-    ],
-    "recommendedNeighbors": [
-      "#F29A76",
-      "#ED6D3D",
-      "#EF845D",
-      "#ED6D46"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "库金",
@@ -1010,25 +632,7 @@ window.colorsDatabase = [
     "authorHant": "張浚",
     "sentenceFromHans": "效唐人宫词",
     "sentenceFromHant": "效唐人宮詞",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D9883D",
-      "#DA9233",
-      "#DB9C5E",
-      "#D08635"
-    ],
-    "recommendedNeighbors": [
-      "#E67762",
-      "#E94829",
-      "#D6BC46",
-      "#CB523E"
-    ],
-    "recommendedComplements": [
-      "#6E9BC5",
-      "#576470",
-      "#3271AE",
-      "#AED0EE"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "缊韨",
@@ -1056,25 +660,7 @@ window.colorsDatabase = [
     "authorHant": "鄭玄",
     "sentenceFromHans": "礼记·玉藻·注",
     "sentenceFromHant": "禮記·玉藻·注",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#81492C",
-      "#945635",
-      "#954024",
-      "#804C2E"
-    ],
-    "recommendedNeighbors": [
-      "#822327",
-      "#A72126",
-      "#BE9457",
-      "#81663B"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#D4DDE1",
-      "#A2D2E2",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫瓯",
@@ -1102,25 +688,7 @@ window.colorsDatabase = [
     "authorHant": "歐陽修",
     "sentenceFromHans": "和梅公仪尝茶",
     "sentenceFromHant": "和梅公儀嘗茶",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#68361A",
-      "#9F6027",
-      "#9F5221",
-      "#804C2E"
-    ],
-    "recommendedNeighbors": [
-      "#B13B2E",
-      "#D24735",
-      "#4C1E1A",
-      "#9E2A22"
-    ],
-    "recommendedComplements": [
-      "#9AA7B1",
-      "#EAEEF1",
-      "#12507B",
-      "#06436F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "葭灰",
@@ -1148,25 +716,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "池边",
     "sentenceFromHant": "池邊",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BEA89D",
-      "#A8A19C",
-      "#D3CBC5",
-      "#BD9683"
-    ],
-    "recommendedNeighbors": [
-      "#BDB2B2",
-      "#A88787",
-      "#C4B798",
-      "#B27777"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "黄埃",
@@ -1194,25 +744,7 @@ window.colorsDatabase = [
     "authorHant": "杜牧",
     "sentenceFromHans": "过华清宫绝句三首",
     "sentenceFromHant": "過華清宮絕句三首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B49B7F",
-      "#BEA78B",
-      "#9E8368",
-      "#99806C"
-    ],
-    "recommendedNeighbors": [
-      "#A99F70",
-      "#C0AD5E",
-      "#AA9649",
-      "#BA5B49"
-    ],
-    "recommendedComplements": [
-      "#6E9BC5",
-      "#576470",
-      "#3271AE",
-      "#AED0EE"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "老僧衣",
@@ -1240,25 +772,7 @@ window.colorsDatabase = [
     "authorHant": "孫傳庭",
     "sentenceFromHans": "又菊四咏·老僧衣",
     "sentenceFromHant": "又菊四詠·老僧衣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#955A42",
-      "#945635",
-      "#984F31",
-      "#B15A43"
-    ],
-    "recommendedNeighbors": [
-      "#8B7042",
-      "#A85858",
-      "#AA8E59",
-      "#C35C5D"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#D4DDE1",
-      "#BDCBD2",
-      "#106898"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "玄天",
@@ -1286,25 +800,7 @@ window.colorsDatabase = [
     "authorHant": "劉安",
     "sentenceFromHans": "淮南子·地形训",
     "sentenceFromHant": "淮南子·地形訓",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#76555D",
-      "#7C4449",
-      "#81474C",
-      "#9E696D"
-    ],
-    "recommendedNeighbors": [
-      "#A76283",
-      "#72453A",
-      "#995D7F",
-      "#B26D5D"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "欧碧",
@@ -1332,25 +828,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "天彭牡丹谱",
     "sentenceFromHant": "天彭牡丹譜",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C0D09D",
-      "#A9BE7B",
-      "#A8B78C",
-      "#A8BF8F"
-    ],
-    "recommendedNeighbors": [
-      "#BFC096",
-      "#ECEBC2",
-      "#E0DFC6",
-      "#E0E0D0"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#422256"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "春辰",
@@ -1378,25 +856,7 @@ window.colorsDatabase = [
     "authorHant": "傅玄",
     "sentenceFromHans": "阳春赋",
     "sentenceFromHant": "陽春賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C0D09D",
-      "#A8B78C",
-      "#C0D695",
-      "#A8B092"
-    ],
-    "recommendedNeighbors": [
-      "#A9A773",
-      "#9D9D82",
-      "#BECAB7",
-      "#919177"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#615EA8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "碧山",
@@ -1424,25 +884,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "瑞鹧鸪·观潮",
     "sentenceFromHant": "瑞鷓鴣·觀潮",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6C8650",
-      "#A9BE7B",
-      "#A8B78C",
-      "#90A07D"
-    ],
-    "recommendedNeighbors": [
-      "#446A37",
-      "#5D8351",
-      "#68945C",
-      "#4F6F46"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#343041",
-      "#422256",
-      "#BBA1CB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青青",
@@ -1470,25 +912,7 @@ window.colorsDatabase = [
     "authorHant": "詩經",
     "sentenceFromHans": "郑风·子衿",
     "sentenceFromHant": "鄭風·子衿",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4E6548",
-      "#5D8351",
-      "#446A37",
-      "#68945C"
-    ],
-    "recommendedNeighbors": [
-      "#79836C",
-      "#90A07D",
-      "#779649",
-      "#45493D"
-    ],
-    "recommendedComplements": [
-      "#DCC7E1",
-      "#663D74",
-      "#6A5B6D",
-      "#D3CCD6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赤缇",
@@ -1516,25 +940,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字",
     "sentenceFromHant": "說文解字",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BA5140",
-      "#B15A43",
-      "#B26D5D",
-      "#CB523E"
-    ],
-    "recommendedNeighbors": [
-      "#906C4A",
-      "#CE8892",
-      "#B49273",
-      "#D9883D"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱草",
@@ -1562,25 +968,7 @@ window.colorsDatabase = [
     "authorHant": "葛洪",
     "sentenceFromHans": "抱朴子·金丹",
     "sentenceFromHant": "抱樸子·金丹",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B13B2E",
-      "#BA5140",
-      "#95302E",
-      "#8F3D2C"
-    ],
-    "recommendedNeighbors": [
-      "#BC6E37",
-      "#7C461E",
-      "#BD8253",
-      "#9F6027"
-    ],
-    "recommendedComplements": [
-      "#108B96",
-      "#A4C9CC",
-      "#6CA8AF",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "綪茷",
@@ -1608,25 +996,7 @@ window.colorsDatabase = [
     "authorHant": "杜預",
     "sentenceFromHans": "左传·注",
     "sentenceFromHant": "左傳·注",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B13B2E",
-      "#C12C1F",
-      "#B93A26",
-      "#A72126"
-    ],
-    "recommendedNeighbors": [
-      "#9F5221",
-      "#BC6E37",
-      "#7C461E",
-      "#9F6027"
-    ],
-    "recommendedComplements": [
-      "#108B96",
-      "#A4C9CC",
-      "#509296",
-      "#007175"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "顺圣",
@@ -1654,25 +1024,7 @@ window.colorsDatabase = [
     "authorHant": "王鏊",
     "sentenceFromHans": "重阳后五日延陵奉菊为寿 五色皆具而紫菊特奇因赋号",
     "sentenceFromHant": "重陽後五日延陵奉菊為壽 五色皆具而紫菊特奇因賦號",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8F1D22",
-      "#631216",
-      "#822327",
-      "#A72126"
-    ],
-    "recommendedNeighbors": [
-      "#984F31",
-      "#5B3222",
-      "#A73766",
-      "#81492C"
-    ],
-    "recommendedComplements": [
-      "#206864",
-      "#226B68",
-      "#5DA39D",
-      "#B2B6B6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "桃夭",
@@ -1700,25 +1052,7 @@ window.colorsDatabase = [
     "authorHant": "詩經",
     "sentenceFromHans": "周南·桃夭",
     "sentenceFromHant": "周南·桃夭",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F091A0",
-      "#ECB0C1",
-      "#EFC4CE",
-      "#DC6B82"
-    ],
-    "recommendedNeighbors": [
-      "#F3A694",
-      "#E67762",
-      "#E94829",
-      "#F8C6B5"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "杨妃",
@@ -1746,25 +1080,7 @@ window.colorsDatabase = [
     "authorHant": "王鏊",
     "sentenceFromHans": "重阳后五日延陵奉菊为寿 五色皆具而紫菊特奇因赋号",
     "sentenceFromHant": "重陽後五日延陵奉菊為壽 五色皆具而紫菊特奇因賦號",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#F6BEC8",
-      "#DD6B7B",
-      "#DC6B82",
-      "#ECB0C1"
-    ],
-    "recommendedNeighbors": [
-      "#E67762",
-      "#F3A694",
-      "#E94829",
-      "#EE7959"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "长春",
@@ -1792,25 +1108,7 @@ window.colorsDatabase = [
     "authorHant": "王安中",
     "sentenceFromHans": "长春花口号",
     "sentenceFromHant": "長春花口號",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DD6B7B",
-      "#DD7694",
-      "#E2A2AC",
-      "#F091A0"
-    ],
-    "recommendedNeighbors": [
-      "#D24735",
-      "#CB523E",
-      "#BA5140",
-      "#B93A26"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "牙绯",
@@ -1838,25 +1136,7 @@ window.colorsDatabase = [
     "authorHant": "王炎",
     "sentenceFromHans": "水调歌头·留宰生日",
     "sentenceFromHant": "水調歌頭·留宰生日",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CD7372",
-      "#C35C6A",
-      "#C25160",
-      "#B04552"
-    ],
-    "recommendedNeighbors": [
-      "#BC836B",
-      "#CB5C83",
-      "#903754",
-      "#A46244"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#226B68",
-      "#206864",
-      "#007175"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄栗留",
@@ -1884,25 +1164,7 @@ window.colorsDatabase = [
     "authorHant": "王安石",
     "sentenceFromHans": "怀舒州山水呈昌叔",
     "sentenceFromHant": "懷舒州山水呈昌叔",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FFEE6F",
-      "#FAC03D",
-      "#F2C867",
-      "#FFF799"
-    ],
-    "recommendedNeighbors": [
-      "#E3EB98",
-      "#F5B087",
-      "#F0C2A2",
-      "#C3D94E"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#A4ABD6",
-      "#1A2847"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "栀子",
@@ -1930,25 +1192,7 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "江头五咏·栀子",
     "sentenceFromHant": "江頭五詠·梔子",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FEDC5E",
-      "#F2C867",
-      "#E5A84B",
-      "#ECD452"
-    ],
-    "recommendedNeighbors": [
-      "#F5B087",
-      "#F18F60",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "黄不老",
@@ -1976,25 +1220,7 @@ window.colorsDatabase = [
     "authorHant": "子夜",
     "sentenceFromHans": "子夜歌",
     "sentenceFromHant": "子夜歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DA9233",
-      "#E5A84B",
-      "#D3A237",
-      "#BE8A2F"
-    ],
-    "recommendedNeighbors": [
-      "#EA5514",
-      "#ED6D3D",
-      "#EF845D",
-      "#F29A76"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "柘黄",
@@ -2022,25 +1248,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "秋兴",
     "sentenceFromHant": "秋興",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DA9233",
-      "#DB9B34",
-      "#E18A3B",
-      "#E5A84B"
-    ],
-    "recommendedNeighbors": [
-      "#ED6D46",
-      "#954024",
-      "#D23918",
-      "#EE7959"
-    ],
-    "recommendedComplements": [
-      "#88ABDA",
-      "#A3BBDB",
-      "#1E2732",
-      "#3C4654"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青鸾",
@@ -2068,25 +1276,7 @@ window.colorsDatabase = [
     "authorHant": "納蘭性德",
     "sentenceFromHans": "月上海棠·中元塞外",
     "sentenceFromHant": "月上海棠·中元塞外",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D929F",
-      "#7F9FAF",
-      "#66889E",
-      "#BDCBD2"
-    ],
-    "recommendedNeighbors": [
-      "#6CA8AF",
-      "#A4C9CC",
-      "#5AA4AE",
-      "#509296"
-    ],
-    "recommendedComplements": [
-      "#7C461E",
-      "#D3CBC5",
-      "#BD8253",
-      "#A8A19C"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "菘蓝",
@@ -2114,25 +1304,7 @@ window.colorsDatabase = [
     "authorHant": "宋應星",
     "sentenceFromHans": "天工开物",
     "sentenceFromHant": "天工開物",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#576470",
-      "#3C4654",
-      "#66889E",
-      "#9AA7B1"
-    ],
-    "recommendedNeighbors": [
-      "#98B6C2",
-      "#454659",
-      "#45465E",
-      "#B2BFC3"
-    ],
-    "recommendedComplements": [
-      "#E5A84B",
-      "#BFA782",
-      "#94784F",
-      "#BE9457"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青黛",
@@ -2160,25 +1332,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "上阳白发人",
     "sentenceFromHant": "上陽白髮人",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#454659",
-      "#535164",
-      "#2C2F3B",
-      "#4A4B9D"
-    ],
-    "recommendedNeighbors": [
-      "#3C4654",
-      "#6B798E",
-      "#151D29",
-      "#1E2732"
-    ],
-    "recommendedComplements": [
-      "#A9A886",
-      "#92905D",
-      "#A9A773",
-      "#E0DFC6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "绀蝶",
@@ -2206,25 +1360,7 @@ window.colorsDatabase = [
     "authorHant": "弘曆",
     "sentenceFromHans": "池上居",
     "sentenceFromHant": "池上居",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#454659",
-      "#45465E",
-      "#3C4654",
-      "#151D29"
-    ],
-    "recommendedNeighbors": [
-      "#576470",
-      "#343041",
-      "#66889E",
-      "#547689"
-    ],
-    "recommendedComplements": [
-      "#7F754C",
-      "#C0AD5E",
-      "#AA9649",
-      "#FEDC5E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "皦玉",
@@ -2252,25 +1388,7 @@ window.colorsDatabase = [
     "authorHant": "劉楨",
     "sentenceFromHans": "遂志赋",
     "sentenceFromHant": "遂志賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C9CFC1",
-      "#B3BDA9",
-      "#BECAB7",
-      "#BEC2BC"
-    ],
-    "recommendedNeighbors": [
-      "#EBEDDF",
-      "#BED2BB",
-      "#9BB496",
-      "#D5E3D4"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "吉量",
@@ -2298,25 +1416,7 @@ window.colorsDatabase = [
     "authorHant": "不詳",
     "sentenceFromHans": "山海经·海内北经",
     "sentenceFromHant": "山海經·海內北經",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E0E0D0",
-      "#E0DFC6",
-      "#BFC1A9",
-      "#C0D09D"
-    ],
-    "recommendedNeighbors": [
-      "#EEEAD9",
-      "#EBEEE8",
-      "#BFB99C",
-      "#EAE4D1"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#343041",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "韶粉",
@@ -2344,25 +1444,7 @@ window.colorsDatabase = [
     "authorHant": "陳樵",
     "sentenceFromHans": "玉雪亭",
     "sentenceFromHant": "玉雪亭",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E0DFC6",
-      "#C7C6B6",
-      "#BFC1A9",
-      "#BFC096"
-    ],
-    "recommendedNeighbors": [
-      "#C0D09D",
-      "#D8D1C5",
-      "#A9BE7B",
-      "#A8B78C"
-    ],
-    "recommendedComplements": [
-      "#4A4B9D",
-      "#45465E",
-      "#615EA8",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "霜地",
@@ -2390,25 +1472,7 @@ window.colorsDatabase = [
     "authorHant": "蘇轍",
     "sentenceFromHans": "新霜",
     "sentenceFromHant": "新霜",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E0E0D0",
-      "#BFB99C",
-      "#CAC5A0",
-      "#A9A886"
-    ],
-    "recommendedNeighbors": [
-      "#C6BEB1",
-      "#BEC2B3",
-      "#AC9F8A",
-      "#A8B092"
-    ],
-    "recommendedComplements": [
-      "#454659",
-      "#45465E",
-      "#757CBB",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "夏籥",
@@ -2436,25 +1500,7 @@ window.colorsDatabase = [
     "authorHant": "鄭玄",
     "sentenceFromHans": "仲尼燕居·注",
     "sentenceFromHant": "仲尼燕居·注",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#DDC5B8",
-      "#BD9683",
-      "#BC836B",
-      "#BEA89D"
-    ],
-    "recommendedNeighbors": [
-      "#DAA9A9",
-      "#CD7372",
-      "#B27777",
-      "#AA8E59"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "紫磨金",
@@ -2482,25 +1528,7 @@ window.colorsDatabase = [
     "authorHant": "孔融",
     "sentenceFromHans": "圣人优劣论",
     "sentenceFromHant": "聖人優劣論",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BD9683",
-      "#A46244",
-      "#D2AF9D",
-      "#B26D5D"
-    ],
-    "recommendedNeighbors": [
-      "#C6A268",
-      "#C35C5D",
-      "#A58A5F",
-      "#9E8358"
-    ],
-    "recommendedComplements": [
-      "#D4DDE1",
-      "#98B6C2",
-      "#7F9FAF",
-      "#BDCBD2"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "檀色",
@@ -2528,25 +1556,7 @@ window.colorsDatabase = [
     "authorHant": "一叢花",
     "sentenceFromHans": "高士奇",
     "sentenceFromHant": "高士奇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BA5B49",
-      "#B15A43",
-      "#9A6655",
-      "#BA5140"
-    ],
-    "recommendedNeighbors": [
-      "#C35C6A",
-      "#C25160",
-      "#9E8368",
-      "#CE8892"
-    ],
-    "recommendedComplements": [
-      "#32788A",
-      "#006D87",
-      "#87C0CA",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赭罗",
@@ -2574,25 +1584,7 @@ window.colorsDatabase = [
     "authorHant": "唐彥謙",
     "sentenceFromHans": "秋葵",
     "sentenceFromHant": "秋葵",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8F6D5F",
-      "#955A42",
-      "#B26D5D",
-      "#A46244"
-    ],
-    "recommendedNeighbors": [
-      "#7C623F",
-      "#B4884D",
-      "#A35F65",
-      "#896D47"
-    ],
-    "recommendedComplements": [
-      "#A2D2E2",
-      "#284852",
-      "#B2BFC3",
-      "#98B6C2"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄丹",
@@ -2620,25 +1612,7 @@ window.colorsDatabase = [
     "authorHant": "陳楠",
     "sentenceFromHans": "金丹诗诀",
     "sentenceFromHant": "金丹詩訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#ED6D3D",
-      "#ED6D46",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedNeighbors": [
-      "#DB9B34",
-      "#C8161D",
-      "#AB1D22",
-      "#A72126"
-    ],
-    "recommendedComplements": [
-      "#D4DDE1",
-      "#98B6C2",
-      "#7F9FAF",
-      "#BDCBD2"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "洛神珠",
@@ -2666,25 +1640,7 @@ window.colorsDatabase = [
     "authorHant": "鄭樵",
     "sentenceFromHans": "通志二十略·草类",
     "sentenceFromHant": "通志二十略·草類",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E94829",
-      "#C12C1F",
-      "#B93A26",
-      "#EA5514"
-    ],
-    "recommendedNeighbors": [
-      "#B81A35",
-      "#D08635",
-      "#DB9C5E",
-      "#DD6B7B"
-    ],
-    "recommendedComplements": [
-      "#32788A",
-      "#006D87",
-      "#87C0CA",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "丹雘",
@@ -2712,25 +1668,7 @@ window.colorsDatabase = [
     "authorHant": "紀映鐘",
     "sentenceFromHans": "金陵故宫",
     "sentenceFromHant": "金陵故宮",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#AB1D22",
-      "#D12920",
-      "#A72126",
-      "#C12C1F"
-    ],
-    "recommendedNeighbors": [
-      "#EA5514",
-      "#CC5D20",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedComplements": [
-      "#226B68",
-      "#206864",
-      "#B2B6B6",
-      "#5DA39D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "水华朱",
@@ -2758,25 +1696,7 @@ window.colorsDatabase = [
     "authorHant": "胡演",
     "sentenceFromHans": "升丹炼药秘诀",
     "sentenceFromHant": "升丹煉藥祕訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#AB1D22",
-      "#8F1D22",
-      "#7C191E",
-      "#822327"
-    ],
-    "recommendedNeighbors": [
-      "#984F31",
-      "#EA5514",
-      "#CB5C83",
-      "#5B3222"
-    ],
-    "recommendedComplements": [
-      "#226B68",
-      "#206864",
-      "#B2B6B6",
-      "#5DA39D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青冥",
@@ -2804,25 +1724,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "梦游天姥吟留别",
     "sentenceFromHant": "夢遊天姥吟留別",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4994C4",
-      "#2E59A7",
-      "#6E9BC5",
-      "#4182A4"
-    ],
-    "recommendedNeighbors": [
-      "#87C0CA",
-      "#5AA4AE",
-      "#13393E",
-      "#757CBB"
-    ],
-    "recommendedComplements": [
-      "#DDBB99",
-      "#DB9C5E",
-      "#9E8368",
-      "#E18A3B"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青雘",
@@ -2850,25 +1752,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "南都赋",
     "sentenceFromHant": "南都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#006D87",
-      "#108B96",
-      "#206864",
-      "#13393E"
-    ],
-    "recommendedNeighbors": [
-      "#106898",
-      "#06436F",
-      "#003D74",
-      "#003460"
-    ],
-    "recommendedComplements": [
-      "#95302E",
-      "#D12920",
-      "#CD7372",
-      "#9E2A22"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青緺",
@@ -2896,25 +1780,7 @@ window.colorsDatabase = [
     "authorHant": "黃滔",
     "sentenceFromHans": "寄少常卢同年。",
     "sentenceFromHant": "寄少常盧同年。",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#32788A",
-      "#13393E",
-      "#547689",
-      "#4182A4"
-    ],
-    "recommendedNeighbors": [
-      "#1E2732",
-      "#3D8E86",
-      "#3C4654",
-      "#151D29"
-    ],
-    "recommendedComplements": [
-      "#ED6D46",
-      "#DA9E8C",
-      "#EE7959",
-      "#9A6655"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "骐𬴊",
@@ -2942,25 +1808,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "无愁果有愁曲北齐歌",
     "sentenceFromHant": "無愁果有愁曲北齊歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#19325F",
-      "#1A2847",
-      "#2E59A7",
-      "#151D29"
-    ],
-    "recommendedNeighbors": [
-      "#106898",
-      "#4182A4",
-      "#4A4B9D",
-      "#284852"
-    ],
-    "recommendedComplements": [
-      "#D3A237",
-      "#BFA670",
-      "#AA8E59",
-      "#AA8534"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫蒲",
@@ -2988,25 +1836,7 @@ window.colorsDatabase = [
     "authorHant": "許渾",
     "sentenceFromHans": "夜归丁卯桥村舍",
     "sentenceFromHant": "夜歸丁卯橋村舍",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BA79B1",
-      "#7E527F",
-      "#CE93BF",
-      "#91828F"
-    ],
-    "recommendedNeighbors": [
-      "#995D7F",
-      "#663D74",
-      "#B95A89",
-      "#A76283"
-    ],
-    "recommendedComplements": [
-      "#698E6A",
-      "#778A77",
-      "#81A380",
-      "#D5E3D4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赪紫",
@@ -3034,25 +1864,7 @@ window.colorsDatabase = [
     "authorHant": "衛宗武",
     "sentenceFromHans": "莺花吟为良友作",
     "sentenceFromHant": "鶯花吟為良友作",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#420B2F",
-      "#6C216D",
-      "#A6559D",
-      "#BA79B1"
-    ],
-    "recommendedNeighbors": [
-      "#B83570",
-      "#602641",
-      "#A73766",
-      "#B0436F"
-    ],
-    "recommendedComplements": [
-      "#2A6E3F",
-      "#698E6A",
-      "#86908A",
-      "#778A77"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "齐紫",
@@ -3080,25 +1892,7 @@ window.colorsDatabase = [
     "authorHant": "李賀",
     "sentenceFromHans": "韩非子·外储说左上",
     "sentenceFromHant": "韓非子·外儲說左上",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8A1874",
-      "#A6559D",
-      "#7E527F",
-      "#7D5284"
-    ],
-    "recommendedNeighbors": [
-      "#422256",
-      "#420B2F",
-      "#995D7F",
-      "#BBA1CB"
-    ],
-    "recommendedComplements": [
-      "#81A380",
-      "#778A77",
-      "#698E6A",
-      "#D5E3D4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "凝夜紫",
@@ -3126,25 +1920,7 @@ window.colorsDatabase = [
     "authorHant": "韓非子",
     "sentenceFromHans": "雁门太守行",
     "sentenceFromHant": "雁門太守行",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#663D74",
-      "#7D5284",
-      "#A67EB7",
-      "#6A5B6D"
-    ],
-    "recommendedNeighbors": [
-      "#6C216D",
-      "#7E527F",
-      "#343041",
-      "#A6559D"
-    ],
-    "recommendedComplements": [
-      "#6A8D52",
-      "#BECAB7",
-      "#BEC2BC",
-      "#686A67"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "冻缥",
@@ -3172,25 +1948,7 @@ window.colorsDatabase = [
     "authorHant": "曹植",
     "sentenceFromHans": "七启",
     "sentenceFromHant": "七啟",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#A8B092",
-      "#A7AAA1",
-      "#A8B78C",
-      "#C9CFC1"
-    ],
-    "recommendedNeighbors": [
-      "#C7C6B6",
-      "#BECAB7",
-      "#BEC2BC",
-      "#D5D1AE"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#535164",
-      "#9B8EA9",
-      "#615EA8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "春碧",
@@ -3218,25 +1976,7 @@ window.colorsDatabase = [
     "authorHant": "溫庭筠",
     "sentenceFromHans": "谢公墅歌",
     "sentenceFromHant": "謝公墅歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#919177",
-      "#A9A886",
-      "#A9A773",
-      "#92905D"
-    ],
-    "recommendedNeighbors": [
-      "#A7AAA1",
-      "#7A7B78",
-      "#9E8C6B",
-      "#A8B78C"
-    ],
-    "recommendedComplements": [
-      "#4A4B9D",
-      "#45465E",
-      "#615EA8",
-      "#454659"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "执大象",
@@ -3264,25 +2004,7 @@ window.colorsDatabase = [
     "authorHant": "老子",
     "sentenceFromHans": "道德经",
     "sentenceFromHant": "道德經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9D9D82",
-      "#A9A886",
-      "#92905D",
-      "#A9A773"
-    ],
-    "recommendedNeighbors": [
-      "#7A7B78",
-      "#A7AAA1",
-      "#9E8C6B",
-      "#A8B78C"
-    ],
-    "recommendedComplements": [
-      "#4A4B9D",
-      "#45465E",
-      "#615EA8",
-      "#454659"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苔古",
@@ -3310,25 +2032,7 @@ window.colorsDatabase = [
     "authorHant": "李世民",
     "sentenceFromHans": "过旧宅二首",
     "sentenceFromHant": "過舊宅二首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#90A07D",
-      "#7A7B78",
-      "#6C8650",
-      "#555F4D"
-    ],
-    "recommendedNeighbors": [
-      "#5D8351",
-      "#68945C",
-      "#868C4E",
-      "#4F6F46"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#343041"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "香炉紫烟",
@@ -3356,25 +2060,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "望庐山瀑布",
     "sentenceFromHant": "望廬山瀑布",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#DCC7E1",
-      "#BBA1CB",
-      "#A67EB7",
-      "#9B8EA9"
-    ],
-    "recommendedNeighbors": [
-      "#9C8D9B",
-      "#91828F",
-      "#BA79B1",
-      "#A6559D"
-    ],
-    "recommendedComplements": [
-      "#CAD7C5",
-      "#BEC2BC",
-      "#686A67",
-      "#788A6F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "紫菂",
@@ -3402,25 +2088,7 @@ window.colorsDatabase = [
     "authorHant": "玄燁",
     "sentenceFromHans": "玉泉春晓",
     "sentenceFromHant": "玉泉春曉",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BBA1CB",
-      "#A67EB7",
-      "#D3CCD6",
-      "#663D74"
-    ],
-    "recommendedNeighbors": [
-      "#DCC7E1",
-      "#6A5B6D",
-      "#7D5284",
-      "#535164"
-    ],
-    "recommendedComplements": [
-      "#A8BF8F",
-      "#6C8650",
-      "#EBEEE8",
-      "#B3BDA9"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "拂紫绵",
@@ -3448,25 +2116,7 @@ window.colorsDatabase = [
     "authorHant": "陳克",
     "sentenceFromHans": "浣溪沙",
     "sentenceFromHant": "浣溪沙",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D5284",
-      "#A6559D",
-      "#6A5B6D",
-      "#9C8D9B"
-    ],
-    "recommendedNeighbors": [
-      "#422256",
-      "#BBA1CB",
-      "#995D7F",
-      "#E4B8D5"
-    ],
-    "recommendedComplements": [
-      "#81A380",
-      "#778A77",
-      "#698E6A",
-      "#D5E3D4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "三公子",
@@ -3494,25 +2144,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "王昭君变文",
     "sentenceFromHant": "王昭君變文",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D5284",
-      "#422256",
-      "#6A5B6D",
-      "#A67EB7"
-    ],
-    "recommendedNeighbors": [
-      "#A6559D",
-      "#9C8D9B",
-      "#BA79B1",
-      "#594C57"
-    ],
-    "recommendedComplements": [
-      "#446A37",
-      "#5D8351",
-      "#4F6F46",
-      "#68945C"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "琅玕紫",
@@ -3540,25 +2172,7 @@ window.colorsDatabase = [
     "authorHant": "李賀",
     "sentenceFromHans": "夜饮朝眠曲",
     "sentenceFromHant": "夜飲朝眠曲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B0436F",
-      "#DD7694",
-      "#DE82A7",
-      "#A73766"
-    ],
-    "recommendedNeighbors": [
-      "#C35C5D",
-      "#CD7372",
-      "#E4B8D5",
-      "#A72126"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "红踯躅",
@@ -3586,25 +2200,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "题元八溪居",
     "sentenceFromHant": "題元八溪居",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A73766",
-      "#B0436F",
-      "#CB5C83",
-      "#B95A89"
-    ],
-    "recommendedNeighbors": [
-      "#C25160",
-      "#C35C6A",
-      "#B04552",
-      "#DD6B7B"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#80A492"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "魏红",
@@ -3632,25 +2228,7 @@ window.colorsDatabase = [
     "authorHant": "歐陽修",
     "sentenceFromHans": "洛阳牡丹图",
     "sentenceFromHant": "洛陽牡丹圖",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B83570",
-      "#B0436F",
-      "#903754",
-      "#CB5C83"
-    ],
-    "recommendedNeighbors": [
-      "#9E4E56",
-      "#81474C",
-      "#7C4449",
-      "#662B2F"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#B1D5C8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "魏紫",
@@ -3678,25 +2256,7 @@ window.colorsDatabase = [
     "authorHant": "歐陽修",
     "sentenceFromHans": "洛阳牡丹记",
     "sentenceFromHant": "洛陽牡丹記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B0436F",
-      "#A73766",
-      "#B83570",
-      "#CB5C83"
-    ],
-    "recommendedNeighbors": [
-      "#C35C5D",
-      "#95302E",
-      "#A85858",
-      "#B27777"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "昌荣",
@@ -3724,25 +2284,7 @@ window.colorsDatabase = [
     "authorHant": "劉向",
     "sentenceFromHans": "列仙传",
     "sentenceFromHant": "列仙傳",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D3CCD6",
-      "#BBA1CB",
-      "#A67EB7",
-      "#7D5284"
-    ],
-    "recommendedNeighbors": [
-      "#BA79B1",
-      "#9B8EA9",
-      "#A6559D",
-      "#91828F"
-    ],
-    "recommendedComplements": [
-      "#4E6548",
-      "#4F6F46",
-      "#68945C",
-      "#3F503B"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "紫薄汗",
@@ -3770,25 +2312,7 @@ window.colorsDatabase = [
     "authorHant": "王昌齡",
     "sentenceFromHans": "从军行七首",
     "sentenceFromHant": "從軍行七首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A67EB7",
-      "#D3CCD6",
-      "#9B8EA9",
-      "#DCC7E1"
-    ],
-    "recommendedNeighbors": [
-      "#7E527F",
-      "#9C8D9B",
-      "#BA79B1",
-      "#A6559D"
-    ],
-    "recommendedComplements": [
-      "#6A8D52",
-      "#BECAB7",
-      "#BEC2BC",
-      "#686A67"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "茈藐",
@@ -3816,25 +2340,7 @@ window.colorsDatabase = [
     "authorHant": "不詳",
     "sentenceFromHans": "山海经·西山经",
     "sentenceFromHant": "山海經·西山經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BBA1CB",
-      "#DCC7E1",
-      "#663D74",
-      "#D3CCD6"
-    ],
-    "recommendedNeighbors": [
-      "#9C8D9B",
-      "#A6559D",
-      "#BA79B1",
-      "#91828F"
-    ],
-    "recommendedComplements": [
-      "#CAD7C5",
-      "#BEC2BC",
-      "#686A67",
-      "#788A6F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫紶",
@@ -3862,25 +2368,7 @@ window.colorsDatabase = [
     "authorHant": "荀子",
     "sentenceFromHans": "荀子·王制篇",
     "sentenceFromHant": "荀子·王制篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7E527F",
-      "#6A5B6D",
-      "#663D74",
-      "#A67EB7"
-    ],
-    "recommendedNeighbors": [
-      "#9B8EA9",
-      "#CE93BF",
-      "#8A1874",
-      "#995D7F"
-    ],
-    "recommendedComplements": [
-      "#BED2BB",
-      "#4C8045",
-      "#4F794A",
-      "#9BB496"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苍葭",
@@ -3908,25 +2396,7 @@ window.colorsDatabase = [
     "authorHant": "揚雄",
     "sentenceFromHans": "蜀都赋",
     "sentenceFromHant": "蜀都賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#90A07D",
-      "#B3BDA9",
-      "#A8B78C",
-      "#C9CFC1"
-    ],
-    "recommendedNeighbors": [
-      "#9BB496",
-      "#EBEDDF",
-      "#BED2BB",
-      "#BFC1A9"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "庭芜绿",
@@ -3954,25 +2424,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "春日闲居三首",
     "sentenceFromHant": "春日閒居三首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5D8351",
-      "#4F6F46",
-      "#5D7259",
-      "#4E6548"
-    ],
-    "recommendedNeighbors": [
-      "#90A07D",
-      "#79836C",
-      "#779649",
-      "#C9CFC1"
-    ],
-    "recommendedComplements": [
-      "#DCC7E1",
-      "#663D74",
-      "#6A5B6D",
-      "#D3CCD6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "翠微",
@@ -4000,25 +2452,7 @@ window.colorsDatabase = [
     "authorHant": "溫庭筠",
     "sentenceFromHans": "利州南渡",
     "sentenceFromHant": "利州南渡",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4F794A",
-      "#4F6F46",
-      "#5D8351",
-      "#68945C"
-    ],
-    "recommendedNeighbors": [
-      "#555F4D",
-      "#6C8650",
-      "#A8BF8F",
-      "#2A6E3F"
-    ],
-    "recommendedComplements": [
-      "#7D5284",
-      "#6A5B6D",
-      "#DCC7E1",
-      "#6C216D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "翠虬",
@@ -4046,25 +2480,7 @@ window.colorsDatabase = [
     "authorHant": "傅毅",
     "sentenceFromHans": "洛都赋",
     "sentenceFromHant": "洛都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4F6F46",
-      "#5D8351",
-      "#4E6548",
-      "#4C8045"
-    ],
-    "recommendedNeighbors": [
-      "#779649",
-      "#79836C",
-      "#45493D",
-      "#A8B78C"
-    ],
-    "recommendedComplements": [
-      "#663D74",
-      "#D3CCD6",
-      "#DCC7E1",
-      "#A67EB7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "碧落",
@@ -4092,25 +2508,7 @@ window.colorsDatabase = [
     "authorHant": "陳玄",
     "sentenceFromHans": "游仙梦",
     "sentenceFromHant": "遊仙夢",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BCD4E7",
-      "#88ABDA",
-      "#D4E5EF",
-      "#A3BBDB"
-    ],
-    "recommendedNeighbors": [
-      "#87C0CA",
-      "#A4ABD6",
-      "#5AA4AE",
-      "#A4C9CC"
-    ],
-    "recommendedComplements": [
-      "#9F6027",
-      "#7C5B3E",
-      "#E18A3B",
-      "#B49273"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "挼蓝",
@@ -4138,25 +2536,7 @@ window.colorsDatabase = [
     "authorHant": "黃庭堅",
     "sentenceFromHans": "诉衷情",
     "sentenceFromHant": "訴衷情",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8AABCC",
-      "#6F94CD",
-      "#4994C4",
-      "#88ABDA"
-    ],
-    "recommendedNeighbors": [
-      "#87C0CA",
-      "#5AA4AE",
-      "#6CA8AF",
-      "#A4ABD6"
-    ],
-    "recommendedComplements": [
-      "#E18A3B",
-      "#B49273",
-      "#D9883D",
-      "#ECD9C7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青雀头黛",
@@ -4184,25 +2564,7 @@ window.colorsDatabase = [
     "authorHant": "李昉",
     "sentenceFromHans": "太平御览",
     "sentenceFromHant": "太平御覽",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#1E2732",
-      "#3C4654",
-      "#151D29",
-      "#576470"
-    ],
-    "recommendedNeighbors": [
-      "#32788A",
-      "#757CBB",
-      "#454659",
-      "#5AA4AE"
-    ],
-    "recommendedComplements": [
-      "#B49B7F",
-      "#D2A36C",
-      "#5F4321",
-      "#D08635"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "螺子黛",
@@ -4230,25 +2592,7 @@ window.colorsDatabase = [
     "authorHant": "歐陽修",
     "sentenceFromHans": "阮郎归",
     "sentenceFromHant": "阮郎歸",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#226B68",
-      "#206864",
-      "#32788A",
-      "#284852"
-    ],
-    "recommendedNeighbors": [
-      "#3271AE",
-      "#354E6B",
-      "#1E2732",
-      "#151D29"
-    ],
-    "recommendedComplements": [
-      "#D24735",
-      "#BA5140",
-      "#B13B2E",
-      "#C8B5B3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "露褐",
@@ -4276,25 +2620,7 @@ window.colorsDatabase = [
     "authorHant": "老子",
     "sentenceFromHans": "道德经",
     "sentenceFromHant": "道德經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BC6E37",
-      "#B4884D",
-      "#D2A36C",
-      "#B49273"
-    ],
-    "recommendedNeighbors": [
-      "#BA5140",
-      "#C0AD5E",
-      "#AA9649",
-      "#D24735"
-    ],
-    "recommendedComplements": [
-      "#BCD4E7",
-      "#9AA7B1",
-      "#AED0EE",
-      "#003460"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "檀褐",
@@ -4322,25 +2648,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "辍耕录·写像诀",
     "sentenceFromHant": "輟耕錄·寫像訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#804C2E",
-      "#81492C",
-      "#984F31",
-      "#A46244"
-    ],
-    "recommendedNeighbors": [
-      "#95302E",
-      "#AA8534",
-      "#B3934B",
-      "#D3A237"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "緅𫄨",
@@ -4368,25 +2676,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·考工记",
     "sentenceFromHant": "周禮·考工記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#81492C",
-      "#945635",
-      "#984F31",
-      "#775039"
-    ],
-    "recommendedNeighbors": [
-      "#AA8534",
-      "#95302E",
-      "#B3934B",
-      "#D3A237"
-    ],
-    "recommendedComplements": [
-      "#547689",
-      "#D4E5EF",
-      "#106898",
-      "#4994C4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "目童子",
@@ -4414,25 +2704,7 @@ window.colorsDatabase = [
     "authorHant": "張君房",
     "sentenceFromHans": "云笈七签·流金火铃",
     "sentenceFromHant": "雲笈七簽·流金火鈴",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#422517",
-      "#81492C",
-      "#804C2E",
-      "#984F31"
-    ],
-    "recommendedNeighbors": [
-      "#822327",
-      "#662B2F",
-      "#81663B",
-      "#7C191E"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#D4DDE1",
-      "#A2D2E2",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青粲",
@@ -4460,25 +2732,7 @@ window.colorsDatabase = [
     "authorHant": "段成式",
     "sentenceFromHans": "酉阳杂俎",
     "sentenceFromHant": "酉陽雜俎",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#B7D332",
-      "#D8DE8A",
-      "#E3EB98",
-      "#9EBC19"
-    ],
-    "recommendedNeighbors": [
-      "#D6BC46",
-      "#C0AD5E",
-      "#EAD89A",
-      "#AA9649"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#343041",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "翠缥",
@@ -4506,25 +2760,7 @@ window.colorsDatabase = [
     "authorHant": "王褒",
     "sentenceFromHans": "楚辞·九怀·通路",
     "sentenceFromHant": "楚辭·九懷·通路",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C3D94E",
-      "#9EBC19",
-      "#84A729",
-      "#84A729"
-    ],
-    "recommendedNeighbors": [
-      "#D6C560",
-      "#E1D279",
-      "#ECD452",
-      "#D6BC46"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#343041",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "人籁",
@@ -4552,25 +2788,7 @@ window.colorsDatabase = [
     "authorHant": "程俱",
     "sentenceFromHans": "八音歌赠别赵子雍",
     "sentenceFromHant": "八音歌贈別趙子雍",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B7D332",
-      "#84A729",
-      "#84A729",
-      "#C3D94E"
-    ],
-    "recommendedNeighbors": [
-      "#B6A014",
-      "#ECD452",
-      "#D6C560",
-      "#D6BC46"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#535164",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "水龙吟",
@@ -4598,25 +2816,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "宫中行乐词八首",
     "sentenceFromHant": "宮中行樂詞八首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B7D332",
-      "#9EBC19",
-      "#C3D94E",
-      "#779649"
-    ],
-    "recommendedNeighbors": [
-      "#938F4C",
-      "#6A8D52",
-      "#B6A014",
-      "#92905D"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#535164",
-      "#9B8EA9",
-      "#615EA8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "地籁",
@@ -4644,25 +2844,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "风水洞二首和李节推",
     "sentenceFromHant": "風水洞二首和李節推",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B7D332",
-      "#9EBC19",
-      "#C3D94E",
-      "#779649"
-    ],
-    "recommendedNeighbors": [
-      "#938F4C",
-      "#6A8D52",
-      "#B6A014",
-      "#92905D"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#535164",
-      "#9B8EA9",
-      "#615EA8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "大块",
@@ -4690,25 +2872,7 @@ window.colorsDatabase = [
     "authorHant": "陶淵明",
     "sentenceFromHans": "自祭文",
     "sentenceFromHant": "自祭文",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEA78B",
-      "#B49B7F",
-      "#D4C1A6",
-      "#BFA670"
-    ],
-    "recommendedNeighbors": [
-      "#8F6D5F",
-      "#955A42",
-      "#9A6655",
-      "#A9A773"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "养生主",
@@ -4736,25 +2900,7 @@ window.colorsDatabase = [
     "authorHant": "莊子",
     "sentenceFromHans": "庄子·养生主",
     "sentenceFromHant": "莊子·養生主",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEA78B",
-      "#B49273",
-      "#BFA782",
-      "#9E8368"
-    ],
-    "recommendedNeighbors": [
-      "#CAC5A0",
-      "#B26D5D",
-      "#B15A43",
-      "#D5D1AE"
-    ],
-    "recommendedComplements": [
-      "#354E6B",
-      "#1E2732",
-      "#3271AE",
-      "#88ABDA"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "大云",
@@ -4782,25 +2928,7 @@ window.colorsDatabase = [
     "authorHant": "王十朋",
     "sentenceFromHans": "丁惠安赠肉苁蓉",
     "sentenceFromHant": "丁惠安贈肉蓯蓉",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9E8358",
-      "#896D47",
-      "#A58A5F",
-      "#AA8E59"
-    ],
-    "recommendedNeighbors": [
-      "#955A42",
-      "#8F6D5F",
-      "#9A6655",
-      "#938F4C"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "溶溶月",
@@ -4828,25 +2956,7 @@ window.colorsDatabase = [
     "authorHant": "晏殊",
     "sentenceFromHans": "寓意",
     "sentenceFromHant": "寓意",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BECAB7",
-      "#CAD7C5",
-      "#B3BDA9",
-      "#9BB496"
-    ],
-    "recommendedNeighbors": [
-      "#A7AAA1",
-      "#A8B78C",
-      "#778A77",
-      "#BEC2B3"
-    ],
-    "recommendedComplements": [
-      "#D3CCD6",
-      "#A67EB7",
-      "#422256",
-      "#BBA1CB"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "绍衣",
@@ -4874,25 +2984,7 @@ window.colorsDatabase = [
     "authorHant": "孔子",
     "sentenceFromHans": "尚书·康诰",
     "sentenceFromHant": "尚書·康誥",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEB1AA",
-      "#BEA89D",
-      "#D3CBC5",
-      "#99806C"
-    ],
-    "recommendedNeighbors": [
-      "#C8B5B3",
-      "#A9A082",
-      "#92896B",
-      "#D4C9AA"
-    ],
-    "recommendedComplements": [
-      "#12507B",
-      "#06436F",
-      "#9AA7B1",
-      "#66889E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石莲褐",
@@ -4920,25 +3012,7 @@ window.colorsDatabase = [
     "authorHant": "李賀",
     "sentenceFromHans": "恼公",
     "sentenceFromHant": "惱公",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#AC9F8A",
-      "#9E8C6B",
-      "#70695D",
-      "#887657"
-    ],
-    "recommendedNeighbors": [
-      "#8F6D5F",
-      "#A9A886",
-      "#C7C6B6",
-      "#92905D"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黑朱",
@@ -4966,25 +3040,7 @@ window.colorsDatabase = [
     "authorHant": "楊小晉",
     "sentenceFromHans": "中国画之色",
     "sentenceFromHant": "中國畫之色",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#585248",
-      "#665F4D",
-      "#92897B",
-      "#887657"
-    ],
-    "recommendedNeighbors": [
-      "#796860",
-      "#92905D",
-      "#8F6D5F",
-      "#938F4C"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱颜酡",
@@ -5012,25 +3068,7 @@ window.colorsDatabase = [
     "authorHant": "屈原",
     "sentenceFromHans": "楚辞·招魂",
     "sentenceFromHant": "楚辭·招魂",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#EF845D",
-      "#F18F60",
-      "#EE7959",
-      "#F5B087"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#DB9B34",
-      "#C8161D",
-      "#F2C867"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#D4DDE1",
-      "#A2D2E2",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苕荣",
@@ -5058,25 +3096,7 @@ window.colorsDatabase = [
     "authorHant": "司馬遷",
     "sentenceFromHans": "史记·赵世家",
     "sentenceFromHant": "史記·趙世家",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#ED6D46",
-      "#EF845D",
-      "#EE7959",
-      "#EA5514"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#DB9B34",
-      "#E60012",
-      "#8F1D22"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#A2D2E2",
-      "#284852",
-      "#D4DDE1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "檎丹",
@@ -5104,25 +3124,7 @@ window.colorsDatabase = [
     "authorHant": "徐庸",
     "sentenceFromHans": "林禽山鹊",
     "sentenceFromHant": "林禽山鵲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D23918",
-      "#ED6D46",
-      "#EE7959",
-      "#ED6D3D"
-    ],
-    "recommendedNeighbors": [
-      "#E18A3B",
-      "#D9883D",
-      "#B81A35",
-      "#F091A0"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "丹罽",
@@ -5150,25 +3152,7 @@ window.colorsDatabase = [
     "authorHant": "王逸",
     "sentenceFromHans": "荔支赋",
     "sentenceFromHant": "荔支賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C8161D",
-      "#B81A35",
-      "#AB1D22",
-      "#D12920"
-    ],
-    "recommendedNeighbors": [
-      "#ED6D46",
-      "#ED6D3D",
-      "#EA5514",
-      "#EF845D"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#3D8E86",
-      "#206864",
-      "#88BFB8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "彤管",
@@ -5196,25 +3180,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·邺风·静女",
     "sentenceFromHant": "詩經·鄴風·靜女",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E3ADB9",
-      "#CE8892",
-      "#EFC4CE",
-      "#CF929E"
-    ],
-    "recommendedNeighbors": [
-      "#CC73A0",
-      "#E67762",
-      "#BA5B49",
-      "#DA9E8C"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "渥赭",
@@ -5242,25 +3208,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·邺风·简兮",
     "sentenceFromHant": "詩經·鄴風·簡兮",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DC6B82",
-      "#E2A2AC",
-      "#F091A0",
-      "#C25160"
-    ],
-    "recommendedNeighbors": [
-      "#DD6B4F",
-      "#D77F66",
-      "#B83570",
-      "#F3A694"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "唇脂",
@@ -5288,25 +3236,7 @@ window.colorsDatabase = [
     "authorHant": "劉熙",
     "sentenceFromHans": "释名·释首饰",
     "sentenceFromHant": "釋名·釋首飾",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C35C6A",
-      "#B04552",
-      "#C35C5D",
-      "#CE8892"
-    ],
-    "recommendedNeighbors": [
-      "#B83570",
-      "#B26D5D",
-      "#B15A43",
-      "#D77F66"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱孔阳",
@@ -5334,25 +3264,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·豳风·七月",
     "sentenceFromHant": "詩經·豳風·七月",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#AB1D22",
-      "#C8161D",
-      "#A72126",
-      "#8F1D22"
-    ],
-    "recommendedNeighbors": [
-      "#D23918",
-      "#E94829",
-      "#CB523E",
-      "#873424"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石发",
@@ -5380,25 +3292,7 @@ window.colorsDatabase = [
     "authorHant": "周處",
     "sentenceFromHans": "风土记",
     "sentenceFromHant": "風土記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6C8650",
-      "#788A6F",
-      "#555F4D",
-      "#5D8351"
-    ],
-    "recommendedNeighbors": [
-      "#A8B092",
-      "#81A380",
-      "#778A77",
-      "#BEC2B3"
-    ],
-    "recommendedComplements": [
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6",
-      "#A67EB7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "漆姑",
@@ -5426,25 +3320,7 @@ window.colorsDatabase = [
     "authorHant": "張彥遠",
     "sentenceFromHans": "历代名画记·论 画体工用拓写",
     "sentenceFromHant": "歷代名畫記·論 畫體工用拓寫",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#68945C",
-      "#4F6F46",
-      "#4E6548",
-      "#446A37"
-    ],
-    "recommendedNeighbors": [
-      "#90A07D",
-      "#79836C",
-      "#779649",
-      "#A8B78C"
-    ],
-    "recommendedComplements": [
-      "#663D74",
-      "#DCC7E1",
-      "#D3CCD6",
-      "#A67EB7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "芰荷",
@@ -5472,25 +3348,7 @@ window.colorsDatabase = [
     "authorHant": "屈原",
     "sentenceFromHans": "楚辞·离骚",
     "sentenceFromHant": "楚辭·離騷",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4C8045",
-      "#4F6F46",
-      "#4E6548",
-      "#5D7259"
-    ],
-    "recommendedNeighbors": [
-      "#555F4D",
-      "#6C8650",
-      "#2A6E3F",
-      "#A8BF8F"
-    ],
-    "recommendedComplements": [
-      "#7D5284",
-      "#6A5B6D",
-      "#6C216D",
-      "#7E527F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "官绿",
@@ -5518,25 +3376,7 @@ window.colorsDatabase = [
     "authorHant": "宋應星",
     "sentenceFromHans": "天工开物",
     "sentenceFromHant": "天工開物",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5F766A",
-      "#6B7D73",
-      "#80A492",
-      "#819D8E"
-    ],
-    "recommendedNeighbors": [
-      "#4F794A",
-      "#4C8045",
-      "#778A77",
-      "#81A380"
-    ],
-    "recommendedComplements": [
-      "#E4B8D5",
-      "#420B2F",
-      "#CE93BF",
-      "#F0CFE3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "仙米",
@@ -5564,25 +3404,7 @@ window.colorsDatabase = [
     "authorHant": "陶淵明",
     "sentenceFromHans": "和郭主簿二首",
     "sentenceFromHant": "和郭主簿二首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D5C8A0",
-      "#DFD7C2",
-      "#DFD6B8",
-      "#C4B798"
-    ],
-    "recommendedNeighbors": [
-      "#BFC1A9",
-      "#DDC5B8",
-      "#D8DE8A",
-      "#B3B59C"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#2C2F3B",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "黄螺",
@@ -5610,25 +3432,7 @@ window.colorsDatabase = [
     "authorHant": "夏侯湛",
     "sentenceFromHans": "芙蓉赋",
     "sentenceFromHant": "芙蓉賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C4B798",
-      "#BFA670",
-      "#A9A082",
-      "#AA8E59"
-    ],
-    "recommendedNeighbors": [
-      "#CDD171",
-      "#BD9683",
-      "#B3B59C",
-      "#BFC1A9"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "降真香",
@@ -5656,25 +3460,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "赠朱道士",
     "sentenceFromHant": "贈朱道士",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A58A5F",
-      "#94784F",
-      "#AA8E59",
-      "#887657"
-    ],
-    "recommendedNeighbors": [
-      "#938F4C",
-      "#BC836B",
-      "#8F6D5F",
-      "#955A42"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "远志",
@@ -5702,25 +3488,7 @@ window.colorsDatabase = [
     "authorHant": "雷斆",
     "sentenceFromHans": "雷公炮炙论",
     "sentenceFromHant": "雷公炮炙論",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8B7042",
-      "#7C623F",
-      "#896D47",
-      "#6D5C3D"
-    ],
-    "recommendedNeighbors": [
-      "#955A42",
-      "#938F4C",
-      "#984F31",
-      "#5B3222"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "嫩鹅黄",
@@ -5748,25 +3516,7 @@ window.colorsDatabase = [
     "authorHant": "黃庭堅",
     "sentenceFromHans": "西江月·茶",
     "sentenceFromHant": "西江月·茶",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FAC03D",
-      "#E5A84B",
-      "#FEDC5E",
-      "#ECD452"
-    ],
-    "recommendedNeighbors": [
-      "#F5B087",
-      "#F18F60",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "鞠衣",
@@ -5794,25 +3544,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·天官·内司服",
     "sentenceFromHant": "周禮·天官·內司服",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BE8A2F",
-      "#DB9B34",
-      "#D5B45C",
-      "#AA8534"
-    ],
-    "recommendedNeighbors": [
-      "#CC5D20",
-      "#CC5D20",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedComplements": [
-      "#1A2847",
-      "#12264F",
-      "#5976BA",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "郁金裙",
@@ -5840,25 +3572,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "牡丹",
     "sentenceFromHant": "牡丹",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D9883D",
-      "#DA9233",
-      "#DB9C5E",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#DD6B4F",
-      "#D6C560",
-      "#E1D279",
-      "#D23918"
-    ],
-    "recommendedComplements": [
-      "#3271AE",
-      "#354E6B",
-      "#8AABCC",
-      "#6E9BC5"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄流",
@@ -5886,25 +3600,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·大雅·旱麓",
     "sentenceFromHant": "詩經·大雅·旱麓",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C461E",
-      "#9F5221",
-      "#BC6E37",
-      "#D08635"
-    ],
-    "recommendedNeighbors": [
-      "#CB523E",
-      "#B93A26",
-      "#BA5140",
-      "#D24735"
-    ],
-    "recommendedComplements": [
-      "#AED0EE",
-      "#003460",
-      "#003D74",
-      "#6E9BC5"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "筠雾",
@@ -5932,25 +3628,7 @@ window.colorsDatabase = [
     "authorHant": "庾肩吾",
     "sentenceFromHans": "团扇铭",
     "sentenceFromHant": "團扇銘",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#CAC5A0",
-      "#E0DFC6",
-      "#BFB99C",
-      "#EEEAD9"
-    ],
-    "recommendedNeighbors": [
-      "#D4C1A6",
-      "#BEA78B",
-      "#B49B7F",
-      "#E1C199"
-    ],
-    "recommendedComplements": [
-      "#757CBB",
-      "#A4ABD6",
-      "#454659",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "瓷秘",
@@ -5978,25 +3656,7 @@ window.colorsDatabase = [
     "authorHant": "碑文",
     "sentenceFromHans": "监送真身时随真身供养 道具及金银宝器衣物帐",
     "sentenceFromHant": "監送真身時隨真身供養 道具及金銀寶器衣物帳",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#A9A773",
-      "#BFC1A9",
-      "#A9A886",
-      "#B3B59C"
-    ],
-    "recommendedNeighbors": [
-      "#C4B798",
-      "#A8B78C",
-      "#C0D695",
-      "#BFA670"
-    ],
-    "recommendedComplements": [
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "琬琰",
@@ -6024,25 +3684,7 @@ window.colorsDatabase = [
     "authorHant": "屈原",
     "sentenceFromHans": "楚辞远游",
     "sentenceFromHant": "楚辭遠遊",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9D9D82",
-      "#A9A773",
-      "#919177",
-      "#BFC096"
-    ],
-    "recommendedNeighbors": [
-      "#9E8C6B",
-      "#AA8E59",
-      "#AC9F8A",
-      "#92897B"
-    ],
-    "recommendedComplements": [
-      "#45465E",
-      "#454659",
-      "#4A4B9D",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青圭",
@@ -6070,25 +3712,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·春官·大宗伯",
     "sentenceFromHant": "周禮·春官·大宗伯",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A9A773",
-      "#938F4C",
-      "#919177",
-      "#A9A886"
-    ],
-    "recommendedNeighbors": [
-      "#9E8C6B",
-      "#AA8E59",
-      "#887657",
-      "#6D5C3D"
-    ],
-    "recommendedComplements": [
-      "#45465E",
-      "#454659",
-      "#4A4B9D",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鸣珂",
@@ -6116,25 +3740,7 @@ window.colorsDatabase = [
     "authorHant": "王維",
     "sentenceFromHans": "田园乐七首",
     "sentenceFromHant": "田園樂七首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BFC1A9",
-      "#BFC096",
-      "#9D9D82",
-      "#A9A886"
-    ],
-    "recommendedNeighbors": [
-      "#A9A082",
-      "#92896B",
-      "#C9CFC1",
-      "#90A07D"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "青玉案",
@@ -6162,25 +3768,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "四愁诗",
     "sentenceFromHant": "四愁詩",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEC2B3",
-      "#A8B78C",
-      "#A7AAA1",
-      "#A9BE7B"
-    ],
-    "recommendedNeighbors": [
-      "#C7C6B6",
-      "#6A8D52",
-      "#938F4C",
-      "#BECAB7"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#535164",
-      "#9B8EA9",
-      "#615EA8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "出岫",
@@ -6208,25 +3796,7 @@ window.colorsDatabase = [
     "authorHant": "陶淵明",
     "sentenceFromHans": "归去来兮辞",
     "sentenceFromHant": "歸去來兮辭",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A9A886",
-      "#92905D",
-      "#BFC096",
-      "#9D9D82"
-    ],
-    "recommendedNeighbors": [
-      "#9E8C6B",
-      "#AA8E59",
-      "#887657",
-      "#A58A5F"
-    ],
-    "recommendedComplements": [
-      "#45465E",
-      "#454659",
-      "#4A4B9D",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "风入松",
@@ -6254,25 +3824,7 @@ window.colorsDatabase = [
     "authorHant": "俞國寶",
     "sentenceFromHans": "风入松·一春长费买花钱",
     "sentenceFromHant": "風入松·一春長費買花錢",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#92905D",
-      "#938F4C",
-      "#A9A773",
-      "#919177"
-    ],
-    "recommendedNeighbors": [
-      "#756C4B",
-      "#92896B",
-      "#79836C",
-      "#A9A082"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "如梦令",
@@ -6300,25 +3852,7 @@ window.colorsDatabase = [
     "authorHant": "李清照",
     "sentenceFromHans": "如梦令·常记溪亭日暮",
     "sentenceFromHant": "如夢令·常記溪亭日暮",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1C199",
-      "#D2A36C",
-      "#ECD9C7",
-      "#DDB078"
-    ],
-    "recommendedNeighbors": [
-      "#EEEAD9",
-      "#E1D384",
-      "#D6BC46",
-      "#EBE1A9"
-    ],
-    "recommendedComplements": [
-      "#3271AE",
-      "#8AABCC",
-      "#6E9BC5",
-      "#576470"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "芸黄",
@@ -6346,25 +3880,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·小雅·苕之华",
     "sentenceFromHant": "詩經·小雅·苕之華",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DDB078",
-      "#DB9C5E",
-      "#DDBB99",
-      "#E1C199"
-    ],
-    "recommendedNeighbors": [
-      "#D77F66",
-      "#D6C560",
-      "#E1D384",
-      "#E1D279"
-    ],
-    "recommendedComplements": [
-      "#354E6B",
-      "#1E2732",
-      "#3271AE",
-      "#88ABDA"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "金埒",
@@ -6392,25 +3908,7 @@ window.colorsDatabase = [
     "authorHant": "孟浩然",
     "sentenceFromHans": "长安早春",
     "sentenceFromHant": "長安早春",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C6A268",
-      "#B4884D",
-      "#BFA670",
-      "#B3934B"
-    ],
-    "recommendedNeighbors": [
-      "#955A42",
-      "#984F31",
-      "#938F4C",
-      "#9A6655"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "雌黄",
@@ -6438,25 +3936,7 @@ window.colorsDatabase = [
     "authorHant": "白玉蟾",
     "sentenceFromHans": "景泰晚眺",
     "sentenceFromHant": "景泰晚眺",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BE9457",
-      "#C6A268",
-      "#94784F",
-      "#896D47"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#B15A43",
-      "#954024",
-      "#CAC5A0"
-    ],
-    "recommendedComplements": [
-      "#88ABDA",
-      "#A3BBDB",
-      "#1E2732",
-      "#3C4654"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "曾青",
@@ -6484,25 +3964,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "求崔山人百丈崖瀑布图",
     "sentenceFromHant": "求崔山人百丈崖瀑布圖",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#45465E",
-      "#454659",
-      "#343041",
-      "#615EA8"
-    ],
-    "recommendedNeighbors": [
-      "#9B8EA9",
-      "#5976BA",
-      "#6B798E",
-      "#3C4654"
-    ],
-    "recommendedComplements": [
-      "#868C4E",
-      "#E3EB98",
-      "#B3B59C",
-      "#BFC1A9"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "䒌靘",
@@ -6530,25 +3992,7 @@ window.colorsDatabase = [
     "authorHant": "郝經",
     "sentenceFromHans": "原古上元学士",
     "sentenceFromHant": "原古上元學士",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#45465E",
-      "#535164",
-      "#2C2F3B",
-      "#4A4B9D"
-    ],
-    "recommendedNeighbors": [
-      "#3C4654",
-      "#6B798E",
-      "#151D29",
-      "#1E2732"
-    ],
-    "recommendedComplements": [
-      "#938F4C",
-      "#C7C6B6",
-      "#A9A886",
-      "#92905D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "璆琳",
@@ -6576,25 +4020,7 @@ window.colorsDatabase = [
     "authorHant": "宋滕岑",
     "sentenceFromHans": "中兴碑",
     "sentenceFromHant": "中興碑",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#535164",
-      "#45465E",
-      "#454659",
-      "#615EA8"
-    ],
-    "recommendedNeighbors": [
-      "#2C2F3B",
-      "#422256",
-      "#757CBB",
-      "#663D74"
-    ],
-    "recommendedComplements": [
-      "#BEC2B3",
-      "#A8B092",
-      "#9EBC19",
-      "#84A729"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "瑾瑜",
@@ -6622,25 +4048,7 @@ window.colorsDatabase = [
     "authorHant": "左丘明",
     "sentenceFromHans": "左传·宣公十五年",
     "sentenceFromHant": "左傳·宣公十五年",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#151D29",
-      "#3C4654",
-      "#354E6B",
-      "#1A2847"
-    ],
-    "recommendedNeighbors": [
-      "#284852",
-      "#454659",
-      "#32788A",
-      "#45465E"
-    ],
-    "recommendedComplements": [
-      "#5F4321",
-      "#644D31",
-      "#DDB078",
-      "#E1C199"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赩炽",
@@ -6668,25 +4076,7 @@ window.colorsDatabase = [
     "authorHant": "左思",
     "sentenceFromHans": "蜀都赋",
     "sentenceFromHant": "蜀都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D24735",
-      "#BA5140",
-      "#B13B2E",
-      "#B93A26"
-    ],
-    "recommendedNeighbors": [
-      "#9F6027",
-      "#D9883D",
-      "#E18A3B",
-      "#B81A35"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#13393E",
-      "#5AA4AE",
-      "#32788A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石榴裙",
@@ -6714,25 +4104,7 @@ window.colorsDatabase = [
     "authorHant": "杜審言",
     "sentenceFromHans": "戏赠赵使君美人",
     "sentenceFromHant": "戲贈趙使君美人",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B93A26",
-      "#A64036",
-      "#9E2A22",
-      "#D24735"
-    ],
-    "recommendedNeighbors": [
-      "#BC6E37",
-      "#7C461E",
-      "#9F6027",
-      "#BD8253"
-    ],
-    "recommendedComplements": [
-      "#6CA8AF",
-      "#13393E",
-      "#5AA4AE",
-      "#108B96"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱湛",
@@ -6760,25 +4132,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·考工记",
     "sentenceFromHant": "周禮·考工記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A64036",
-      "#822327",
-      "#B13B2E",
-      "#9E2A22"
-    ],
-    "recommendedNeighbors": [
-      "#81492C",
-      "#945635",
-      "#804C2E",
-      "#903754"
-    ],
-    "recommendedComplements": [
-      "#007175",
-      "#B2B6B6",
-      "#509296",
-      "#226B68"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "大繎",
@@ -6806,25 +4160,7 @@ window.colorsDatabase = [
     "authorHant": "史遊",
     "sentenceFromHans": "急就篇",
     "sentenceFromHant": "急就篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8F1D22",
-      "#7C191E",
-      "#95302E",
-      "#A72126"
-    ],
-    "recommendedNeighbors": [
-      "#984F31",
-      "#5B3222",
-      "#955A42",
-      "#A73766"
-    ],
-    "recommendedComplements": [
-      "#206864",
-      "#226B68",
-      "#5DA39D",
-      "#B2B6B6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "月魄",
@@ -6852,25 +4188,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "街西池馆",
     "sentenceFromHant": "街西池館",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#A4C9CC",
-      "#B2BFC3",
-      "#88BFB8",
-      "#6CA8AF"
-    ],
-    "recommendedNeighbors": [
-      "#BDCBD2",
-      "#7F9FAF",
-      "#7D929F",
-      "#B1D5C8"
-    ],
-    "recommendedComplements": [
-      "#B27777",
-      "#EFEFEF",
-      "#BDB2B2",
-      "#A88787"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "不皂",
@@ -6898,25 +4216,7 @@ window.colorsDatabase = [
     "authorHant": "王建",
     "sentenceFromHans": "题所赁宅牡丹花",
     "sentenceFromHant": "題所賃宅牡丹花",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEC2B3",
-      "#A8B092",
-      "#7A7B78",
-      "#A8B78C"
-    ],
-    "recommendedNeighbors": [
-      "#BEC2BC",
-      "#9D9D82",
-      "#919177",
-      "#BFC096"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#422256"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "雷雨垂",
@@ -6944,25 +4244,7 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "戏为韦偃双松图歌",
     "sentenceFromHant": "戲為韋偃雙松圖歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#79836C",
-      "#A7AAA1",
-      "#90A07D",
-      "#A8B092"
-    ],
-    "recommendedNeighbors": [
-      "#686A67",
-      "#788A6F",
-      "#919177",
-      "#9D9D82"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#422256"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石涅",
@@ -6990,25 +4272,7 @@ window.colorsDatabase = [
     "authorHant": "神農",
     "sentenceFromHans": "神农本草经",
     "sentenceFromHant": "神農本草經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#788A6F",
-      "#555F4D",
-      "#5D7259",
-      "#4E6548"
-    ],
-    "recommendedNeighbors": [
-      "#7A7B78",
-      "#778A77",
-      "#45493D",
-      "#698E6A"
-    ],
-    "recommendedComplements": [
-      "#D3CCD6",
-      "#A67EB7",
-      "#422256",
-      "#BBA1CB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "扶光",
@@ -7036,25 +4300,7 @@ window.colorsDatabase = [
     "authorHant": "謝莊",
     "sentenceFromHans": "月赋",
     "sentenceFromHant": "月賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F5B087",
-      "#F29A76",
-      "#F18F60",
-      "#DB9C5E"
-    ],
-    "recommendedNeighbors": [
-      "#D5B45C",
-      "#EAD89A",
-      "#CAB272",
-      "#EBE3C7"
-    ],
-    "recommendedComplements": [
-      "#12507B",
-      "#06436F",
-      "#9AA7B1",
-      "#66889E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "椒房",
@@ -7082,25 +4328,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "长恨歌",
     "sentenceFromHant": "長恨歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D9883D",
-      "#DDB078",
-      "#D08635",
-      "#D2A36C"
-    ],
-    "recommendedNeighbors": [
-      "#D6BC46",
-      "#E67762",
-      "#D6C560",
-      "#E1D279"
-    ],
-    "recommendedComplements": [
-      "#3271AE",
-      "#8AABCC",
-      "#6E9BC5",
-      "#576470"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "红友",
@@ -7128,25 +4356,7 @@ window.colorsDatabase = [
     "authorHant": "韓日纘",
     "sentenceFromHans": "次韵和夏濮山侍御园亭",
     "sentenceFromHant": "次韻和夏濮山侍御園亭",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E18A3B",
-      "#DB9C5E",
-      "#D08635",
-      "#DA9233"
-    ],
-    "recommendedNeighbors": [
-      "#E67762",
-      "#D6BC46",
-      "#E94829",
-      "#CB523E"
-    ],
-    "recommendedComplements": [
-      "#6E9BC5",
-      "#576470",
-      "#3271AE",
-      "#AED0EE"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "光明砂",
@@ -7174,25 +4384,7 @@ window.colorsDatabase = [
     "authorHant": "顧況",
     "sentenceFromHans": "曲龙山歌",
     "sentenceFromHant": "曲龍山歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9F5221",
-      "#EA5514",
-      "#ED6D3D",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#D3A237",
-      "#AA8534",
-      "#95302E",
-      "#C8161D"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "山矾",
@@ -7220,25 +4412,7 @@ window.colorsDatabase = [
     "authorHant": "劉倓",
     "sentenceFromHans": "小玉蕊花",
     "sentenceFromHant": "小玉蕊花",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9F5221",
-      "#EA5514",
-      "#ED6D3D",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#D3A237",
-      "#AA8534",
-      "#95302E",
-      "#C8161D"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "玉頩",
@@ -7266,25 +4440,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "红梅三首",
     "sentenceFromHant": "紅梅三首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9F5221",
-      "#EA5514",
-      "#ED6D3D",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#D3A237",
-      "#AA8534",
-      "#95302E",
-      "#C8161D"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "二目鱼",
@@ -7312,25 +4468,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "尔雅·释畜",
     "sentenceFromHant": "爾雅·釋畜",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9F5221",
-      "#EA5514",
-      "#ED6D3D",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#D3A237",
-      "#AA8534",
-      "#95302E",
-      "#C8161D"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "明月珰",
@@ -7358,25 +4496,7 @@ window.colorsDatabase = [
     "authorHant": "傅玄",
     "sentenceFromHans": "艳歌行有女篇",
     "sentenceFromHant": "艷歌行有女篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9F5221",
-      "#EA5514",
-      "#ED6D3D",
-      "#E18A3B"
-    ],
-    "recommendedNeighbors": [
-      "#D3A237",
-      "#AA8534",
-      "#95302E",
-      "#C8161D"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "骍刚",
@@ -7404,25 +4524,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·鲁颂·閟宫",
     "sentenceFromHant": "詩經·魯頌·閟宮",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F18F60",
-      "#F29A76",
-      "#F0C2A2",
-      "#EF845D"
-    ],
-    "recommendedNeighbors": [
-      "#F2C867",
-      "#FAC03D",
-      "#D12920",
-      "#D3A237"
-    ],
-    "recommendedComplements": [
-      "#547689",
-      "#D4E5EF",
-      "#106898",
-      "#4994C4"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "赪霞",
@@ -7450,25 +4552,7 @@ window.colorsDatabase = [
     "authorHant": "劉崧",
     "sentenceFromHans": "楚酒苦如蘗歌",
     "sentenceFromHant": "楚酒苦如蘗歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#EF845D",
-      "#F29A76",
-      "#ED6D3D",
-      "#F5B087"
-    ],
-    "recommendedNeighbors": [
-      "#F2C867",
-      "#FAC03D",
-      "#C8161D",
-      "#BE8A2F"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#D4DDE1",
-      "#BDCBD2",
-      "#106898"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赪尾",
@@ -7496,25 +4580,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·周南·汝坟",
     "sentenceFromHant": "詩經·周南·汝墳",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#EE7959",
-      "#F29A76",
-      "#F18F60",
-      "#ED6D46"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#DB9B34",
-      "#E60012",
-      "#F091A0"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#A2D2E2",
-      "#284852",
-      "#D4DDE1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱柿",
@@ -7542,25 +4608,7 @@ window.colorsDatabase = [
     "authorHant": "王逸",
     "sentenceFromHans": "荔支赋",
     "sentenceFromHant": "荔支賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#EE7959",
-      "#ED6D3D",
-      "#EF845D",
-      "#E94829"
-    ],
-    "recommendedNeighbors": [
-      "#DA9233",
-      "#C67915",
-      "#DDB078",
-      "#E5A84B"
-    ],
-    "recommendedComplements": [
-      "#284852",
-      "#B2BFC3",
-      "#A2D2E2",
-      "#32788A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "天球",
@@ -7588,25 +4636,7 @@ window.colorsDatabase = [
     "authorHant": "陳恭尹",
     "sentenceFromHans": "赠别陈季长",
     "sentenceFromHant": "贈別陳季長",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E0E0D0",
-      "#D5D1AE",
-      "#CAC5A0",
-      "#BFC096"
-    ],
-    "recommendedNeighbors": [
-      "#D8D1C5",
-      "#C0D09D",
-      "#C6BEB1",
-      "#D4C1A6"
-    ],
-    "recommendedComplements": [
-      "#45465E",
-      "#454659",
-      "#4A4B9D",
-      "#757CBB"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "行香子",
@@ -7634,25 +4664,7 @@ window.colorsDatabase = [
     "authorHant": "張籍",
     "sentenceFromHans": "送令狐尚书赴东都留守",
     "sentenceFromHant": "送令狐尚書赴東都留守",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#CAC5A0",
-      "#A9A082",
-      "#A99F70",
-      "#D5D1AE"
-    ],
-    "recommendedNeighbors": [
-      "#9E8368",
-      "#B49273",
-      "#EBEDDF",
-      "#99806C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "王刍",
@@ -7680,25 +4692,7 @@ window.colorsDatabase = [
     "authorHant": "鄭真",
     "sentenceFromHans": "送春",
     "sentenceFromHant": "送春",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A9A082",
-      "#877D52",
-      "#92896B",
-      "#B4A379"
-    ],
-    "recommendedNeighbors": [
-      "#9E8368",
-      "#B49273",
-      "#906C4A",
-      "#99806C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#757CBB",
-      "#5976BA"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "荩箧",
@@ -7726,25 +4720,7 @@ window.colorsDatabase = [
     "authorHant": "元稹",
     "sentenceFromHans": "遣悲怀三首",
     "sentenceFromHant": "遣悲懷三首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7F754C",
-      "#756C4B",
-      "#A99F70",
-      "#92896B"
-    ],
-    "recommendedNeighbors": [
-      "#9E8368",
-      "#906C4A",
-      "#B49273",
-      "#7C5B3E"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#757CBB",
-      "#5976BA"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "赤灵",
@@ -7772,25 +4748,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "南都赋",
     "sentenceFromHant": "南都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#873424",
-      "#984F31",
-      "#8F3D2C",
-      "#81492C"
-    ],
-    "recommendedNeighbors": [
-      "#DA9233",
-      "#C67915",
-      "#662B2F",
-      "#B4884D"
-    ],
-    "recommendedComplements": [
-      "#A2D2E2",
-      "#284852",
-      "#B2BFC3",
-      "#98B6C2"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "丹秫",
@@ -7818,25 +4776,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·考工记",
     "sentenceFromHant": "周禮·考工記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8F3D2C",
-      "#662B1F",
-      "#954024",
-      "#B13B2E"
-    ],
-    "recommendedNeighbors": [
-      "#B81A35",
-      "#D9883D",
-      "#D08635",
-      "#E18A3B"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "术兰",
@@ -7864,25 +4804,7 @@ window.colorsDatabase = [
     "authorHant": "陸翽",
     "sentenceFromHans": "邺中记",
     "sentenceFromHant": "鄴中記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#873424",
-      "#8F3D2C",
-      "#4C1E1A",
-      "#5B3222"
-    ],
-    "recommendedNeighbors": [
-      "#5F4321",
-      "#906C4A",
-      "#B81A35",
-      "#D08635"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "麒麟竭",
@@ -7910,25 +4832,7 @@ window.colorsDatabase = [
     "authorHant": "蘇頌",
     "sentenceFromHans": "本草图经",
     "sentenceFromHant": "本草圖經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#662B1F",
-      "#683632",
-      "#873424",
-      "#95302E"
-    ],
-    "recommendedNeighbors": [
-      "#7C461E",
-      "#BC6E37",
-      "#9F6027",
-      "#7C5B3E"
-    ],
-    "recommendedComplements": [
-      "#108B96",
-      "#A4C9CC",
-      "#6CA8AF",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "柔蓝",
@@ -7956,25 +4860,7 @@ window.colorsDatabase = [
     "authorHant": "方乾",
     "sentenceFromHans": "赠江上老人",
     "sentenceFromHant": "贈江上老人",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#12507B",
-      "#06436F",
-      "#003D74",
-      "#006D87"
-    ],
-    "recommendedNeighbors": [
-      "#007175",
-      "#12264F",
-      "#226B68",
-      "#1A2847"
-    ],
-    "recommendedComplements": [
-      "#BEB1AA",
-      "#945635",
-      "#CC5D20",
-      "#CC5D20"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "碧城",
@@ -8002,25 +4888,7 @@ window.colorsDatabase = [
     "authorHant": "李昉",
     "sentenceFromHans": "太平御览",
     "sentenceFromHant": "太平御覽",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#106898",
-      "#06436F",
-      "#3271AE",
-      "#003D74"
-    ],
-    "recommendedNeighbors": [
-      "#108B96",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ],
-    "recommendedComplements": [
-      "#A8A19C",
-      "#F0C2A2",
-      "#BC6E37",
-      "#7C461E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "蓝采和",
@@ -8048,25 +4916,7 @@ window.colorsDatabase = [
     "authorHant": "藍採和",
     "sentenceFromHans": "踏歌",
     "sentenceFromHant": "踏歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#003D74",
-      "#003460",
-      "#106898",
-      "#12507B"
-    ],
-    "recommendedNeighbors": [
-      "#108B96",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ],
-    "recommendedComplements": [
-      "#A8A19C",
-      "#F0C2A2",
-      "#BC6E37",
-      "#7C461E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "帝释青",
@@ -8094,25 +4944,7 @@ window.colorsDatabase = [
     "authorHant": "樓鑰",
     "sentenceFromHans": "题桃源王少卿占山亭",
     "sentenceFromHant": "題桃源王少卿佔山亭",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#003D74",
-      "#06436F",
-      "#106898",
-      "#12507B"
-    ],
-    "recommendedNeighbors": [
-      "#108B96",
-      "#007175",
-      "#13393E",
-      "#226B68"
-    ],
-    "recommendedComplements": [
-      "#9F6027",
-      "#7C5B3E",
-      "#E18A3B",
-      "#B49273"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "夕岚",
@@ -8140,25 +4972,7 @@ window.colorsDatabase = [
     "authorHant": "王維",
     "sentenceFromHans": "崔濮阳兄季重前山兴",
     "sentenceFromHant": "崔濮陽兄季重前山興",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E2A2AC",
-      "#EFC4CE",
-      "#CF929E",
-      "#ECB0C1"
-    ],
-    "recommendedNeighbors": [
-      "#F0CFE3",
-      "#D24735",
-      "#C8B5B3",
-      "#BA5140"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#B1D5C8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "雌霓",
@@ -8186,25 +5000,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "七辩",
     "sentenceFromHant": "七辯",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CE8892",
-      "#E3ADB9",
-      "#BB7A8C",
-      "#E2A2AC"
-    ],
-    "recommendedNeighbors": [
-      "#BA5140",
-      "#BA5B49",
-      "#D24735",
-      "#B26D5D"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "绛纱",
@@ -8232,25 +5028,7 @@ window.colorsDatabase = [
     "authorHant": "錢起",
     "sentenceFromHans": "登刘宾客高斋",
     "sentenceFromHant": "登劉賓客高齋",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A85858",
-      "#A88787",
-      "#A35F65",
-      "#9E696D"
-    ],
-    "recommendedNeighbors": [
-      "#BD9683",
-      "#BEA89D",
-      "#A46244",
-      "#D2AF9D"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "茹藘",
@@ -8278,25 +5056,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·郑风·出其东门",
     "sentenceFromHant": "詩經·鄭風·出其東門",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9E696D",
-      "#9E4E56",
-      "#A85858",
-      "#81474C"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#B0436F",
-      "#9D858F",
-      "#8F6D5F"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#3D8E86",
-      "#206864",
-      "#88BFB8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "葱青",
@@ -8324,25 +5084,7 @@ window.colorsDatabase = [
     "authorHant": "阮籍",
     "sentenceFromHans": "东平赋",
     "sentenceFromHant": "東平賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E3EB98",
-      "#F6F9E4",
-      "#D8DE8A",
-      "#ECEBC2"
-    ],
-    "recommendedNeighbors": [
-      "#D5B45C",
-      "#D5C8A0",
-      "#F5F2E9",
-      "#D4BF89"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "少艾",
@@ -8370,25 +5112,7 @@ window.colorsDatabase = [
     "authorHant": "王炎",
     "sentenceFromHans": "题徐参议所藏唐人浴儿图",
     "sentenceFromHant": "題徐參議所藏唐人浴兒圖",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EDF1BB",
-      "#D8DE8A",
-      "#C3D94E",
-      "#F6F9E4"
-    ],
-    "recommendedNeighbors": [
-      "#EAD89A",
-      "#EBE3C7",
-      "#D5B45C",
-      "#DFD6B8"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "绮钱",
@@ -8416,25 +5140,7 @@ window.colorsDatabase = [
     "authorHant": "沈約",
     "sentenceFromHans": "咏青苔诗",
     "sentenceFromHant": "詠青苔詩",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#CDD171",
-      "#E3EB98",
-      "#EDF1BB",
-      "#ECEBC2"
-    ],
-    "recommendedNeighbors": [
-      "#D5B45C",
-      "#D5C8A0",
-      "#CAB272",
-      "#D4BF89"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "翠樽",
@@ -8462,25 +5168,7 @@ window.colorsDatabase = [
     "authorHant": "曹植",
     "sentenceFromHans": "七启",
     "sentenceFromHant": "七啟",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D8DE8A",
-      "#C3D94E",
-      "#ECEBC2",
-      "#E3EB98"
-    ],
-    "recommendedNeighbors": [
-      "#D4BF89",
-      "#BF9C46",
-      "#B3934B",
-      "#BFA670"
-    ],
-    "recommendedComplements": [
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E",
-      "#535164"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "石蜜",
@@ -8508,25 +5196,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "七辨",
     "sentenceFromHant": "七辨",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#CAB272",
-      "#D5C8A0",
-      "#BFA670",
-      "#D5B45C"
-    ],
-    "recommendedNeighbors": [
-      "#CDD171",
-      "#D8DE8A",
-      "#DDC5B8",
-      "#D2AF9D"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "沙饧",
@@ -8554,25 +5224,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "七辨",
     "sentenceFromHant": "七辨",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B3934B",
-      "#CAB272",
-      "#C6A268",
-      "#B4A379"
-    ],
-    "recommendedNeighbors": [
-      "#BD9683",
-      "#BFC096",
-      "#D2AF9D",
-      "#CDD171"
-    ],
-    "recommendedComplements": [
-      "#1A2847",
-      "#12264F",
-      "#5976BA",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "巨吕",
@@ -8600,25 +5252,7 @@ window.colorsDatabase = [
     "authorHant": "藏出版株式會社",
     "sentenceFromHans": "正法念处经",
     "sentenceFromHant": "正法念處經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A58A5F",
-      "#9E8358",
-      "#94784F",
-      "#BFA670"
-    ],
-    "recommendedNeighbors": [
-      "#A9A773",
-      "#92905D",
-      "#BD9683",
-      "#A46244"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#12264F",
-      "#1A2847"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "吉金",
@@ -8646,25 +5280,7 @@ window.colorsDatabase = [
     "authorHant": "文物",
     "sentenceFromHans": "吴王光鉴",
     "sentenceFromHant": "吳王光鑑",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C623F",
-      "#94784F",
-      "#8B7042",
-      "#81663B"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#938F4C",
-      "#B15A43",
-      "#72453A"
-    ],
-    "recommendedComplements": [
-      "#3C4654",
-      "#6B798E",
-      "#88ABDA",
-      "#6F94CD"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "山岚",
@@ -8692,25 +5308,7 @@ window.colorsDatabase = [
     "authorHant": "薛時雨",
     "sentenceFromHans": "浣溪纱·咏江山船",
     "sentenceFromHant": "浣溪紗·詠江山船",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D5E3D4",
-      "#9BB496",
-      "#CAD7C5",
-      "#81A380"
-    ],
-    "recommendedNeighbors": [
-      "#B3BDA9",
-      "#EBEEE8",
-      "#A8BF8F",
-      "#C9CFC1"
-    ],
-    "recommendedComplements": [
-      "#7D5284",
-      "#6A5B6D",
-      "#DCC7E1",
-      "#6C216D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "渌波",
@@ -8738,25 +5336,7 @@ window.colorsDatabase = [
     "authorHant": "江淹",
     "sentenceFromHans": "别赋",
     "sentenceFromHant": "別賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BED2BB",
-      "#81A380",
-      "#68945C",
-      "#CAD7C5"
-    ],
-    "recommendedNeighbors": [
-      "#B3BDA9",
-      "#A8BF8F",
-      "#90A07D",
-      "#EBEEE8"
-    ],
-    "recommendedComplements": [
-      "#6A5B6D",
-      "#DCC7E1",
-      "#7D5284",
-      "#663D74"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青楸",
@@ -8784,25 +5364,7 @@ window.colorsDatabase = [
     "authorHant": "江淹",
     "sentenceFromHans": "别赋",
     "sentenceFromHant": "別賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#778A77",
-      "#698E6A",
-      "#9BB496",
-      "#4F794A"
-    ],
-    "recommendedNeighbors": [
-      "#BECAB7",
-      "#6A8D52",
-      "#86908A",
-      "#555F4D"
-    ],
-    "recommendedComplements": [
-      "#6C216D",
-      "#7E527F",
-      "#7D5284",
-      "#9C8D9B"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "菉竹",
@@ -8830,25 +5392,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "草木疏",
     "sentenceFromHant": "草木疏",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#778A77",
-      "#81A380",
-      "#4F794A",
-      "#4C8045"
-    ],
-    "recommendedNeighbors": [
-      "#788A6F",
-      "#86908A",
-      "#686A67",
-      "#CAD7C5"
-    ],
-    "recommendedComplements": [
-      "#9C8D9B",
-      "#6C216D",
-      "#7E527F",
-      "#A6559D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "窃蓝",
@@ -8876,25 +5420,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "尔雅·释鸟",
     "sentenceFromHant": "爾雅·釋鳥",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6F94CD",
-      "#A3BBDB",
-      "#8AABCC",
-      "#6E9BC5"
-    ],
-    "recommendedNeighbors": [
-      "#A2D2E2",
-      "#757CBB",
-      "#87C0CA",
-      "#32788A"
-    ],
-    "recommendedComplements": [
-      "#C67915",
-      "#B4884D",
-      "#7C623F",
-      "#DA9233"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "监德",
@@ -8922,25 +5448,7 @@ window.colorsDatabase = [
     "authorHant": "司馬遷",
     "sentenceFromHans": "史记·天官书",
     "sentenceFromHant": "史記·天官書",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#88ABDA",
-      "#8BA3C7",
-      "#A3BBDB",
-      "#6E9BC5"
-    ],
-    "recommendedNeighbors": [
-      "#98B6C2",
-      "#A2D2E2",
-      "#4A4B9D",
-      "#32788A"
-    ],
-    "recommendedComplements": [
-      "#E5A84B",
-      "#BFA782",
-      "#94784F",
-      "#BE9457"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苍苍",
@@ -8968,25 +5476,7 @@ window.colorsDatabase = [
     "authorHant": "莊周",
     "sentenceFromHans": "逍遥游",
     "sentenceFromHant": "逍遙遊",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6F94CD",
-      "#8BA3C7",
-      "#2E59A7",
-      "#88ABDA"
-    ],
-    "recommendedNeighbors": [
-      "#4994C4",
-      "#615EA8",
-      "#4182A4",
-      "#547689"
-    ],
-    "recommendedComplements": [
-      "#FAC03D",
-      "#F2C867",
-      "#C4B798",
-      "#B3934B"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "群青",
@@ -9014,25 +5504,7 @@ window.colorsDatabase = [
     "authorHant": "樓異",
     "sentenceFromHans": "嵩山二十四咏华盖峰",
     "sentenceFromHant": "嵩山二十四詠華蓋峯",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#19325F",
-      "#3271AE",
-      "#5976BA",
-      "#6F94CD"
-    ],
-    "recommendedNeighbors": [
-      "#4A4B9D",
-      "#7F9FAF",
-      "#615EA8",
-      "#32788A"
-    ],
-    "recommendedComplements": [
-      "#AA8E59",
-      "#9E8C6B",
-      "#6D5C3D",
-      "#8B7042"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "白青",
@@ -9060,25 +5532,7 @@ window.colorsDatabase = [
     "authorHant": "蘇頌",
     "sentenceFromHans": "本草图经",
     "sentenceFromHant": "本草圖經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#B2BFC3",
-      "#D4DDE1"
-    ],
-    "recommendedNeighbors": [
-      "#8BA3C7",
-      "#6B798E",
-      "#6F94CD",
-      "#5DA39D"
-    ],
-    "recommendedComplements": [
-      "#984F31",
-      "#5B3222",
-      "#F29A76",
-      "#955A42"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "竹月",
@@ -9106,25 +5560,7 @@ window.colorsDatabase = [
     "authorHant": "張籍",
     "sentenceFromHans": "奉和舍人叔直省时思琴",
     "sentenceFromHant": "奉和舍人叔直省時思琴",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D929F",
-      "#98B6C2",
-      "#66889E",
-      "#547689"
-    ],
-    "recommendedNeighbors": [
-      "#B2B6B6",
-      "#5976BA",
-      "#5DA39D",
-      "#2E59A7"
-    ],
-    "recommendedComplements": [
-      "#422517",
-      "#D2AF9D",
-      "#BD9683",
-      "#81492C"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "空青",
@@ -9152,25 +5588,7 @@ window.colorsDatabase = [
     "authorHant": "江淹",
     "sentenceFromHans": "空青赋",
     "sentenceFromHant": "空青賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D929F",
-      "#547689",
-      "#7F9FAF",
-      "#9AA7B1"
-    ],
-    "recommendedNeighbors": [
-      "#509296",
-      "#A4C9CC",
-      "#B2B6B6",
-      "#2C2F3B"
-    ],
-    "recommendedComplements": [
-      "#A8A19C",
-      "#F0C2A2",
-      "#BC6E37",
-      "#9F5221"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "太师青",
@@ -9198,25 +5616,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "老学庵笔记",
     "sentenceFromHant": "老學庵筆記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#66889E",
-      "#7D929F",
-      "#7F9FAF",
-      "#576470"
-    ],
-    "recommendedNeighbors": [
-      "#509296",
-      "#5976BA",
-      "#1A2847",
-      "#5DA39D"
-    ],
-    "recommendedComplements": [
-      "#775039",
-      "#804C2E",
-      "#F5B087",
-      "#68361A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "缟羽",
@@ -9244,25 +5644,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字·糸部",
     "sentenceFromHant": "說文解字·糸部",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BDB2B2",
-      "#C8B5B3",
-      "#A88787",
-      "#C8B6BB"
-    ],
-    "recommendedNeighbors": [
-      "#BEB1AA",
-      "#BEA89D",
-      "#E7CAD3",
-      "#D3CBC5"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "香皮",
@@ -9290,25 +5672,7 @@ window.colorsDatabase = [
     "authorHant": "郭印",
     "sentenceFromHans": "明复作文房四物诗因用其韵。",
     "sentenceFromHant": "明復作文房四物詩因用其韻。",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C6BEB1",
-      "#DFD7C2",
-      "#C4B798",
-      "#D4C1A6"
-    ],
-    "recommendedNeighbors": [
-      "#E0DFC6",
-      "#E0E0D0",
-      "#A9A886",
-      "#A9A773"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "云母",
@@ -9336,25 +5700,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "嫦娥",
     "sentenceFromHant": "嫦娥",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D8D1C5",
-      "#AC9F8A",
-      "#C4B798",
-      "#BEA78B"
-    ],
-    "recommendedNeighbors": [
-      "#C7C6B6",
-      "#A9A886",
-      "#E0DFC6",
-      "#A9A773"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "佩玖",
@@ -9382,25 +5728,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "丘中有麻",
     "sentenceFromHant": "丘中有麻",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#92897B",
-      "#9E8C6B",
-      "#C6BEB1",
-      "#B49B7F"
-    ],
-    "recommendedNeighbors": [
-      "#C7C6B6",
-      "#A9A886",
-      "#8F6D5F",
-      "#A9A773"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "曲尘",
@@ -9428,25 +5756,7 @@ window.colorsDatabase = [
     "authorHant": "穀神子",
     "sentenceFromHans": "博异志·阎敬立",
     "sentenceFromHant": "博異志·閻敬立",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C0D695",
-      "#A9BE7B",
-      "#A8B78C",
-      "#A8B092"
-    ],
-    "recommendedNeighbors": [
-      "#E0E0D0",
-      "#BECAB7",
-      "#E0DFC6",
-      "#ECEBC2"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#615EA8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "绿沈",
@@ -9474,25 +5784,7 @@ window.colorsDatabase = [
     "authorHant": "方以智",
     "sentenceFromHans": "通雅",
     "sentenceFromHant": "通雅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#92905D",
-      "#A9A773",
-      "#877D52",
-      "#868C4E"
-    ],
-    "recommendedNeighbors": [
-      "#8B7042",
-      "#887657",
-      "#9E8358",
-      "#A58A5F"
-    ],
-    "recommendedComplements": [
-      "#454659",
-      "#45465E",
-      "#4A4B9D",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "绞衣",
@@ -9520,25 +5812,7 @@ window.colorsDatabase = [
     "authorHant": "張戩",
     "sentenceFromHans": "考声",
     "sentenceFromHant": "考聲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#877D52",
-      "#756C4B",
-      "#595333",
-      "#92896B"
-    ],
-    "recommendedNeighbors": [
-      "#906C4A",
-      "#7C5B3E",
-      "#B49273",
-      "#99806C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#5976BA",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "素綦",
@@ -9566,25 +5840,7 @@ window.colorsDatabase = [
     "authorHant": "公孫詭",
     "sentenceFromHans": "文鹿赋",
     "sentenceFromHant": "文鹿賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7F754C",
-      "#756C4B",
-      "#877D52",
-      "#938F4C"
-    ],
-    "recommendedNeighbors": [
-      "#5A4B3B",
-      "#31322C",
-      "#906C4A",
-      "#7C5B3E"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "退红",
@@ -9612,25 +5868,7 @@ window.colorsDatabase = [
     "authorHant": "方以智",
     "sentenceFromHans": "通雅·衣服·彩色",
     "sentenceFromHant": "通雅·衣服·彩色",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E4B8D5",
-      "#CC73A0",
-      "#CE93BF",
-      "#DE82A7"
-    ],
-    "recommendedNeighbors": [
-      "#ECB0C1",
-      "#EFC4CE",
-      "#DD7694",
-      "#E3ADB9"
-    ],
-    "recommendedComplements": [
-      "#86908A",
-      "#6B7D73",
-      "#819D8E",
-      "#2A6E3F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "樱花",
@@ -9658,25 +5896,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "无题四首",
     "sentenceFromHant": "無題四首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F0CFE3",
-      "#CE93BF",
-      "#CC73A0",
-      "#B95A89"
-    ],
-    "recommendedNeighbors": [
-      "#D9A0B3",
-      "#E7CAD3",
-      "#CB5C83",
-      "#ECB0C1"
-    ],
-    "recommendedComplements": [
-      "#2A6E3F",
-      "#86908A",
-      "#6B7D73",
-      "#819D8E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "丁香",
@@ -9704,25 +5924,7 @@ window.colorsDatabase = [
     "authorHant": "李璟",
     "sentenceFromHans": "摊破浣溪沙· 手卷真珠上玉钩",
     "sentenceFromHant": "攤破浣溪沙· 手捲真珠上玉鉤",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E4B8D5",
-      "#BA79B1",
-      "#A6559D",
-      "#F0CFE3"
-    ],
-    "recommendedNeighbors": [
-      "#DE82A7",
-      "#B0436F",
-      "#A73766",
-      "#9D858F"
-    ],
-    "recommendedComplements": [
-      "#2A6E3F",
-      "#86908A",
-      "#6B7D73",
-      "#698E6A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "木槿",
@@ -9750,25 +5952,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "有女同车",
     "sentenceFromHant": "有女同車",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A6559D",
-      "#CE93BF",
-      "#9C8D9B",
-      "#91828F"
-    ],
-    "recommendedNeighbors": [
-      "#B95A89",
-      "#DCC7E1",
-      "#CC73A0",
-      "#A76283"
-    ],
-    "recommendedComplements": [
-      "#698E6A",
-      "#778A77",
-      "#81A380",
-      "#2A6E3F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "余白",
@@ -9796,25 +5980,7 @@ window.colorsDatabase = [
     "authorHant": "李鬥",
     "sentenceFromHans": "扬州画舫录",
     "sentenceFromHant": "揚州畫舫錄",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#B3BDA9",
-      "#EBEEE8",
-      "#A7AAA1",
-      "#A8BF8F"
-    ],
-    "recommendedNeighbors": [
-      "#BFC1A9",
-      "#B3B59C",
-      "#9BB496",
-      "#BED2BB"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#343041"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "兰苕",
@@ -9842,25 +6008,7 @@ window.colorsDatabase = [
     "authorHant": "郭璞",
     "sentenceFromHans": "游仙诗",
     "sentenceFromHant": "遊仙詩",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A9BE7B",
-      "#A8B092",
-      "#C0D09D",
-      "#90A07D"
-    ],
-    "recommendedNeighbors": [
-      "#BFC096",
-      "#788A6F",
-      "#BEC2BC",
-      "#9D9D82"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#422256"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "碧滋",
@@ -9888,25 +6036,7 @@ window.colorsDatabase = [
     "authorHant": "江淹",
     "sentenceFromHans": "张司空华离情",
     "sentenceFromHant": "張司空華離情",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#79836C",
-      "#A8BF8F",
-      "#B3BDA9",
-      "#A8B78C"
-    ],
-    "recommendedNeighbors": [
-      "#5D8351",
-      "#68945C",
-      "#B3B59C",
-      "#868C4E"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#343041"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "葱倩",
@@ -9934,25 +6064,7 @@ window.colorsDatabase = [
     "authorHant": "謝靈運",
     "sentenceFromHans": "山居赋",
     "sentenceFromHant": "山居賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6A8D52",
-      "#779649",
-      "#79836C",
-      "#90A07D"
-    ],
-    "recommendedNeighbors": [
-      "#4E6548",
-      "#3F503B",
-      "#5D7259",
-      "#868C4E"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "云门",
@@ -9980,25 +6092,7 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "忆昔二首",
     "sentenceFromHant": "憶昔二首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4E5EF",
-      "#87C0CA",
-      "#BCD4E7",
-      "#98B6C2"
-    ],
-    "recommendedNeighbors": [
-      "#88ABDA",
-      "#A3BBDB",
-      "#6F94CD",
-      "#8BA3C7"
-    ],
-    "recommendedComplements": [
-      "#9A6655",
-      "#954024",
-      "#F8C6B5",
-      "#ED6D3D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "西子",
@@ -10026,25 +6120,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "饮湖上初晴后雨二首",
     "sentenceFromHant": "飲湖上初晴後雨二首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#A4C9CC",
-      "#5AA4AE",
-      "#6CA8AF",
-      "#A2D2E2"
-    ],
-    "recommendedNeighbors": [
-      "#6E9BC5",
-      "#8AABCC",
-      "#AED0EE",
-      "#3271AE"
-    ],
-    "recommendedComplements": [
-      "#CB523E",
-      "#BA5140",
-      "#BA5B49",
-      "#E94829"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "天水碧",
@@ -10072,25 +6148,7 @@ window.colorsDatabase = [
     "authorHant": "鮑士恭",
     "sentenceFromHans": "五国故事",
     "sentenceFromHant": "五國故事",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6CA8AF",
-      "#509296",
-      "#87C0CA",
-      "#A4C9CC"
-    ],
-    "recommendedNeighbors": [
-      "#9AA7B1",
-      "#6E9BC5",
-      "#8AABCC",
-      "#576470"
-    ],
-    "recommendedComplements": [
-      "#D24735",
-      "#BA5140",
-      "#B13B2E",
-      "#C8B5B3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "法翠",
@@ -10118,25 +6176,7 @@ window.colorsDatabase = [
     "authorHant": "張九鉞",
     "sentenceFromHans": "南窑笔记",
     "sentenceFromHant": "南窯筆記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#007175",
-      "#006D87",
-      "#106898",
-      "#226B68"
-    ],
-    "recommendedNeighbors": [
-      "#12507B",
-      "#06436F",
-      "#003D74",
-      "#003460"
-    ],
-    "recommendedComplements": [
-      "#C12C1F",
-      "#A64036",
-      "#4C1E1A",
-      "#9E2A22"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "桑蕾",
@@ -10164,25 +6204,7 @@ window.colorsDatabase = [
     "authorHant": "王炎",
     "sentenceFromHans": "春日",
     "sentenceFromHant": "春日",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EBE1A9",
-      "#ECE093",
-      "#E1D384",
-      "#E1D279"
-    ],
-    "recommendedNeighbors": [
-      "#E3EB98",
-      "#F0C2A2",
-      "#C3D94E",
-      "#F6F9E4"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#A4ABD6",
-      "#1A2847"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "太一余粮",
@@ -10210,25 +6232,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "南都赋",
     "sentenceFromHant": "南都賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D3A237",
-      "#D6BC46",
-      "#BF9C46",
-      "#D6C560"
-    ],
-    "recommendedNeighbors": [
-      "#BC6E37",
-      "#D8DE8A",
-      "#F0C2A2",
-      "#EDF1BB"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#2C2F3B",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "秋香",
@@ -10256,25 +6260,7 @@ window.colorsDatabase = [
     "authorHant": "李賀",
     "sentenceFromHans": "金铜仙人辞汉歌",
     "sentenceFromHant": "金銅仙人辭漢歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B3934B",
-      "#AA8534",
-      "#CAB272",
-      "#C0AD5E"
-    ],
-    "recommendedNeighbors": [
-      "#CDD171",
-      "#804C2E",
-      "#9F5221",
-      "#945635"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "老茯神",
@@ -10302,25 +6288,7 @@ window.colorsDatabase = [
     "authorHant": "韋應物",
     "sentenceFromHans": "咏琥珀",
     "sentenceFromHant": "詠琥珀",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BF9C46",
-      "#BE8A2F",
-      "#B3934B",
-      "#D3A237"
-    ],
-    "recommendedNeighbors": [
-      "#804C2E",
-      "#945635",
-      "#775039",
-      "#68361A"
-    ],
-    "recommendedComplements": [
-      "#1A2847",
-      "#12264F",
-      "#5976BA",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "凝脂",
@@ -10348,25 +6316,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "长恨歌",
     "sentenceFromHant": "長恨歌",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EAE4D1",
-      "#EEEAD9",
-      "#EBE3C7",
-      "#DFD6B8"
-    ],
-    "recommendedNeighbors": [
-      "#D3CBC5",
-      "#D8DE8A",
-      "#EDF1BB",
-      "#EBEDDF"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "玉色",
@@ -10394,25 +6344,7 @@ window.colorsDatabase = [
     "authorHant": "曹唐",
     "sentenceFromHans": "小游仙诗九十八首",
     "sentenceFromHant": "小遊仙詩九十八首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EEEAD9",
-      "#DFD6B8",
-      "#F5F2E9",
-      "#DFD7C2"
-    ],
-    "recommendedNeighbors": [
-      "#BFC1A9",
-      "#D3CBC5",
-      "#EBEDDF",
-      "#B3B59C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "黄润",
@@ -10440,25 +6372,7 @@ window.colorsDatabase = [
     "authorHant": "揚雄",
     "sentenceFromHans": "蜀都赋",
     "sentenceFromHant": "蜀都賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EAE4D1",
-      "#D5C8A0",
-      "#D4C9AA",
-      "#DFD7C2"
-    ],
-    "recommendedNeighbors": [
-      "#BFC1A9",
-      "#D3CBC5",
-      "#B3B59C",
-      "#BD8253"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "缣缃",
@@ -10486,25 +6400,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字·糸部",
     "sentenceFromHant": "說文解字·糸部",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4C9AA",
-      "#DFD6B8",
-      "#D4BF89",
-      "#DFD7C2"
-    ],
-    "recommendedNeighbors": [
-      "#D8DE8A",
-      "#D3CBC5",
-      "#BFC1A9",
-      "#B3B59C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "蕉月",
@@ -10532,25 +6428,7 @@ window.colorsDatabase = [
     "authorHant": "霍韜",
     "sentenceFromHans": "中秋夜饮",
     "sentenceFromHant": "中秋夜飲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#819D8E",
-      "#6B7D73",
-      "#80A492",
-      "#5F766A"
-    ],
-    "recommendedNeighbors": [
-      "#698E6A",
-      "#778A77",
-      "#81A380",
-      "#88BFB8"
-    ],
-    "recommendedComplements": [
-      "#F0CFE3",
-      "#995D7F",
-      "#420B2F",
-      "#E4B8D5"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "千山翠",
@@ -10578,25 +6456,7 @@ window.colorsDatabase = [
     "authorHant": "陸龜蒙",
     "sentenceFromHans": "秘色越器",
     "sentenceFromHant": "祕色越器",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5F766A",
-      "#819D8E",
-      "#86908A",
-      "#80A492"
-    ],
-    "recommendedNeighbors": [
-      "#698E6A",
-      "#778A77",
-      "#88BFB8",
-      "#5DA39D"
-    ],
-    "recommendedComplements": [
-      "#995D7F",
-      "#F0CFE3",
-      "#CC73A0",
-      "#B95A89"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "结绿",
@@ -10624,25 +6484,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "与韩荆州书",
     "sentenceFromHant": "與韓荊州書",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#686A67",
-      "#6C8650",
-      "#79836C",
-      "#6A8D52"
-    ],
-    "recommendedNeighbors": [
-      "#4F794A",
-      "#4C8045",
-      "#31322C",
-      "#81A380"
-    ],
-    "recommendedComplements": [
-      "#422256",
-      "#9B8EA9",
-      "#BBA1CB",
-      "#D3CCD6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "绿云",
@@ -10670,25 +6512,7 @@ window.colorsDatabase = [
     "authorHant": "杜牧",
     "sentenceFromHans": "阿房宫赋",
     "sentenceFromHant": "阿房宮賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#31322C",
-      "#7A7B78",
-      "#79836C",
-      "#555F4D"
-    ],
-    "recommendedNeighbors": [
-      "#686A67",
-      "#788A6F",
-      "#919177",
-      "#9D9D82"
-    ],
-    "recommendedComplements": [
-      "#343041",
-      "#9B8EA9",
-      "#535164",
-      "#422256"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "藕丝秋半",
@@ -10716,25 +6540,7 @@ window.colorsDatabase = [
     "authorHant": "元稹",
     "sentenceFromHans": "白衣裳二首",
     "sentenceFromHant": "白衣裳二首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BEB1AA",
-      "#A8A19C",
-      "#BEA89D",
-      "#C6BEB1"
-    ],
-    "recommendedNeighbors": [
-      "#C8B5B3",
-      "#A9A082",
-      "#D5C8A0",
-      "#DFD6B8"
-    ],
-    "recommendedComplements": [
-      "#9AA7B1",
-      "#EAEEF1",
-      "#12507B",
-      "#06436F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "苍烟落照",
@@ -10762,25 +6568,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "鹧鸪天",
     "sentenceFromHant": "鷓鴣天",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BDB2B2",
-      "#A88787",
-      "#B27777",
-      "#DAA9A9"
-    ],
-    "recommendedNeighbors": [
-      "#D3CBC5",
-      "#A8A19C",
-      "#C8B6BB",
-      "#99806C"
-    ],
-    "recommendedComplements": [
-      "#6CA8AF",
-      "#13393E",
-      "#5AA4AE",
-      "#108B96"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "红藤杖",
@@ -10808,25 +6596,7 @@ window.colorsDatabase = [
     "authorHant": "白居易",
     "sentenceFromHans": "红藤杖",
     "sentenceFromHant": "紅藤杖",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9D858F",
-      "#76555D",
-      "#C8B6BB",
-      "#5C4F55"
-    ],
-    "recommendedNeighbors": [
-      "#A88787",
-      "#BDB2B2",
-      "#B27777",
-      "#A85858"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫鼠",
@@ -10854,25 +6624,7 @@ window.colorsDatabase = [
     "authorHant": "岑參",
     "sentenceFromHans": "赵将军歌",
     "sentenceFromHant": "趙將軍歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#91828F",
-      "#7E527F",
-      "#9C8D9B",
-      "#A6559D"
-    ],
-    "recommendedNeighbors": [
-      "#6A5B6D",
-      "#5C4F55",
-      "#814662",
-      "#A76283"
-    ],
-    "recommendedComplements": [
-      "#698E6A",
-      "#778A77",
-      "#2A6E3F",
-      "#81A380"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄粱",
@@ -10900,25 +6652,7 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "赠卫八处士",
     "sentenceFromHant": "贈衛八處士",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#B4A379",
-      "#D4C9AA",
-      "#BFA782",
-      "#D5C8A0"
-    ],
-    "recommendedNeighbors": [
-      "#BFC096",
-      "#DDC5B8",
-      "#BEB1AA",
-      "#BD9683"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "蒸栗",
@@ -10946,25 +6680,7 @@ window.colorsDatabase = [
     "authorHant": "史遊",
     "sentenceFromHans": "急就篇",
     "sentenceFromHant": "急就篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9E8358",
-      "#AA8E59",
-      "#94784F",
-      "#9E8C6B"
-    ],
-    "recommendedNeighbors": [
-      "#BC836B",
-      "#938F4C",
-      "#8F6D5F",
-      "#955A42"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "射干",
@@ -10992,25 +6708,7 @@ window.colorsDatabase = [
     "authorHant": "秦宋玉",
     "sentenceFromHans": "高唐赋",
     "sentenceFromHant": "高唐賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#896D47",
-      "#81663B",
-      "#644D31",
-      "#8B7042"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#72453A",
-      "#B15A43",
-      "#938F4C"
-    ],
-    "recommendedComplements": [
-      "#88ABDA",
-      "#A3BBDB",
-      "#1E2732",
-      "#3C4654"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "油葫芦",
@@ -11038,25 +6736,7 @@ window.colorsDatabase = [
     "authorHant": "蔣廷錫",
     "sentenceFromHans": "清宫鸟谱",
     "sentenceFromHant": "清宮鳥譜",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C623F",
-      "#81663B",
-      "#7C5B3E",
-      "#896D47"
-    ],
-    "recommendedNeighbors": [
-      "#72453A",
-      "#B15A43",
-      "#662B1F",
-      "#B26D5D"
-    ],
-    "recommendedComplements": [
-      "#1E2732",
-      "#354E6B",
-      "#88ABDA",
-      "#A3BBDB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "卵色",
@@ -11084,25 +6764,7 @@ window.colorsDatabase = [
     "authorHant": "沈青箱",
     "sentenceFromHans": "过台城感旧",
     "sentenceFromHant": "過臺城感舊",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BED2BB",
-      "#9BB496",
-      "#CAD7C5",
-      "#81A380"
-    ],
-    "recommendedNeighbors": [
-      "#EBEEE8",
-      "#B3BDA9",
-      "#6A8D52",
-      "#A8BF8F"
-    ],
-    "recommendedComplements": [
-      "#6C216D",
-      "#7E527F",
-      "#7D5284",
-      "#6A5B6D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "葭菼",
@@ -11130,25 +6792,7 @@ window.colorsDatabase = [
     "authorHant": "張衡",
     "sentenceFromHans": "东京赋",
     "sentenceFromHant": "東京賦",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BECAB7",
-      "#BEC2BC",
-      "#BED2BB",
-      "#9BB496"
-    ],
-    "recommendedNeighbors": [
-      "#A8B78C",
-      "#A7AAA1",
-      "#698E6A",
-      "#C0D09D"
-    ],
-    "recommendedComplements": [
-      "#D3CCD6",
-      "#A67EB7",
-      "#663D74",
-      "#DCC7E1"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "冰台",
@@ -11176,25 +6820,7 @@ window.colorsDatabase = [
     "authorHant": "徐燦",
     "sentenceFromHans": "满江红",
     "sentenceFromHant": "滿江紅",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BEC2BC",
-      "#CAD7C5",
-      "#B3BDA9",
-      "#EBEEE8"
-    ],
-    "recommendedNeighbors": [
-      "#C0D09D",
-      "#81A380",
-      "#BEC2B3",
-      "#A9BE7B"
-    ],
-    "recommendedComplements": [
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6",
-      "#A67EB7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "青古",
@@ -11222,25 +6848,7 @@ window.colorsDatabase = [
     "authorHant": "冼寶榦",
     "sentenceFromHans": "佛山忠义乡志",
     "sentenceFromHant": "佛山忠義鄉志",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C9CFC1",
-      "#A8BF8F",
-      "#90A07D",
-      "#BECAB7"
-    ],
-    "recommendedNeighbors": [
-      "#9BB496",
-      "#BED2BB",
-      "#EBEDDF",
-      "#5D7259"
-    ],
-    "recommendedComplements": [
-      "#9B8EA9",
-      "#422256",
-      "#BBA1CB",
-      "#D3CCD6"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "栾华",
@@ -11268,25 +6876,7 @@ window.colorsDatabase = [
     "authorHant": "欒華",
     "sentenceFromHans": "本草图经",
     "sentenceFromHant": "本草圖經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#AA9649",
-      "#CAB272",
-      "#BF9C46",
-      "#B3934B"
-    ],
-    "recommendedNeighbors": [
-      "#B49273",
-      "#906C4A",
-      "#BD8253",
-      "#D9883D"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#5976BA",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "大赤",
@@ -11314,25 +6904,7 @@ window.colorsDatabase = [
     "authorHant": "鄭玄",
     "sentenceFromHans": "周礼·春官·巾车·注",
     "sentenceFromHant": "周禮·春官·巾車·注",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C0AD5E",
-      "#B3934B",
-      "#BF9C46",
-      "#A99F70"
-    ],
-    "recommendedNeighbors": [
-      "#906C4A",
-      "#B49273",
-      "#7C5B3E",
-      "#BD8253"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#5976BA",
-      "#757CBB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "佛赤",
@@ -11360,25 +6932,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "中国绘画雕塑建筑",
     "sentenceFromHant": "中國繪畫雕塑建築",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#873424",
-      "#662B1F",
-      "#A64036",
-      "#B13B2E"
-    ],
-    "recommendedNeighbors": [
-      "#906C4A",
-      "#D9883D",
-      "#D08635",
-      "#B81A35"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "蜜褐",
@@ -11406,25 +6960,7 @@ window.colorsDatabase = [
     "authorHant": "程敏政",
     "sentenceFromHans": "丹徒王玺家蜜 褐莲卷追赋明",
     "sentenceFromHant": "丹徒王璽家蜜 褐蓮卷追賦明",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#72453A",
-      "#662B2F",
-      "#4C1E1A",
-      "#95302E"
-    ],
-    "recommendedNeighbors": [
-      "#76555D",
-      "#7C5B3E",
-      "#9F5221",
-      "#903754"
-    ],
-    "recommendedComplements": [
-      "#108B96",
-      "#A4C9CC",
-      "#509296",
-      "#007175"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "孔雀蓝",
@@ -11452,25 +6988,7 @@ window.colorsDatabase = [
     "authorHant": "張九鉞",
     "sentenceFromHans": "南窑笔记",
     "sentenceFromHant": "南窯筆記",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4182A4",
-      "#6E9BC5",
-      "#3271AE",
-      "#8AABCC"
-    ],
-    "recommendedNeighbors": [
-      "#5976BA",
-      "#509296",
-      "#226B68",
-      "#206864"
-    ],
-    "recommendedComplements": [
-      "#9F5221",
-      "#775039",
-      "#804C2E",
-      "#F5B087"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "吐绶蓝",
@@ -11498,25 +7016,7 @@ window.colorsDatabase = [
     "authorHant": "任昉",
     "sentenceFromHans": "吐绶鸟",
     "sentenceFromHant": "吐綬鳥",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4994C4",
-      "#547689",
-      "#32788A",
-      "#3271AE"
-    ],
-    "recommendedNeighbors": [
-      "#5976BA",
-      "#1A2847",
-      "#226B68",
-      "#12264F"
-    ],
-    "recommendedComplements": [
-      "#BEB1AA",
-      "#945635",
-      "#CC5D20",
-      "#CC5D20"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鱼师青",
@@ -11544,25 +7044,7 @@ window.colorsDatabase = [
     "authorHant": "陸佃",
     "sentenceFromHans": "埤雅",
     "sentenceFromHant": "埤雅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#284852",
-      "#4182A4",
-      "#5AA4AE",
-      "#13393E"
-    ],
-    "recommendedNeighbors": [
-      "#354E6B",
-      "#88BFB8",
-      "#1E2732",
-      "#6F94CD"
-    ],
-    "recommendedComplements": [
-      "#DD6B4F",
-      "#72453A",
-      "#F3A694",
-      "#EE7959"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "软翠",
@@ -11590,25 +7072,7 @@ window.colorsDatabase = [
     "authorHant": "程公許",
     "sentenceFromHans": "解缆凌云快晴",
     "sentenceFromHant": "解纜凌雲快晴",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#007175",
-      "#108B96",
-      "#106898",
-      "#06436F"
-    ],
-    "recommendedNeighbors": [
-      "#12264F",
-      "#19325F",
-      "#2E59A7",
-      "#354E6B"
-    ],
-    "recommendedComplements": [
-      "#DD6B4F",
-      "#72453A",
-      "#F3A694",
-      "#EE7959"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "浅云",
@@ -11636,25 +7100,7 @@ window.colorsDatabase = [
     "authorHant": "雁字三十首次韻",
     "sentenceFromHans": "雁字三十首次韵",
     "sentenceFromHant": "雁字三十首次韻",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4DDE1",
-      "#BDCBD2",
-      "#D4E5EF",
-      "#9AA7B1"
-    ],
-    "recommendedNeighbors": [
-      "#A4C9CC",
-      "#6CA8AF",
-      "#5AA4AE",
-      "#A4ABD6"
-    ],
-    "recommendedComplements": [
-      "#7C461E",
-      "#D3CBC5",
-      "#BD8253",
-      "#A8A19C"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "素采",
@@ -11682,25 +7128,7 @@ window.colorsDatabase = [
     "authorHant": "林環",
     "sentenceFromHans": "卢沟晓日",
     "sentenceFromHant": "盧溝曉日",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BDCBD2",
-      "#B2BFC3",
-      "#EAEEF1",
-      "#98B6C2"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#5DA39D",
-      "#5976BA",
-      "#3D8E86"
-    ],
-    "recommendedComplements": [
-      "#BC836B",
-      "#EA5514",
-      "#984F31",
-      "#A46244"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "影青",
@@ -11728,25 +7156,7 @@ window.colorsDatabase = [
     "authorHant": "劉子芬",
     "sentenceFromHans": "竹园陶说",
     "sentenceFromHant": "竹園陶說",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4DDE1",
-      "#98B6C2",
-      "#B2BFC3",
-      "#9AA7B1"
-    ],
-    "recommendedNeighbors": [
-      "#B2B6B6",
-      "#5976BA",
-      "#5DA39D",
-      "#88BFB8"
-    ],
-    "recommendedComplements": [
-      "#422517",
-      "#D2AF9D",
-      "#BD9683",
-      "#81492C"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "逍遥游",
@@ -11774,25 +7184,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "石苍舒醉墨堂",
     "sentenceFromHant": "石蒼舒醉墨堂",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BDCBD2",
-      "#98B6C2",
-      "#D4DDE1",
-      "#7F9FAF"
-    ],
-    "recommendedNeighbors": [
-      "#5DA39D",
-      "#88BFB8",
-      "#8BA3C7",
-      "#6B798E"
-    ],
-    "recommendedComplements": [
-      "#ED6D46",
-      "#DA9E8C",
-      "#EE7959",
-      "#9A6655"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "醽醁",
@@ -11820,25 +7212,7 @@ window.colorsDatabase = [
     "authorHant": "周紫芝",
     "sentenceFromHans": "千秋岁·生日",
     "sentenceFromHant": "千秋歲·生日",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#99BCAC",
-      "#80A492",
-      "#819D8E",
-      "#B1D5C8"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#5DA39D",
-      "#B2B6B6",
-      "#3D8E86"
-    ],
-    "recommendedComplements": [
-      "#B83570",
-      "#5C4F55",
-      "#814662",
-      "#602641"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "翠涛",
@@ -11866,25 +7240,7 @@ window.colorsDatabase = [
     "authorHant": "陳著",
     "sentenceFromHans": "烛影摇红·寿 元实通判母",
     "sentenceFromHant": "燭影搖紅·壽 元實通判母",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#80A492",
-      "#86908A",
-      "#6B7D73",
-      "#5F766A"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#698E6A",
-      "#5DA39D",
-      "#778A77"
-    ],
-    "recommendedComplements": [
-      "#CC73A0",
-      "#B95A89",
-      "#995D7F",
-      "#A76283"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "青梅",
@@ -11912,25 +7268,7 @@ window.colorsDatabase = [
     "authorHant": "蔡伸",
     "sentenceFromHans": "菩萨蛮",
     "sentenceFromHant": "菩薩蠻",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#698E6A",
-      "#81A380",
-      "#5D7259",
-      "#4F794A"
-    ],
-    "recommendedNeighbors": [
-      "#788A6F",
-      "#686A67",
-      "#BEC2BC",
-      "#86908A"
-    ],
-    "recommendedComplements": [
-      "#6C216D",
-      "#7E527F",
-      "#9C8D9B",
-      "#A6559D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "翕赩",
@@ -11958,25 +7296,7 @@ window.colorsDatabase = [
     "authorHant": "李白",
     "sentenceFromHans": "君子有所思行",
     "sentenceFromHant": "君子有所思行",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6B7D73",
-      "#819D8E",
-      "#80A492",
-      "#86908A"
-    ],
-    "recommendedNeighbors": [
-      "#88BFB8",
-      "#698E6A",
-      "#5DA39D",
-      "#3D8E86"
-    ],
-    "recommendedComplements": [
-      "#CC73A0",
-      "#B95A89",
-      "#A76283",
-      "#5C4F55"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "九斤黄",
@@ -12004,25 +7324,7 @@ window.colorsDatabase = [
     "authorHant": "薛振東",
     "sentenceFromHans": "南汇县志",
     "sentenceFromHant": "南匯縣志",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1C199",
-      "#D2A36C",
-      "#DB9C5E",
-      "#DDBB99"
-    ],
-    "recommendedNeighbors": [
-      "#DA9E8C",
-      "#ECE093",
-      "#D77F66",
-      "#DD6B4F"
-    ],
-    "recommendedComplements": [
-      "#1E2732",
-      "#354E6B",
-      "#88ABDA",
-      "#A3BBDB"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "杏子",
@@ -12050,25 +7352,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "蝶恋花",
     "sentenceFromHant": "蝶戀花",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DB9B34",
-      "#D08635",
-      "#E5A84B",
-      "#D9883D"
-    ],
-    "recommendedNeighbors": [
-      "#954024",
-      "#ED6D46",
-      "#D77F66",
-      "#DD6B4F"
-    ],
-    "recommendedComplements": [
-      "#88ABDA",
-      "#A3BBDB",
-      "#1E2732",
-      "#3C4654"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "媚蝶",
@@ -12096,25 +7380,7 @@ window.colorsDatabase = [
     "authorHant": "劉筠",
     "sentenceFromHans": "代意",
     "sentenceFromHant": "代意",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BD8253",
-      "#9F6027",
-      "#D08635",
-      "#945635"
-    ],
-    "recommendedNeighbors": [
-      "#B13B2E",
-      "#D5B45C",
-      "#A64036",
-      "#CAB272"
-    ],
-    "recommendedComplements": [
-      "#12507B",
-      "#06436F",
-      "#9AA7B1",
-      "#66889E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "韎韐",
@@ -12142,25 +7408,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "瞻彼洛矣",
     "sentenceFromHant": "瞻彼洛矣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C461E",
-      "#9F6027",
-      "#CC5D20",
-      "#CC5D20"
-    ],
-    "recommendedNeighbors": [
-      "#9E2A22",
-      "#D12920",
-      "#BF9C46",
-      "#95302E"
-    ],
-    "recommendedComplements": [
-      "#4994C4",
-      "#7D929F",
-      "#66889E",
-      "#547689"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "东方既白",
@@ -12188,25 +7436,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "赤壁赋",
     "sentenceFromHant": "赤壁賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8AABCC",
-      "#A3BBDB",
-      "#6F94CD",
-      "#6E9BC5"
-    ],
-    "recommendedNeighbors": [
-      "#98B6C2",
-      "#A2D2E2",
-      "#B2BFC3",
-      "#4A4B9D"
-    ],
-    "recommendedComplements": [
-      "#E5A84B",
-      "#BFA782",
-      "#94784F",
-      "#BE9457"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "绀宇",
@@ -12234,25 +7464,7 @@ window.colorsDatabase = [
     "authorHant": "文徵明",
     "sentenceFromHans": "金山诗追赋",
     "sentenceFromHant": "金山詩追賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#003460",
-      "#06436F",
-      "#106898",
-      "#12507B"
-    ],
-    "recommendedNeighbors": [
-      "#108B96",
-      "#007175",
-      "#13393E",
-      "#226B68"
-    ],
-    "recommendedComplements": [
-      "#9F6027",
-      "#7C5B3E",
-      "#E18A3B",
-      "#B49273"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "佛头青",
@@ -12280,25 +7492,7 @@ window.colorsDatabase = [
     "authorHant": "白玉蟾",
     "sentenceFromHans": "景泰晚眺",
     "sentenceFromHant": "景泰晚眺",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#12264F",
-      "#1A2847",
-      "#2E59A7",
-      "#3271AE"
-    ],
-    "recommendedNeighbors": [
-      "#4A4B9D",
-      "#284852",
-      "#32788A",
-      "#45465E"
-    ],
-    "recommendedComplements": [
-      "#AA8E59",
-      "#9E8C6B",
-      "#6D5C3D",
-      "#8B7042"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "花青",
@@ -12326,25 +7520,7 @@ window.colorsDatabase = [
     "authorHant": "趙以夫",
     "sentenceFromHans": "忆旧游慢",
     "sentenceFromHant": "憶舊遊慢",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#19325F",
-      "#12264F",
-      "#151D29",
-      "#354E6B"
-    ],
-    "recommendedNeighbors": [
-      "#4182A4",
-      "#547689",
-      "#106898",
-      "#615EA8"
-    ],
-    "recommendedComplements": [
-      "#D3A237",
-      "#BFA670",
-      "#AA8534",
-      "#FAC03D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "弗肯红",
@@ -12372,25 +7548,7 @@ window.colorsDatabase = [
     "authorHant": "袁文",
     "sentenceFromHans": "瓮牗闲评",
     "sentenceFromHant": "甕牗閑評",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#DDBB99",
-      "#E1C199",
-      "#D4C1A6",
-      "#DDC5B8"
-    ],
-    "recommendedNeighbors": [
-      "#EEEAD9",
-      "#EBE1A9",
-      "#E1D384",
-      "#C0AD5E"
-    ],
-    "recommendedComplements": [
-      "#6E9BC5",
-      "#576470",
-      "#3271AE",
-      "#AED0EE"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "赤璋",
@@ -12418,25 +7576,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·春官·大宗伯",
     "sentenceFromHant": "周禮·春官·大宗伯",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#DDBB99",
-      "#DDB078",
-      "#D2A36C",
-      "#ECD9C7"
-    ],
-    "recommendedNeighbors": [
-      "#DA9E8C",
-      "#ECE093",
-      "#D77F66",
-      "#DD6B4F"
-    ],
-    "recommendedComplements": [
-      "#1E2732",
-      "#354E6B",
-      "#88ABDA",
-      "#A3BBDB"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "茧色",
@@ -12464,25 +7604,7 @@ window.colorsDatabase = [
     "authorHant": "丁復",
     "sentenceFromHans": "送僧还径山",
     "sentenceFromHant": "送僧還徑山",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BE9457",
-      "#BFA670",
-      "#B4884D",
-      "#D2A36C"
-    ],
-    "recommendedNeighbors": [
-      "#BC836B",
-      "#955A42",
-      "#938F4C",
-      "#984F31"
-    ],
-    "recommendedComplements": [
-      "#6B798E",
-      "#6F94CD",
-      "#8BA3C7",
-      "#151D29"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "密陀僧",
@@ -12510,25 +7632,7 @@ window.colorsDatabase = [
     "authorHant": "陳楠",
     "sentenceFromHans": "金丹诗诀",
     "sentenceFromHant": "金丹詩訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BF9C46",
-      "#BFA670",
-      "#AA8E59",
-      "#AA9649"
-    ],
-    "recommendedNeighbors": [
-      "#775039",
-      "#CDD171",
-      "#804C2E",
-      "#945635"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "银朱",
@@ -12556,25 +7660,7 @@ window.colorsDatabase = [
     "authorHant": "柳貫",
     "sentenceFromHans": "赠别宋季任赴 甘肃提举二十韵",
     "sentenceFromHant": "贈別宋季任赴 甘肅提舉二十韻",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C12C1F",
-      "#9E2A22",
-      "#C8161D",
-      "#B93A26"
-    ],
-    "recommendedNeighbors": [
-      "#9F5221",
-      "#68361A",
-      "#DD7694",
-      "#BC6E37"
-    ],
-    "recommendedComplements": [
-      "#509296",
-      "#007175",
-      "#108B96",
-      "#A4C9CC"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "胭脂虫",
@@ -12602,25 +7688,7 @@ window.colorsDatabase = [
     "authorHant": "繆公恩",
     "sentenceFromHans": "洋红",
     "sentenceFromHant": "洋紅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A72126",
-      "#8F1D22",
-      "#C8161D",
-      "#7C191E"
-    ],
-    "recommendedNeighbors": [
-      "#984F31",
-      "#EA5514",
-      "#CB5C83",
-      "#CC5D20"
-    ],
-    "recommendedComplements": [
-      "#226B68",
-      "#206864",
-      "#B2B6B6",
-      "#5DA39D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱樱",
@@ -12648,25 +7716,7 @@ window.colorsDatabase = [
     "authorHant": "左思",
     "sentenceFromHans": "三都赋",
     "sentenceFromHant": "三都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C191E",
-      "#A72126",
-      "#AB1D22",
-      "#822327"
-    ],
-    "recommendedNeighbors": [
-      "#984F31",
-      "#5B3222",
-      "#A73766",
-      "#ED6D3D"
-    ],
-    "recommendedComplements": [
-      "#206864",
-      "#226B68",
-      "#5DA39D",
-      "#B2B6B6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "爵头",
@@ -12694,25 +7744,7 @@ window.colorsDatabase = [
     "authorHant": "鄭玄",
     "sentenceFromHans": "仪礼注疏",
     "sentenceFromHant": "儀禮註疏",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C191E",
-      "#8F1D22",
-      "#822327",
-      "#A72126"
-    ],
-    "recommendedNeighbors": [
-      "#5B3222",
-      "#984F31",
-      "#68361A",
-      "#422517"
-    ],
-    "recommendedComplements": [
-      "#206864",
-      "#226B68",
-      "#5DA39D",
-      "#B2B6B6"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "甘石",
@@ -12740,25 +7772,7 @@ window.colorsDatabase = [
     "authorHant": "李時珍",
     "sentenceFromHans": "本草纲目",
     "sentenceFromHant": "本草綱目",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#C8B5B3",
-      "#A88787",
-      "#EFEFEF",
-      "#B27777"
-    ],
-    "recommendedNeighbors": [
-      "#BEA89D",
-      "#BEB1AA",
-      "#928187",
-      "#BD9683"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "迷楼灰",
@@ -12786,25 +7800,7 @@ window.colorsDatabase = [
     "authorHant": "曹勳",
     "sentenceFromHans": "隋堤柳",
     "sentenceFromHant": "隋堤柳",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9C8D9B",
-      "#594C57",
-      "#A6559D",
-      "#BA79B1"
-    ],
-    "recommendedNeighbors": [
-      "#A76283",
-      "#5C4F55",
-      "#9D858F",
-      "#DCC7E1"
-    ],
-    "recommendedComplements": [
-      "#698E6A",
-      "#778A77",
-      "#81A380",
-      "#2A6E3F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鸦雏",
@@ -12832,25 +7828,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "西洲曲",
     "sentenceFromHant": "西洲曲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7D5284",
-      "#7E527F",
-      "#663D74",
-      "#A67EB7"
-    ],
-    "recommendedNeighbors": [
-      "#594C57",
-      "#9B8EA9",
-      "#CE93BF",
-      "#995D7F"
-    ],
-    "recommendedComplements": [
-      "#9BB496",
-      "#5D7259",
-      "#3F503B",
-      "#BED2BB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "烟墨",
@@ -12878,25 +7856,7 @@ window.colorsDatabase = [
     "authorHant": "蕭綱",
     "sentenceFromHans": "与湘东王书",
     "sentenceFromHant": "與湘東王書",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#814662",
-      "#9D858F",
-      "#995D7F",
-      "#928187"
-    ],
-    "recommendedNeighbors": [
-      "#594C57",
-      "#7C4449",
-      "#81474C",
-      "#9E696D"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#80A492"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "十样锦",
@@ -12924,25 +7884,7 @@ window.colorsDatabase = [
     "authorHant": "戚輔之",
     "sentenceFromHans": "佩轩楚客谈",
     "sentenceFromHant": "佩軒楚客談",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#F3A694",
-      "#F29A76",
-      "#F5B087",
-      "#EF845D"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#F091A0",
-      "#DA9233",
-      "#F6BEC8"
-    ],
-    "recommendedComplements": [
-      "#A2D2E2",
-      "#284852",
-      "#B2BFC3",
-      "#98B6C2"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "檀唇",
@@ -12970,25 +7912,7 @@ window.colorsDatabase = [
     "authorHant": "秦韜玉",
     "sentenceFromHans": "吹笙歌",
     "sentenceFromHant": "吹笙歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D77F66",
-      "#D2AF9D",
-      "#BC836B",
-      "#DD6B4F"
-    ],
-    "recommendedNeighbors": [
-      "#E1C199",
-      "#DDB078",
-      "#BEA78B",
-      "#D4C1A6"
-    ],
-    "recommendedComplements": [
-      "#284852",
-      "#B2BFC3",
-      "#A2D2E2",
-      "#32788A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "琼琚",
@@ -13016,25 +7940,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·卫风·木瓜",
     "sentenceFromHant": "詩經·衛風·木瓜",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DD6B4F",
-      "#DA9E8C",
-      "#CB523E",
-      "#E67762"
-    ],
-    "recommendedNeighbors": [
-      "#D2A36C",
-      "#DDB078",
-      "#E1C199",
-      "#DD6B7B"
-    ],
-    "recommendedComplements": [
-      "#284852",
-      "#32788A",
-      "#006D87",
-      "#B2BFC3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "棠梨",
@@ -13062,25 +7968,7 @@ window.colorsDatabase = [
     "authorHant": "王翰",
     "sentenceFromHans": "棠梨墓歌",
     "sentenceFromHant": "棠梨墓歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BA5B49",
-      "#BA5140",
-      "#B26D5D",
-      "#955A42"
-    ],
-    "recommendedNeighbors": [
-      "#9E4E56",
-      "#B04552",
-      "#D2A36C",
-      "#B4884D"
-    ],
-    "recommendedComplements": [
-      "#284852",
-      "#32788A",
-      "#006D87",
-      "#B2BFC3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "蜜合",
@@ -13108,25 +7996,7 @@ window.colorsDatabase = [
     "authorHant": "釋正覺",
     "sentenceFromHans": "方上人持钵乞颂",
     "sentenceFromHant": "方上人持缽乞頌",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4C9AA",
-      "#DFD6B8",
-      "#EAE4D1",
-      "#D5C8A0"
-    ],
-    "recommendedNeighbors": [
-      "#DDC5B8",
-      "#CDD171",
-      "#D2AF9D",
-      "#BFC1A9"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "假山南",
@@ -13154,25 +8024,7 @@ window.colorsDatabase = [
     "authorHant": "費著",
     "sentenceFromHans": "蜀笺谱",
     "sentenceFromHant": "蜀箋譜",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BFA782",
-      "#BEA78B",
-      "#C4B798",
-      "#D8D1C5"
-    ],
-    "recommendedNeighbors": [
-      "#D5D1AE",
-      "#DA9E8C",
-      "#E0DFC6",
-      "#C7C6B6"
-    ],
-    "recommendedComplements": [
-      "#3C4654",
-      "#6B798E",
-      "#88ABDA",
-      "#6F94CD"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "紫花布",
@@ -13200,25 +8052,7 @@ window.colorsDatabase = [
     "authorHant": "顧清",
     "sentenceFromHans": "松江府志",
     "sentenceFromHant": "松江府志",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B49B7F",
-      "#BFA782",
-      "#B49273",
-      "#D4C1A6"
-    ],
-    "recommendedNeighbors": [
-      "#CAC5A0",
-      "#D5D1AE",
-      "#DA9E8C",
-      "#B26D5D"
-    ],
-    "recommendedComplements": [
-      "#1E2732",
-      "#354E6B",
-      "#88ABDA",
-      "#A3BBDB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "沉香",
@@ -13246,25 +8080,7 @@ window.colorsDatabase = [
     "authorHant": "胡應麟",
     "sentenceFromHans": "嘲老杜",
     "sentenceFromHant": "嘲老杜",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9E8368",
-      "#B49273",
-      "#B49B7F",
-      "#906C4A"
-    ],
-    "recommendedNeighbors": [
-      "#92896B",
-      "#A9A082",
-      "#756C4B",
-      "#7F754C"
-    ],
-    "recommendedComplements": [
-      "#BCD4E7",
-      "#9AA7B1",
-      "#AED0EE",
-      "#003460"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "半见",
@@ -13292,25 +8108,7 @@ window.colorsDatabase = [
     "authorHant": "史遊",
     "sentenceFromHans": "急就篇",
     "sentenceFromHant": "急就篇",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#FFF799",
-      "#FFEE6F",
-      "#F7EEAD",
-      "#FEDC5E"
-    ],
-    "recommendedNeighbors": [
-      "#E5A84B",
-      "#DB9B34",
-      "#DA9233",
-      "#DDB078"
-    ],
-    "recommendedComplements": [
-      "#454659",
-      "#45465E",
-      "#757CBB",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "女贞黄",
@@ -13338,25 +8136,7 @@ window.colorsDatabase = [
     "authorHant": "沈曾植",
     "sentenceFromHans": "芳草·长吉多 神语，戏效其意",
     "sentenceFromHant": "芳草·長吉多 神語，戲效其意",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#ECE093",
-      "#FFF799",
-      "#FFFBC7",
-      "#ECD452"
-    ],
-    "recommendedNeighbors": [
-      "#DDB078",
-      "#E1C199",
-      "#DA9233",
-      "#DB9C5E"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#757CBB",
-      "#454659",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "绢纨",
@@ -13384,25 +8164,7 @@ window.colorsDatabase = [
     "authorHant": "張揖",
     "sentenceFromHans": "广雅·释器",
     "sentenceFromHant": "廣雅·釋器",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EBE1A9",
-      "#E1D279",
-      "#E1D384",
-      "#EAD89A"
-    ],
-    "recommendedNeighbors": [
-      "#DDB078",
-      "#E1C199",
-      "#D2A36C",
-      "#DB9C5E"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#757CBB",
-      "#2C2F3B",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "姜黄",
@@ -13430,25 +8192,7 @@ window.colorsDatabase = [
     "authorHant": "毛澄",
     "sentenceFromHans": "饮西郊归作",
     "sentenceFromHant": "飲西郊歸作",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1D279",
-      "#D6BC46",
-      "#E1D384",
-      "#D5B45C"
-    ],
-    "recommendedNeighbors": [
-      "#D2A36C",
-      "#B7D332",
-      "#D08635",
-      "#DB9C5E"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "繱犗",
@@ -13476,25 +8220,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字",
     "sentenceFromHant": "說文解字",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#5DA39D",
-      "#3D8E86",
-      "#A4C9CC",
-      "#509296"
-    ],
-    "recommendedNeighbors": [
-      "#99BCAC",
-      "#A6BAB1",
-      "#D5EBE1",
-      "#80A492"
-    ],
-    "recommendedComplements": [
-      "#DD6B7B",
-      "#C25160",
-      "#C35C6A",
-      "#F091A0"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "二绿",
@@ -13522,25 +8248,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录",
     "sentenceFromHant": "南村輟耕錄",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#88BFB8",
-      "#3D8E86",
-      "#509296",
-      "#6CA8AF"
-    ],
-    "recommendedNeighbors": [
-      "#284852",
-      "#B2BFC3",
-      "#98B6C2",
-      "#99BCAC"
-    ],
-    "recommendedComplements": [
-      "#E60012",
-      "#A35F65",
-      "#9E696D",
-      "#81474C"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "铜青",
@@ -13568,25 +8276,7 @@ window.colorsDatabase = [
     "authorHant": "楊慎",
     "sentenceFromHans": "浣溪沙",
     "sentenceFromHant": "浣溪沙",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5DA39D",
-      "#226B68",
-      "#206864",
-      "#509296"
-    ],
-    "recommendedNeighbors": [
-      "#284852",
-      "#99BCAC",
-      "#4182A4",
-      "#98B6C2"
-    ],
-    "recommendedComplements": [
-      "#9E4E56",
-      "#E60012",
-      "#A35F65",
-      "#9E696D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石绿",
@@ -13614,25 +8304,7 @@ window.colorsDatabase = [
     "authorHant": "方回",
     "sentenceFromHans": "题宣和黄头画",
     "sentenceFromHant": "題宣和黃頭畫",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#226B68",
-      "#3D8E86",
-      "#13393E",
-      "#509296"
-    ],
-    "recommendedNeighbors": [
-      "#4182A4",
-      "#106898",
-      "#4994C4",
-      "#12507B"
-    ],
-    "recommendedComplements": [
-      "#7C191E",
-      "#822327",
-      "#8F1D22",
-      "#631216"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黄琮",
@@ -13660,25 +8332,7 @@ window.colorsDatabase = [
     "authorHant": "周公旦",
     "sentenceFromHans": "周礼·春官·大宗伯",
     "sentenceFromHant": "周禮·春官·大宗伯",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A58A5F",
-      "#887657",
-      "#9E8358",
-      "#AC9F8A"
-    ],
-    "recommendedNeighbors": [
-      "#A9A773",
-      "#92905D",
-      "#A9A886",
-      "#BD9683"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#12264F",
-      "#1A2847"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "茶色",
@@ -13706,25 +8360,7 @@ window.colorsDatabase = [
     "authorHant": "梅堯臣",
     "sentenceFromHans": "送良玉人上还昆山",
     "sentenceFromHant": "送良玉人上還崑山",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#9E8358",
-      "#9E8C6B",
-      "#94784F",
-      "#A58A5F"
-    ],
-    "recommendedNeighbors": [
-      "#938F4C",
-      "#796860",
-      "#92905D",
-      "#A9A773"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "伽罗",
@@ -13752,25 +8388,7 @@ window.colorsDatabase = [
     "authorHant": "釋善住",
     "sentenceFromHans": "谷响集",
     "sentenceFromHant": "谷響集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#81663B",
-      "#8B7042",
-      "#7C623F",
-      "#896D47"
-    ],
-    "recommendedNeighbors": [
-      "#694B3C",
-      "#92905D",
-      "#81492C",
-      "#A46244"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#12264F",
-      "#1A2847"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苍艾",
@@ -13798,25 +8416,7 @@ window.colorsDatabase = [
     "authorHant": "釋文珦",
     "sentenceFromHans": "老景",
     "sentenceFromHant": "老景",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#644D31",
-      "#7C5B3E",
-      "#7C623F",
-      "#6D5C3D"
-    ],
-    "recommendedNeighbors": [
-      "#72453A",
-      "#595333",
-      "#B26D5D",
-      "#662B1F"
-    ],
-    "recommendedComplements": [
-      "#3271AE",
-      "#354E6B",
-      "#8AABCC",
-      "#6E9BC5"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "藕丝褐",
@@ -13844,25 +8444,7 @@ window.colorsDatabase = [
     "authorHant": "宋應星",
     "sentenceFromHans": "天工开物",
     "sentenceFromHant": "天工開物",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B27777",
-      "#9E696D",
-      "#BDB2B2",
-      "#A35F65"
-    ],
-    "recommendedNeighbors": [
-      "#BEA89D",
-      "#796860",
-      "#BD9683",
-      "#928187"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "葡萄褐",
@@ -13890,25 +8472,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "辍耕录·写像诀",
     "sentenceFromHant": "輟耕錄·寫像訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A35F65",
-      "#A88787",
-      "#B27777",
-      "#A85858"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#9D858F",
-      "#8F6D5F",
-      "#B0436F"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#3D8E86",
-      "#206864",
-      "#88BFB8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "苏方",
@@ -13936,25 +8500,7 @@ window.colorsDatabase = [
     "authorHant": "崔涯",
     "sentenceFromHans": "嘲妓",
     "sentenceFromHant": "嘲妓",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C4449",
-      "#9E4E56",
-      "#A35F65",
-      "#A85858"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#B0436F",
-      "#955A42",
-      "#A73766"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#3D8E86",
-      "#206864",
-      "#88BFB8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "福色",
@@ -13982,25 +8528,7 @@ window.colorsDatabase = [
     "authorHant": "李鬥",
     "sentenceFromHans": "扬州画舫录",
     "sentenceFromHant": "揚州畫舫錄",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C4449",
-      "#81474C",
-      "#683632",
-      "#822327"
-    ],
-    "recommendedNeighbors": [
-      "#5B3222",
-      "#954024",
-      "#9A6655",
-      "#955A42"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#206864",
-      "#3D8E86",
-      "#226B68"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "龙膏烛",
@@ -14028,25 +8556,7 @@ window.colorsDatabase = [
     "authorHant": "黎鶱",
     "sentenceFromHans": "七夕作",
     "sentenceFromHant": "七夕作",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CB5C83",
-      "#DD7694",
-      "#CC73A0",
-      "#D9A0B3"
-    ],
-    "recommendedNeighbors": [
-      "#CE93BF",
-      "#C35C5D",
-      "#CD7372",
-      "#DAA9A9"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "黪紫",
@@ -14074,25 +8584,7 @@ window.colorsDatabase = [
     "authorHant": "方以智",
     "sentenceFromHans": "通雅",
     "sentenceFromHant": "通雅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B95A89",
-      "#DE82A7",
-      "#B0436F",
-      "#CB5C83"
-    ],
-    "recommendedNeighbors": [
-      "#CE8892",
-      "#E2A2AC",
-      "#C35C6A",
-      "#C25160"
-    ],
-    "recommendedComplements": [
-      "#80A492",
-      "#5F766A",
-      "#819D8E",
-      "#D5EBE1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "胭脂水",
@@ -14120,25 +8612,7 @@ window.colorsDatabase = [
     "authorHant": "金朝覲",
     "sentenceFromHans": "紫丁香",
     "sentenceFromHant": "紫丁香",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CC73A0",
-      "#A76283",
-      "#B0436F",
-      "#A73766"
-    ],
-    "recommendedNeighbors": [
-      "#CE8892",
-      "#C35C6A",
-      "#C25160",
-      "#BA79B1"
-    ],
-    "recommendedComplements": [
-      "#80A492",
-      "#5F766A",
-      "#819D8E",
-      "#D5EBE1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "胭脂紫",
@@ -14166,25 +8640,7 @@ window.colorsDatabase = [
     "authorHant": "華鎮",
     "sentenceFromHans": "食樱桃思越中风俗",
     "sentenceFromHant": "食櫻桃思越中風俗",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A73766",
-      "#B83570",
-      "#903754",
-      "#CB5C83"
-    ],
-    "recommendedNeighbors": [
-      "#A35F65",
-      "#81474C",
-      "#7C4449",
-      "#662B2F"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "小红",
@@ -14212,25 +8668,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "居家必用事类全集",
     "sentenceFromHant": "居家必用事類全集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#DD6B4F",
-      "#EE7959",
-      "#ED6D46",
-      "#E94829"
-    ],
-    "recommendedNeighbors": [
-      "#E18A3B",
-      "#D9883D",
-      "#F091A0",
-      "#DB9C5E"
-    ],
-    "recommendedComplements": [
-      "#87C0CA",
-      "#32788A",
-      "#006D87",
-      "#13393E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "岱赭",
@@ -14258,25 +8696,7 @@ window.colorsDatabase = [
     "authorHant": "李林甫",
     "sentenceFromHans": "唐六典·户部尚书",
     "sentenceFromHant": "唐六典·戶部尚書",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E67762",
-      "#D77F66",
-      "#D24735",
-      "#CB523E"
-    ],
-    "recommendedNeighbors": [
-      "#D08635",
-      "#DD6B7B",
-      "#D2A36C",
-      "#DDB078"
-    ],
-    "recommendedComplements": [
-      "#32788A",
-      "#006D87",
-      "#284852",
-      "#B2BFC3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鹤顶红",
@@ -14304,25 +8724,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "山茶",
     "sentenceFromHant": "山茶",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CB523E",
-      "#B93A26",
-      "#B13B2E",
-      "#C12C1F"
-    ],
-    "recommendedNeighbors": [
-      "#DC6B82",
-      "#7C461E",
-      "#9F6027",
-      "#D9883D"
-    ],
-    "recommendedComplements": [
-      "#13393E",
-      "#5AA4AE",
-      "#6CA8AF",
-      "#87C0CA"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱殷",
@@ -14350,25 +8752,7 @@ window.colorsDatabase = [
     "authorHant": "左丘",
     "sentenceFromHans": "左传",
     "sentenceFromHant": "左傳",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B13B2E",
-      "#C12C1F",
-      "#D24735",
-      "#9E2A22"
-    ],
-    "recommendedNeighbors": [
-      "#9F6027",
-      "#D9883D",
-      "#E18A3B",
-      "#BD8253"
-    ],
-    "recommendedComplements": [
-      "#13393E",
-      "#87C0CA",
-      "#5AA4AE",
-      "#6CA8AF"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "月白",
@@ -14396,25 +8780,7 @@ window.colorsDatabase = [
     "authorHant": "宋應星",
     "sentenceFromHans": "天工开物",
     "sentenceFromHant": "天工開物",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BCD4E7",
-      "#A2D2E2",
-      "#AED0EE",
-      "#8AABCC"
-    ],
-    "recommendedNeighbors": [
-      "#5976BA",
-      "#509296",
-      "#A4ABD6",
-      "#B2B6B6"
-    ],
-    "recommendedComplements": [
-      "#775039",
-      "#804C2E",
-      "#F5B087",
-      "#68361A"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "星郎",
@@ -14442,25 +8808,7 @@ window.colorsDatabase = [
     "authorHant": "鄭谷",
     "sentenceFromHans": "锦二首",
     "sentenceFromHant": "錦二首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4E5EF",
-      "#A3BBDB",
-      "#8AABCC",
-      "#AED0EE"
-    ],
-    "recommendedNeighbors": [
-      "#A4C9CC",
-      "#A4ABD6",
-      "#5AA4AE",
-      "#6CA8AF"
-    ],
-    "recommendedComplements": [
-      "#BD8253",
-      "#99806C",
-      "#7C461E",
-      "#9F6027"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "晴山",
@@ -14488,25 +8836,7 @@ window.colorsDatabase = [
     "authorHant": "宣宗",
     "sentenceFromHans": "幸华严寺",
     "sentenceFromHant": "幸華嚴寺",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#88ABDA",
-      "#8AABCC",
-      "#8BA3C7",
-      "#6F94CD"
-    ],
-    "recommendedNeighbors": [
-      "#A2D2E2",
-      "#757CBB",
-      "#87C0CA",
-      "#B2BFC3"
-    ],
-    "recommendedComplements": [
-      "#C67915",
-      "#B4884D",
-      "#7C623F",
-      "#DA9233"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "品月",
@@ -14534,25 +8864,7 @@ window.colorsDatabase = [
     "authorHant": "楊慎",
     "sentenceFromHans": "题周昉琼枝夜醉图",
     "sentenceFromHant": "題周昉瓊枝夜醉圖",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6E9BC5",
-      "#A3BBDB",
-      "#8BA3C7",
-      "#6F94CD"
-    ],
-    "recommendedNeighbors": [
-      "#87C0CA",
-      "#A4ABD6",
-      "#5AA4AE",
-      "#757CBB"
-    ],
-    "recommendedComplements": [
-      "#DDBB99",
-      "#DB9C5E",
-      "#9E8368",
-      "#E18A3B"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "明茶褐",
@@ -14580,25 +8892,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "居家必用事类全集",
     "sentenceFromHant": "居家必用事類全集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#99806C",
-      "#B49B7F",
-      "#B49273",
-      "#906C4A"
-    ],
-    "recommendedNeighbors": [
-      "#A99F70",
-      "#877D52",
-      "#B26D5D",
-      "#BFB99C"
-    ],
-    "recommendedComplements": [
-      "#3271AE",
-      "#8AABCC",
-      "#6E9BC5",
-      "#576470"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "荆褐",
@@ -14626,25 +8920,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "居家必用事类全集",
     "sentenceFromHant": "居家必用事類全集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C5B3E",
-      "#7C623F",
-      "#896D47",
-      "#9E8368"
-    ],
-    "recommendedNeighbors": [
-      "#7F754C",
-      "#AA9649",
-      "#877D52",
-      "#BA5B49"
-    ],
-    "recommendedComplements": [
-      "#6E9BC5",
-      "#576470",
-      "#3271AE",
-      "#AED0EE"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "驼褐",
@@ -14672,25 +8948,7 @@ window.colorsDatabase = [
     "authorHant": "陳與義",
     "sentenceFromHans": "早行",
     "sentenceFromHant": "早行",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#906C4A",
-      "#7C623F",
-      "#775039",
-      "#644D31"
-    ],
-    "recommendedNeighbors": [
-      "#756C4B",
-      "#7F754C",
-      "#AA9649",
-      "#877D52"
-    ],
-    "recommendedComplements": [
-      "#AED0EE",
-      "#003460",
-      "#003D74",
-      "#6E9BC5"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "椒褐",
@@ -14718,25 +8976,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "居家必用事类全集",
     "sentenceFromHant": "居家必用事類全集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#955A42",
-      "#9A6655",
-      "#683632",
-      "#694B3C"
-    ],
-    "recommendedNeighbors": [
-      "#5A4B3B",
-      "#B04552",
-      "#644D31",
-      "#7C623F"
-    ],
-    "recommendedComplements": [
-      "#32788A",
-      "#006D87",
-      "#284852",
-      "#B2BFC3"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "粉米",
@@ -14764,25 +9004,7 @@ window.colorsDatabase = [
     "authorHant": "郝經",
     "sentenceFromHans": "甲子岁后园秋色四首",
     "sentenceFromHant": "甲子歲後園秋色四首",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#ECB0C1",
-      "#E3ADB9",
-      "#E2A2AC",
-      "#F6BEC8"
-    ],
-    "recommendedNeighbors": [
-      "#F0CFE3",
-      "#E4B8D5",
-      "#D24735",
-      "#E67762"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#B1D5C8",
-      "#3D8E86",
-      "#5DA39D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "縓缘",
@@ -14810,25 +9032,7 @@ window.colorsDatabase = [
     "authorHant": "戴德和",
     "sentenceFromHans": "礼记·檀弓上",
     "sentenceFromHant": "禮記·檀弓上",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CF929E",
-      "#C35C6A",
-      "#E2A2AC",
-      "#C25160"
-    ],
-    "recommendedNeighbors": [
-      "#BA5B49",
-      "#CC73A0",
-      "#B26D5D",
-      "#B95A89"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "美人祭",
@@ -14856,25 +9060,7 @@ window.colorsDatabase = [
     "authorHant": "許之衡",
     "sentenceFromHans": "饮流斋说瓷",
     "sentenceFromHant": "飲流齋說瓷",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C25160",
-      "#B04552",
-      "#CE8892",
-      "#C35C5D"
-    ],
-    "recommendedNeighbors": [
-      "#B26D5D",
-      "#B83570",
-      "#B15A43",
-      "#D77F66"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鞓红",
@@ -14902,25 +9088,7 @@ window.colorsDatabase = [
     "authorHant": "歐陽修",
     "sentenceFromHans": "禁中见鞓红牡丹",
     "sentenceFromHant": "禁中見鞓紅牡丹",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C25160",
-      "#C35C6A",
-      "#9E4E56",
-      "#C35C5D"
-    ],
-    "recommendedNeighbors": [
-      "#B15A43",
-      "#B83570",
-      "#72453A",
-      "#D77F66"
-    ],
-    "recommendedComplements": [
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "米汤娇",
@@ -14948,25 +9116,7 @@ window.colorsDatabase = [
     "authorHant": "平步青",
     "sentenceFromHans": "霞外捃屑",
     "sentenceFromHant": "霞外捃屑",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EAE4D1",
-      "#F5F2E9",
-      "#EBE3C7",
-      "#DFD6B8"
-    ],
-    "recommendedNeighbors": [
-      "#EBEDDF",
-      "#ECD9C7",
-      "#DDBB99",
-      "#F6F9E4"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#757CBB",
-      "#5976BA"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "草白",
@@ -14994,25 +9144,7 @@ window.colorsDatabase = [
     "authorHant": "鮑照",
     "sentenceFromHans": "过铜山掘黄精诗",
     "sentenceFromHant": "過銅山掘黃精詩",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#B3B59C",
-      "#BFC096",
-      "#E0E0D0",
-      "#9D9D82"
-    ],
-    "recommendedNeighbors": [
-      "#A9A082",
-      "#C9CFC1",
-      "#92896B",
-      "#DFD6B8"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#615EA8",
-      "#4A4B9D",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "玄校",
@@ -15040,25 +9172,7 @@ window.colorsDatabase = [
     "authorHant": "戴德",
     "sentenceFromHans": "大戴礼记·夏小正",
     "sentenceFromHant": "大戴禮記·夏小正",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#92896B",
-      "#A99F70",
-      "#B4A379",
-      "#BFB99C"
-    ],
-    "recommendedNeighbors": [
-      "#99806C",
-      "#B3B59C",
-      "#BFC1A9",
-      "#A8A19C"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "𫄫绶",
@@ -15086,25 +9200,7 @@ window.colorsDatabase = [
     "authorHant": "史遊",
     "sentenceFromHans": "急就篇",
     "sentenceFromHant": "急就篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7F754C",
-      "#877D52",
-      "#665F4D",
-      "#92896B"
-    ],
-    "recommendedNeighbors": [
-      "#868C4E",
-      "#7C5B3E",
-      "#99806C",
-      "#BD8253"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#A4ABD6",
-      "#1A2847"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "雀梅",
@@ -15132,25 +9228,7 @@ window.colorsDatabase = [
     "authorHant": "王諶",
     "sentenceFromHans": "入邑",
     "sentenceFromHant": "入邑",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#686A67",
-      "#6A8D52",
-      "#68945C",
-      "#5D8351"
-    ],
-    "recommendedNeighbors": [
-      "#778A77",
-      "#7A7B78",
-      "#A8B78C",
-      "#A7AAA1"
-    ],
-    "recommendedComplements": [
-      "#D3CCD6",
-      "#A67EB7",
-      "#422256",
-      "#BBA1CB"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "油绿",
@@ -15178,25 +9256,7 @@ window.colorsDatabase = [
     "authorHant": "張鎡",
     "sentenceFromHans": "分韵赋檐卜得松字",
     "sentenceFromHant": "分韻賦簷蔔得松字",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4E6548",
-      "#4F6F46",
-      "#3F503B",
-      "#68945C"
-    ],
-    "recommendedNeighbors": [
-      "#6C8650",
-      "#79836C",
-      "#90A07D",
-      "#B3BDA9"
-    ],
-    "recommendedComplements": [
-      "#6A5B6D",
-      "#DCC7E1",
-      "#7D5284",
-      "#663D74"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "莓莓",
@@ -15224,25 +9284,7 @@ window.colorsDatabase = [
     "authorHant": "左思",
     "sentenceFromHans": "三都赋",
     "sentenceFromHant": "三都賦",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4F6F46",
-      "#3F503B",
-      "#5D7259",
-      "#5D8351"
-    ],
-    "recommendedNeighbors": [
-      "#6C8650",
-      "#79836C",
-      "#90A07D",
-      "#A8BF8F"
-    ],
-    "recommendedComplements": [
-      "#DCC7E1",
-      "#6A5B6D",
-      "#663D74",
-      "#7D5284"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "螺青",
@@ -15270,25 +9312,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "快晴",
     "sentenceFromHant": "快晴",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4E6548",
-      "#4F6F46",
-      "#5D7259",
-      "#4F794A"
-    ],
-    "recommendedNeighbors": [
-      "#6C8650",
-      "#79836C",
-      "#90A07D",
-      "#A8BF8F"
-    ],
-    "recommendedComplements": [
-      "#DCC7E1",
-      "#6A5B6D",
-      "#7D5284",
-      "#663D74"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "暮山紫",
@@ -15316,25 +9340,7 @@ window.colorsDatabase = [
     "authorHant": "王勃",
     "sentenceFromHans": "滕王阁序",
     "sentenceFromHant": "滕王閣序",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#757CBB",
-      "#5976BA",
-      "#615EA8",
-      "#4A4B9D"
-    ],
-    "recommendedNeighbors": [
-      "#8AABCC",
-      "#6E9BC5",
-      "#BCD4E7",
-      "#AED0EE"
-    ],
-    "recommendedComplements": [
-      "#B6A014",
-      "#ECE093",
-      "#FFEE6F",
-      "#ECD452"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫苑",
@@ -15362,25 +9368,7 @@ window.colorsDatabase = [
     "authorHant": "李世民",
     "sentenceFromHans": "芳兰",
     "sentenceFromHant": "芳蘭",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A4ABD6",
-      "#4A4B9D",
-      "#615EA8",
-      "#5976BA"
-    ],
-    "recommendedNeighbors": [
-      "#A3BBDB",
-      "#88ABDA",
-      "#8AABCC",
-      "#6E9BC5"
-    ],
-    "recommendedComplements": [
-      "#D5D1AE",
-      "#FFF799",
-      "#FFEE6F",
-      "#F7EEAD"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "优昙瑞",
@@ -15408,25 +9396,7 @@ window.colorsDatabase = [
     "authorHant": "劉侗",
     "sentenceFromHans": "大正藏",
     "sentenceFromHant": "大正藏",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#4A4B9D",
-      "#757CBB",
-      "#45465E",
-      "#535164"
-    ],
-    "recommendedNeighbors": [
-      "#5976BA",
-      "#2E59A7",
-      "#8BA3C7",
-      "#6B798E"
-    ],
-    "recommendedComplements": [
-      "#CDD171",
-      "#BFC096",
-      "#E0E0D0",
-      "#9D9D82"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "延维",
@@ -15454,25 +9424,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "山海经·海内经",
     "sentenceFromHant": "山海經·海內經",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#615EA8",
-      "#757CBB",
-      "#45465E",
-      "#454659"
-    ],
-    "recommendedNeighbors": [
-      "#2E59A7",
-      "#19325F",
-      "#6F94CD",
-      "#8BA3C7"
-    ],
-    "recommendedComplements": [
-      "#ECEBC2",
-      "#E0E0D0",
-      "#9D9D82",
-      "#919177"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "银红",
@@ -15500,25 +9452,7 @@ window.colorsDatabase = [
     "authorHant": "蔣捷",
     "sentenceFromHans": "小重山",
     "sentenceFromHant": "小重山",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D9A0B3",
-      "#E3ADB9",
-      "#CF929E",
-      "#EFC4CE"
-    ],
-    "recommendedNeighbors": [
-      "#DAA9A9",
-      "#E4B8D5",
-      "#CD7372",
-      "#B27777"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "莲红",
@@ -15546,25 +9480,7 @@ window.colorsDatabase = [
     "authorHant": "張敬徽",
     "sentenceFromHans": "采莲曲",
     "sentenceFromHant": "採蓮曲",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#E7CAD3",
-      "#E3ADB9",
-      "#CF929E",
-      "#DE82A7"
-    ],
-    "recommendedNeighbors": [
-      "#DAA9A9",
-      "#E4B8D5",
-      "#C35C5D",
-      "#CD7372"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫梅",
@@ -15592,25 +9508,7 @@ window.colorsDatabase = [
     "authorHant": "王維",
     "sentenceFromHans": "早春行",
     "sentenceFromHant": "早春行",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#CF929E",
-      "#D9A0B3",
-      "#CE8892",
-      "#CB5C83"
-    ],
-    "recommendedNeighbors": [
-      "#C8B5B3",
-      "#F0CFE3",
-      "#A64036",
-      "#E4B8D5"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#88BFB8",
-      "#D5EBE1",
-      "#99BCAC"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫矿",
@@ -15638,25 +9536,7 @@ window.colorsDatabase = [
     "authorHant": "蘇敬",
     "sentenceFromHans": "新修本草",
     "sentenceFromHant": "新修本草",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A35F65",
-      "#81474C",
-      "#7C4449",
-      "#B04552"
-    ],
-    "recommendedNeighbors": [
-      "#B15A43",
-      "#A73766",
-      "#9A6655",
-      "#814662"
-    ],
-    "recommendedComplements": [
-      "#3D8E86",
-      "#5DA39D",
-      "#88BFB8",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "咸池",
@@ -15684,25 +9564,7 @@ window.colorsDatabase = [
     "authorHant": "屈原",
     "sentenceFromHans": "九歌",
     "sentenceFromHant": "九歌",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#CD7372",
-      "#CE8892",
-      "#C35C5D",
-      "#E2A2AC"
-    ],
-    "recommendedNeighbors": [
-      "#E7CAD3",
-      "#D9A0B3",
-      "#D2AF9D",
-      "#DDC5B8"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "红面",
@@ -15730,25 +9592,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字·麦部",
     "sentenceFromHant": "說文解字·麥部",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#C35C5D",
-      "#DAA9A9",
-      "#C35C6A",
-      "#BA5140"
-    ],
-    "recommendedNeighbors": [
-      "#D2AF9D",
-      "#BD9683",
-      "#D9A0B3",
-      "#CB5C83"
-    ],
-    "recommendedComplements": [
-      "#007175",
-      "#B2B6B6",
-      "#509296",
-      "#226B68"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "蚩尤旗",
@@ -15776,25 +9620,7 @@ window.colorsDatabase = [
     "authorHant": "劉禹錫",
     "sentenceFromHans": "和董庶中古散 调词赠尹果毅",
     "sentenceFromHant": "和董庶中古散 調詞贈尹果毅",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#B27777",
-      "#A35F65",
-      "#9E4E56",
-      "#9E696D"
-    ],
-    "recommendedNeighbors": [
-      "#A46244",
-      "#BD9683",
-      "#796860",
-      "#903754"
-    ],
-    "recommendedComplements": [
-      "#B2B6B6",
-      "#007175",
-      "#226B68",
-      "#206864"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "霁红",
@@ -15822,25 +9648,7 @@ window.colorsDatabase = [
     "authorHant": "劉摯",
     "sentenceFromHans": "秋日即事",
     "sentenceFromHant": "秋日即事",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#81474C",
-      "#9E4E56",
-      "#A35F65",
-      "#662B2F"
-    ],
-    "recommendedNeighbors": [
-      "#9A6655",
-      "#B0436F",
-      "#955A42",
-      "#A73766"
-    ],
-    "recommendedComplements": [
-      "#5DA39D",
-      "#3D8E86",
-      "#206864",
-      "#88BFB8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "莺儿",
@@ -15868,25 +9676,7 @@ window.colorsDatabase = [
     "authorHant": "金昌緒",
     "sentenceFromHans": "春怨",
     "sentenceFromHant": "春怨",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1D384",
-      "#ECE093",
-      "#EAD89A",
-      "#E1D279"
-    ],
-    "recommendedNeighbors": [
-      "#D2A36C",
-      "#DDBB99",
-      "#DB9C5E",
-      "#ECD9C7"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "禹余粮",
@@ -15914,25 +9704,7 @@ window.colorsDatabase = [
     "authorHant": "釋行海",
     "sentenceFromHans": "送用上人",
     "sentenceFromHant": "送用上人",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1D384",
-      "#D6C560",
-      "#ECE093",
-      "#EBE1A9"
-    ],
-    "recommendedNeighbors": [
-      "#D2A36C",
-      "#B7D332",
-      "#DB9C5E",
-      "#D08635"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "姚黄",
@@ -15960,25 +9732,7 @@ window.colorsDatabase = [
     "authorHant": "陸遊",
     "sentenceFromHans": "梅花绝句十首其二",
     "sentenceFromHant": "梅花絕句十首其二",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D6C560",
-      "#D5B45C",
-      "#E1D279",
-      "#E1D384"
-    ],
-    "recommendedNeighbors": [
-      "#DB9C5E",
-      "#C3D94E",
-      "#D9883D",
-      "#E18A3B"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#A4ABD6",
-      "#757CBB",
-      "#5976BA"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "蛾黄",
@@ -16006,25 +9760,7 @@ window.colorsDatabase = [
     "authorHant": "酈權",
     "sentenceFromHans": "木樨",
     "sentenceFromHant": "木樨",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#D3A237",
-      "#AA8534",
-      "#DB9B34",
-      "#DA9233"
-    ],
-    "recommendedNeighbors": [
-      "#A46244",
-      "#984F31",
-      "#EA5514",
-      "#954024"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "濯绛",
@@ -16052,25 +9788,7 @@ window.colorsDatabase = [
     "authorHant": "歐大任",
     "sentenceFromHans": "芙蓉园",
     "sentenceFromHant": "芙蓉園",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8F6D5F",
-      "#694B3C",
-      "#99806C",
-      "#9A6655"
-    ],
-    "recommendedNeighbors": [
-      "#70695D",
-      "#887657",
-      "#585248",
-      "#A88787"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#D4DDE1",
-      "#BDCBD2",
-      "#106898"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "墨黪",
@@ -16098,25 +9816,7 @@ window.colorsDatabase = [
     "authorHant": "顧野王",
     "sentenceFromHans": "玉篇",
     "sentenceFromHant": "玉篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#70695D",
-      "#665F4D",
-      "#46433B",
-      "#887657"
-    ],
-    "recommendedNeighbors": [
-      "#796860",
-      "#92905D",
-      "#938F4C",
-      "#8F6D5F"
-    ],
-    "recommendedComplements": [
-      "#2E59A7",
-      "#19325F",
-      "#6B798E",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "驖骊",
@@ -16144,25 +9844,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "诗经·秦风·驷驖",
     "sentenceFromHant": "詩經·秦風·駟驖",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#665F4D",
-      "#585248",
-      "#70695D",
-      "#756C4B"
-    ],
-    "recommendedNeighbors": [
-      "#868C4E",
-      "#694B3C",
-      "#775039",
-      "#31322C"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#2C2F3B",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "京元",
@@ -16190,25 +9872,7 @@ window.colorsDatabase = [
     "authorHant": "李鬥",
     "sentenceFromHans": "扬州画舫录",
     "sentenceFromHant": "揚州畫舫錄",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#45493D",
-      "#868C4E",
-      "#7A7B78",
-      "#919177"
-    ],
-    "recommendedNeighbors": [
-      "#595333",
-      "#6C8650",
-      "#555F4D",
-      "#877D52"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#343041",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "酂白",
@@ -16236,25 +9900,7 @@ window.colorsDatabase = [
     "authorHant": "唐伯虎",
     "sentenceFromHans": "与朱彦明诸 子同游保叔寺",
     "sentenceFromHant": "與朱彥明諸 子同遊保叔寺",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EDF1BB",
-      "#E3EB98",
-      "#ECEBC2",
-      "#D8DE8A"
-    ],
-    "recommendedNeighbors": [
-      "#EAD89A",
-      "#EEEAD9",
-      "#EBE3C7",
-      "#EAE4D1"
-    ],
-    "recommendedComplements": [
-      "#535164",
-      "#343041",
-      "#615EA8",
-      "#4A4B9D"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "断肠",
@@ -16282,25 +9928,7 @@ window.colorsDatabase = [
     "authorHant": "戎昱",
     "sentenceFromHans": "江上柳送人",
     "sentenceFromHant": "江上柳送人",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EDF1BB",
-      "#D8DE8A",
-      "#EBE1A9",
-      "#E3EB98"
-    ],
-    "recommendedNeighbors": [
-      "#C0D695",
-      "#C0D09D",
-      "#A9BE7B",
-      "#C6A268"
-    ],
-    "recommendedComplements": [
-      "#4A4B9D",
-      "#45465E",
-      "#454659",
-      "#615EA8"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "田赤",
@@ -16328,25 +9956,7 @@ window.colorsDatabase = [
     "authorHant": "迮朗",
     "sentenceFromHans": "绘事琐言",
     "sentenceFromHant": "繪事瑣言",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#E1D279",
-      "#EBE1A9",
-      "#D6C560",
-      "#ECE093"
-    ],
-    "recommendedNeighbors": [
-      "#D2A36C",
-      "#B7D332",
-      "#DB9C5E",
-      "#DDBB99"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#2C2F3B",
-      "#757CBB",
-      "#454659"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "黄封",
@@ -16374,25 +9984,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "岐亭五首其一",
     "sentenceFromHant": "岐亭五首其一",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D4BF89",
-      "#BFA670",
-      "#C0AD5E",
-      "#BF9C46"
-    ],
-    "recommendedNeighbors": [
-      "#BC6E37",
-      "#D8DE8A",
-      "#F0C2A2",
-      "#D2AF9D"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#2C2F3B",
-      "#12264F"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "丁香褐",
@@ -16420,25 +10012,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "辍耕录·写相诀",
     "sentenceFromHant": "輟耕錄·寫相訣",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BC836B",
-      "#D2AF9D",
-      "#BEA89D",
-      "#DDC5B8"
-    ],
-    "recommendedNeighbors": [
-      "#AA8E59",
-      "#B27777",
-      "#9E8C6B",
-      "#CD7372"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "棠梨褐",
@@ -16466,25 +10040,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录·采绘法",
     "sentenceFromHant": "南村輟耕錄·採繪法",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A46244",
-      "#B15A43",
-      "#945635",
-      "#9A6655"
-    ],
-    "recommendedNeighbors": [
-      "#94784F",
-      "#BE9457",
-      "#81663B",
-      "#9E8358"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#D4DDE1",
-      "#A2D2E2",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "朱石栗",
@@ -16512,25 +10068,7 @@ window.colorsDatabase = [
     "authorHant": "劉恂",
     "sentenceFromHans": "岭表录异",
     "sentenceFromHant": "嶺表錄異",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#804C2E",
-      "#945635",
-      "#984F31",
-      "#5B3222"
-    ],
-    "recommendedNeighbors": [
-      "#95302E",
-      "#AA8534",
-      "#6D5C3D",
-      "#AA8E59"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "枣褐",
@@ -16558,25 +10096,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "居家必用事类全集",
     "sentenceFromHant": "居家必用事類全集",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#7C461E",
-      "#9F5221",
-      "#81492C",
-      "#422517"
-    ],
-    "recommendedNeighbors": [
-      "#AA8534",
-      "#95302E",
-      "#D12920",
-      "#D3A237"
-    ],
-    "recommendedComplements": [
-      "#547689",
-      "#D4E5EF",
-      "#106898",
-      "#4994C4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "秋蓝",
@@ -16604,25 +10124,7 @@ window.colorsDatabase = [
     "authorHant": "李賀",
     "sentenceFromHans": "河阳歌",
     "sentenceFromHant": "河陽歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#66889E",
-      "#7F9FAF",
-      "#9AA7B1",
-      "#547689"
-    ],
-    "recommendedNeighbors": [
-      "#509296",
-      "#5976BA",
-      "#B2B6B6",
-      "#5DA39D"
-    ],
-    "recommendedComplements": [
-      "#9F5221",
-      "#775039",
-      "#804C2E",
-      "#F5B087"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "育阳染",
@@ -16650,25 +10152,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字",
     "sentenceFromHant": "說文解字",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#3C4654",
-      "#6B798E",
-      "#66889E",
-      "#547689"
-    ],
-    "recommendedNeighbors": [
-      "#2C2F3B",
-      "#5AA4AE",
-      "#6CA8AF",
-      "#87C0CA"
-    ],
-    "recommendedComplements": [
-      "#E18A3B",
-      "#B49273",
-      "#D9883D",
-      "#ECD9C7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "霁蓝",
@@ -16696,25 +10180,7 @@ window.colorsDatabase = [
     "authorHant": "藍浦",
     "sentenceFromHans": "景德镇陶录",
     "sentenceFromHant": "景德鎮陶錄",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#1E2732",
-      "#576470",
-      "#354E6B",
-      "#6B798E"
-    ],
-    "recommendedNeighbors": [
-      "#454659",
-      "#284852",
-      "#45465E",
-      "#757CBB"
-    ],
-    "recommendedComplements": [
-      "#896D47",
-      "#D4C1A6",
-      "#E5A84B",
-      "#C67915"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "獭见",
@@ -16742,25 +10208,7 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "重过何氏五首",
     "sentenceFromHant": "重過何氏五首",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#1E2732",
-      "#1A2847",
-      "#354E6B",
-      "#3C4654"
-    ],
-    "recommendedNeighbors": [
-      "#284852",
-      "#454659",
-      "#45465E",
-      "#32788A"
-    ],
-    "recommendedComplements": [
-      "#E5A84B",
-      "#BFA782",
-      "#94784F",
-      "#BE9457"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "井天",
@@ -16788,25 +10236,7 @@ window.colorsDatabase = [
     "authorHant": "陳棣",
     "sentenceFromHans": "再次韵柏桐轩",
     "sentenceFromHant": "再次韻柏桐軒",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#87C0CA",
-      "#6CA8AF",
-      "#5AA4AE",
-      "#B2BFC3"
-    ],
-    "recommendedNeighbors": [
-      "#66889E",
-      "#9AA7B1",
-      "#EAEEF1",
-      "#BCD4E7"
-    ],
-    "recommendedComplements": [
-      "#C12C1F",
-      "#A64036",
-      "#4C1E1A",
-      "#9E2A22"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "正青",
@@ -16834,25 +10264,7 @@ window.colorsDatabase = [
     "authorHant": "王安石",
     "sentenceFromHans": "木末",
     "sentenceFromHant": "木末",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5AA4AE",
-      "#509296",
-      "#87C0CA",
-      "#A4C9CC"
-    ],
-    "recommendedNeighbors": [
-      "#9AA7B1",
-      "#6E9BC5",
-      "#8AABCC",
-      "#576470"
-    ],
-    "recommendedComplements": [
-      "#B13B2E",
-      "#C8B5B3",
-      "#C12C1F",
-      "#A64036"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "扁青",
@@ -16880,25 +10292,7 @@ window.colorsDatabase = [
     "authorHant": "劉克莊",
     "sentenceFromHans": "四和其二",
     "sentenceFromHant": "四和其二",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#5AA4AE",
-      "#6CA8AF",
-      "#5DA39D",
-      "#3D8E86"
-    ],
-    "recommendedNeighbors": [
-      "#547689",
-      "#66889E",
-      "#7D929F",
-      "#4994C4"
-    ],
-    "recommendedComplements": [
-      "#D12920",
-      "#9E2A22",
-      "#683632",
-      "#C12C1F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "䌦色",
@@ -16926,25 +10320,7 @@ window.colorsDatabase = [
     "authorHant": "顧野王",
     "sentenceFromHans": "玉篇",
     "sentenceFromHant": "玉篇",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#206864",
-      "#3D8E86",
-      "#13393E",
-      "#509296"
-    ],
-    "recommendedNeighbors": [
-      "#4182A4",
-      "#106898",
-      "#4994C4",
-      "#547689"
-    ],
-    "recommendedComplements": [
-      "#C8161D",
-      "#A72126",
-      "#AB1D22",
-      "#7C191E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫府",
@@ -16972,25 +10348,7 @@ window.colorsDatabase = [
     "authorHant": "李商隱",
     "sentenceFromHans": "无题",
     "sentenceFromHant": "無題",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A76283",
-      "#814662",
-      "#B95A89",
-      "#9D858F"
-    ],
-    "recommendedNeighbors": [
-      "#A6559D",
-      "#76555D",
-      "#9C8D9B",
-      "#6B5458"
-    ],
-    "recommendedComplements": [
-      "#6B7D73",
-      "#86908A",
-      "#819D8E",
-      "#5F766A"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "地血",
@@ -17018,25 +10376,7 @@ window.colorsDatabase = [
     "authorHant": "王餘佑",
     "sentenceFromHans": "过立节吊袁紫烟将军",
     "sentenceFromHant": "過立節吊袁紫煙將軍",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A76283",
-      "#995D7F",
-      "#602641",
-      "#B95A89"
-    ],
-    "recommendedNeighbors": [
-      "#9E4E56",
-      "#B04552",
-      "#81474C",
-      "#7C4449"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#80A492"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "芥拾紫",
@@ -17064,25 +10404,7 @@ window.colorsDatabase = [
     "authorHant": "洪諮夔",
     "sentenceFromHans": "何正言挽诗",
     "sentenceFromHant": "何正言挽詩",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#814662",
-      "#A73766",
-      "#903754",
-      "#B83570"
-    ],
-    "recommendedNeighbors": [
-      "#B04552",
-      "#662B2F",
-      "#8A1874",
-      "#C25160"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#80A492"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "油紫",
@@ -17110,25 +10432,7 @@ window.colorsDatabase = [
     "authorHant": "王得臣",
     "sentenceFromHans": "麈史·礼仪",
     "sentenceFromHant": "麈史·禮儀",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#8A1874",
-      "#602641",
-      "#B83570",
-      "#A73766"
-    ],
-    "recommendedNeighbors": [
-      "#6C216D",
-      "#903754",
-      "#B81A35",
-      "#DD7694"
-    ],
-    "recommendedComplements": [
-      "#2A6E3F",
-      "#86908A",
-      "#6B7D73",
-      "#819D8E"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "骨缥",
@@ -17156,25 +10460,7 @@ window.colorsDatabase = [
     "authorHant": "許慎",
     "sentenceFromHans": "说文解字",
     "sentenceFromHant": "說文解字",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#EAE4D1",
-      "#DFD6B8",
-      "#EEEAD9",
-      "#F5F2E9"
-    ],
-    "recommendedNeighbors": [
-      "#E3EB98",
-      "#F6F9E4",
-      "#EBEDDF",
-      "#F0C2A2"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#A4ABD6",
-      "#1A2847"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "青白玉",
@@ -17202,25 +10488,7 @@ window.colorsDatabase = [
     "authorHant": "佚名",
     "sentenceFromHans": "清代宫廷玉器",
     "sentenceFromHant": "清代宮廷玉器",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D5D1AE",
-      "#BFB99C",
-      "#E0DFC6",
-      "#C7C6B6"
-    ],
-    "recommendedNeighbors": [
-      "#BEA78B",
-      "#B49B7F",
-      "#B4884D",
-      "#A8B092"
-    ],
-    "recommendedComplements": [
-      "#A4ABD6",
-      "#757CBB",
-      "#454659",
-      "#45465E"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "绿豆褐",
@@ -17248,25 +10516,7 @@ window.colorsDatabase = [
     "authorHant": "李誡",
     "sentenceFromHans": "营造法式·彩画作制度",
     "sentenceFromHant": "營造法式·彩畫作制度",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#A9A082",
-      "#A99F70",
-      "#877D52",
-      "#756C4B"
-    ],
-    "recommendedNeighbors": [
-      "#99806C",
-      "#B3B59C",
-      "#868C4E",
-      "#BFC1A9"
-    ],
-    "recommendedComplements": [
-      "#2C2F3B",
-      "#5976BA",
-      "#1A2847",
-      "#12264F"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "冥色",
@@ -17294,25 +10544,7 @@ window.colorsDatabase = [
     "authorHant": "呂不韋",
     "sentenceFromHans": "吕氏春秋·辩土",
     "sentenceFromHant": "呂氏春秋·辯土",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#46433B",
-      "#585248",
-      "#756C4B",
-      "#70695D"
-    ],
-    "recommendedNeighbors": [
-      "#775039",
-      "#694B3C",
-      "#796860",
-      "#868C4E"
-    ],
-    "recommendedComplements": [
-      "#5976BA",
-      "#1A2847",
-      "#12264F",
-      "#2E59A7"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "肉红",
@@ -17340,25 +10572,7 @@ window.colorsDatabase = [
     "authorHant": "蘇軾",
     "sentenceFromHans": "减字木兰花·立春",
     "sentenceFromHant": "減字木蘭花·立春",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#D2AF9D",
-      "#BD9683",
-      "#BEA89D",
-      "#BC836B"
-    ],
-    "recommendedNeighbors": [
-      "#DAA9A9",
-      "#C4B798",
-      "#DFD7C2",
-      "#BFA670"
-    ],
-    "recommendedComplements": [
-      "#106898",
-      "#4182A4",
-      "#7F9FAF",
-      "#547689"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "珠子褐",
@@ -17386,25 +10600,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录·采绘法",
     "sentenceFromHant": "南村輟耕錄·採繪法",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#BEB1AA",
-      "#BD9683",
-      "#D2AF9D",
-      "#A8A19C"
-    ],
-    "recommendedNeighbors": [
-      "#A88787",
-      "#9E8C6B",
-      "#BDB2B2",
-      "#B27777"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "鹰背褐",
@@ -17432,25 +10628,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录·采绘法",
     "sentenceFromHant": "南村輟耕錄·採繪法",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#796860",
-      "#9A6655",
-      "#694B3C",
-      "#955A42"
-    ],
-    "recommendedNeighbors": [
-      "#94784F",
-      "#9E8358",
-      "#A58A5F",
-      "#92897B"
-    ],
-    "recommendedComplements": [
-      "#98B6C2",
-      "#D4DDE1",
-      "#A2D2E2",
-      "#284852"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "麝香褐",
@@ -17478,25 +10656,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录·采绘法",
     "sentenceFromHant": "南村輟耕錄·採繪法",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#775039",
-      "#955A42",
-      "#72453A",
-      "#7C5B3E"
-    ],
-    "recommendedNeighbors": [
-      "#6D5C3D",
-      "#AA8E59",
-      "#9E8C6B",
-      "#A85858"
-    ],
-    "recommendedComplements": [
-      "#7F9FAF",
-      "#BDCBD2",
-      "#106898",
-      "#4182A4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "石英",
@@ -17524,25 +10684,7 @@ window.colorsDatabase = [
     "authorHant": "何喬新",
     "sentenceFromHans": "斋居赐蜜饵",
     "sentenceFromHant": "齋居賜蜜餌",
-    "fontColor": "#2F2F2F",
-    "recommendedShades": [
-      "#BB7A8C",
-      "#928187",
-      "#9D858F",
-      "#E7CAD3"
-    ],
-    "recommendedNeighbors": [
-      "#C8B5B3",
-      "#F0CFE3",
-      "#E4B8D5",
-      "#CE93BF"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#88BFB8",
-      "#D5EBE1",
-      "#99BCAC"
-    ]
+    "fontColor": "#2F2F2F"
   },
   {
     "nameHans": "银褐",
@@ -17570,25 +10712,7 @@ window.colorsDatabase = [
     "authorHant": "陶宗儀",
     "sentenceFromHans": "南村辍耕录·采绘法",
     "sentenceFromHant": "南村輟耕錄·採繪法",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#91828F",
-      "#7E527F",
-      "#BA79B1",
-      "#A6559D"
-    ],
-    "recommendedNeighbors": [
-      "#995D7F",
-      "#A67EB7",
-      "#D3CCD6",
-      "#663D74"
-    ],
-    "recommendedComplements": [
-      "#698E6A",
-      "#778A77",
-      "#81A380",
-      "#D5E3D4"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "烟红",
@@ -17616,25 +10740,7 @@ window.colorsDatabase = [
     "authorHant": "張為",
     "sentenceFromHans": "秋醉歌",
     "sentenceFromHant": "秋醉歌",
-    "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#928187",
-      "#A76283",
-      "#5C4F55",
-      "#995D7F"
-    ],
-    "recommendedNeighbors": [
-      "#9E696D",
-      "#A35F65",
-      "#9E4E56",
-      "#81474C"
-    ],
-    "recommendedComplements": [
-      "#D5EBE1",
-      "#99BCAC",
-      "#A6BAB1",
-      "#B1D5C8"
-    ]
+    "fontColor": "#FFFFFF"
   },
   {
     "nameHans": "紫诰",
@@ -17662,24 +10768,5299 @@ window.colorsDatabase = [
     "authorHant": "杜甫",
     "sentenceFromHans": "赠翰林张四学士",
     "sentenceFromHant": "贈翰林張四學士",
+    "fontColor": "#FFFFFF"
+  },
+  {
+    "nameHans": "鸨色",
+    "nameHant": "鴇色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F9C1CE",
+    "rgb": {
+      "r": 249,
+      "g": 193,
+      "b": 206
+    },
+    "hsl": {
+      "h": 346,
+      "s": 82,
+      "l": 87
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 1,
+    "wadaCategory": "red",
+    "nameJa": "鴇色",
+    "readingJa": "ときいろ",
+    "dupOf": "#F6BEC8"
+  },
+  {
+    "nameHans": "肉色",
+    "nameHant": "肉色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F8B6BA",
+    "rgb": {
+      "r": 248,
+      "g": 182,
+      "b": 186
+    },
+    "hsl": {
+      "h": 356,
+      "s": 83,
+      "l": 84
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 2,
+    "wadaCategory": "red",
+    "nameJa": "肉色",
+    "readingJa": "にくいろ"
+  },
+  {
+    "nameHans": "一斤染",
+    "nameHant": "一斤染",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#E0B3B6",
+    "rgb": {
+      "r": 224,
+      "g": 179,
+      "b": 182
+    },
+    "hsl": {
+      "h": 356,
+      "s": 42,
+      "l": 79
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 3,
+    "wadaCategory": "red",
+    "nameJa": "一斤染",
+    "readingJa": "いっこんぞめ",
+    "dupOf": "#DAA9A9"
+  },
+  {
+    "nameHans": "樱鼠",
+    "nameHant": "櫻鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#D1B0A7",
+    "rgb": {
+      "r": 209,
+      "g": 176,
+      "b": 167
+    },
+    "hsl": {
+      "h": 13,
+      "s": 31,
+      "l": 74
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 4,
+    "wadaCategory": "red",
+    "nameJa": "桜鼠",
+    "readingJa": "さくらねずみ"
+  },
+  {
+    "nameHans": "梅鼠",
+    "nameHant": "梅鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B59392",
+    "rgb": {
+      "r": 181,
+      "g": 147,
+      "b": 146
+    },
+    "hsl": {
+      "h": 2,
+      "s": 19,
+      "l": 64
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
     "fontColor": "#FFFFFF",
-    "recommendedShades": [
-      "#6B5458",
-      "#928187",
-      "#9E696D",
-      "#81474C"
-    ],
-    "recommendedNeighbors": [
-      "#995D7F",
-      "#683632",
-      "#A64036",
-      "#C8B5B3"
-    ],
-    "recommendedComplements": [
-      "#B1D5C8",
-      "#88BFB8",
-      "#3D8E86",
-      "#5DA39D"
-    ]
+    "source": "wada",
+    "wadaNum": 5,
+    "wadaCategory": "red",
+    "nameJa": "梅鼠",
+    "readingJa": "うめねずみ"
+  },
+  {
+    "nameHans": "珊瑚朱色",
+    "nameHant": "珊瑚朱色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F58E84",
+    "rgb": {
+      "r": 245,
+      "g": 142,
+      "b": 132
+    },
+    "hsl": {
+      "h": 5,
+      "s": 85,
+      "l": 74
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 6,
+    "wadaCategory": "red",
+    "nameJa": "珊瑚朱色",
+    "readingJa": "さんごしゅいろ"
+  },
+  {
+    "nameHans": "柿色",
+    "nameHant": "柿色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F6917E",
+    "rgb": {
+      "r": 246,
+      "g": 145,
+      "b": 126
+    },
+    "hsl": {
+      "h": 9,
+      "s": 87,
+      "l": 73
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 7,
+    "wadaCategory": "red",
+    "nameJa": "柿色",
+    "readingJa": "かきいろ"
+  },
+  {
+    "nameHans": "洗朱",
+    "nameHant": "洗朱",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F48067",
+    "rgb": {
+      "r": 244,
+      "g": 128,
+      "b": 103
+    },
+    "hsl": {
+      "h": 11,
+      "s": 87,
+      "l": 68
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 8,
+    "wadaCategory": "red",
+    "nameJa": "洗朱",
+    "readingJa": "あらいしゅ",
+    "dupOf": "#EE7959"
+  },
+  {
+    "nameHans": "浅红",
+    "nameHant": "淺紅",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F37F94",
+    "rgb": {
+      "r": 243,
+      "g": 127,
+      "b": 148
+    },
+    "hsl": {
+      "h": 349,
+      "s": 83,
+      "l": 73
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 9,
+    "wadaCategory": "red",
+    "nameJa": "浅紅",
+    "readingJa": "あさくれない"
+  },
+  {
+    "nameHans": "红梅色",
+    "nameHant": "紅梅色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F27291",
+    "rgb": {
+      "r": 242,
+      "g": 114,
+      "b": 145
+    },
+    "hsl": {
+      "h": 345,
+      "s": 83,
+      "l": 70
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 10,
+    "wadaCategory": "red",
+    "nameJa": "紅梅色",
+    "readingJa": "こうばいいろ"
+  },
+  {
+    "nameHans": "长春色",
+    "nameHant": "長春色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#D46D7A",
+    "rgb": {
+      "r": 212,
+      "g": 109,
+      "b": 122
+    },
+    "hsl": {
+      "h": 352,
+      "s": 54,
+      "l": 63
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 11,
+    "wadaCategory": "red",
+    "nameJa": "長春色",
+    "readingJa": "ちょうしゅんいろ",
+    "dupOf": "#DD6B7B"
+  },
+  {
+    "nameHans": "绯褪色",
+    "nameHant": "緋褪色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#E2625E",
+    "rgb": {
+      "r": 226,
+      "g": 98,
+      "b": 94
+    },
+    "hsl": {
+      "h": 2,
+      "s": 69,
+      "l": 63
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 12,
+    "wadaCategory": "red",
+    "nameJa": "緋褪色",
+    "readingJa": "ひざめいろ"
+  },
+  {
+    "nameHans": "浅绯",
+    "nameHant": "淺緋",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#DA525D",
+    "rgb": {
+      "r": 218,
+      "g": 82,
+      "b": 93
+    },
+    "hsl": {
+      "h": 355,
+      "s": 65,
+      "l": 59
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 13,
+    "wadaCategory": "red",
+    "nameJa": "浅緋",
+    "readingJa": "うすひ"
+  },
+  {
+    "nameHans": "桧皮色",
+    "nameHant": "檜皮色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#BB7125",
+    "rgb": {
+      "r": 187,
+      "g": 113,
+      "b": 37
+    },
+    "hsl": {
+      "h": 30,
+      "s": 67,
+      "l": 44
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 14,
+    "wadaCategory": "red",
+    "nameJa": "檜皮色",
+    "readingJa": "ひわだいろ"
+  },
+  {
+    "nameHans": "柿涩色",
+    "nameHant": "柿澀色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C56127",
+    "rgb": {
+      "r": 197,
+      "g": 97,
+      "b": 39
+    },
+    "hsl": {
+      "h": 22,
+      "s": 67,
+      "l": 46
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 15,
+    "wadaCategory": "red",
+    "nameJa": "柿渋色",
+    "readingJa": "かきしぶいろ",
+    "dupOf": "#CC5D20"
+  },
+  {
+    "nameHans": "红柿色",
+    "nameHant": "紅柿色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#EB5324",
+    "rgb": {
+      "r": 235,
+      "g": 83,
+      "b": 36
+    },
+    "hsl": {
+      "h": 14,
+      "s": 83,
+      "l": 53
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 16,
+    "wadaCategory": "red",
+    "nameJa": "紅柿色",
+    "readingJa": "べにがきいろ",
+    "dupOf": "#EA5514"
+  },
+  {
+    "nameHans": "赤色",
+    "nameHant": "赤色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#E31F26",
+    "rgb": {
+      "r": 227,
+      "g": 31,
+      "b": 38
+    },
+    "hsl": {
+      "h": 358,
+      "s": 78,
+      "l": 51
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 17,
+    "wadaCategory": "red",
+    "nameJa": "赤色",
+    "readingJa": "あかいろ",
+    "dupOf": "#E60012"
+  },
+  {
+    "nameHans": "朱色",
+    "nameHant": "朱色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#DD4027",
+    "rgb": {
+      "r": 221,
+      "g": 64,
+      "b": 39
+    },
+    "hsl": {
+      "h": 8,
+      "s": 73,
+      "l": 51
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 18,
+    "wadaCategory": "red",
+    "nameJa": "朱色",
+    "readingJa": "しゅいろ"
+  },
+  {
+    "nameHans": "雀茶",
+    "nameHant": "雀茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C55347",
+    "rgb": {
+      "r": 197,
+      "g": 83,
+      "b": 71
+    },
+    "hsl": {
+      "h": 6,
+      "s": 52,
+      "l": 53
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 19,
+    "wadaCategory": "red",
+    "nameJa": "雀茶",
+    "readingJa": "すずめちゃ",
+    "dupOf": "#CB523E"
+  },
+  {
+    "nameHans": "栗梅",
+    "nameHant": "栗梅",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#AE5224",
+    "rgb": {
+      "r": 174,
+      "g": 82,
+      "b": 36
+    },
+    "hsl": {
+      "h": 20,
+      "s": 66,
+      "l": 41
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 20,
+    "wadaCategory": "red",
+    "nameJa": "栗梅",
+    "readingJa": "くりうめ"
+  },
+  {
+    "nameHans": "小豆茶",
+    "nameHant": "小豆茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#AB544D",
+    "rgb": {
+      "r": 171,
+      "g": 84,
+      "b": 77
+    },
+    "hsl": {
+      "h": 4,
+      "s": 38,
+      "l": 49
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 21,
+    "wadaCategory": "red",
+    "nameJa": "小豆茶",
+    "readingJa": "あずきちゃ"
+  },
+  {
+    "nameHans": "红",
+    "nameHant": "紅",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#CB2F43",
+    "rgb": {
+      "r": 203,
+      "g": 47,
+      "b": 67
+    },
+    "hsl": {
+      "h": 352,
+      "s": 62,
+      "l": 49
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 22,
+    "wadaCategory": "red",
+    "nameJa": "紅",
+    "readingJa": "くれない"
+  },
+  {
+    "nameHans": "臙脂色",
+    "nameHant": "臙脂色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#CC1236",
+    "rgb": {
+      "r": 204,
+      "g": 18,
+      "b": 54
+    },
+    "hsl": {
+      "h": 348,
+      "s": 84,
+      "l": 44
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 23,
+    "wadaCategory": "red",
+    "nameJa": "臙脂色",
+    "readingJa": "えんじいろ"
+  },
+  {
+    "nameHans": "浅苏芳",
+    "nameHant": "淺蘇芳",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C53C69",
+    "rgb": {
+      "r": 197,
+      "g": 60,
+      "b": 105
+    },
+    "hsl": {
+      "h": 340,
+      "s": 54,
+      "l": 50
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 24,
+    "wadaCategory": "red",
+    "nameJa": "浅蘇芳",
+    "readingJa": "うすすおう"
+  },
+  {
+    "nameHans": "牡丹色",
+    "nameHant": "牡丹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B73F74",
+    "rgb": {
+      "r": 183,
+      "g": 63,
+      "b": 116
+    },
+    "hsl": {
+      "h": 334,
+      "s": 49,
+      "l": 48
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 25,
+    "wadaCategory": "red",
+    "nameJa": "牡丹色",
+    "readingJa": "ぼたんいろ",
+    "dupOf": "#B83570"
+  },
+  {
+    "nameHans": "莓色",
+    "nameHant": "莓色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B71F57",
+    "rgb": {
+      "r": 183,
+      "g": 31,
+      "b": 87
+    },
+    "hsl": {
+      "h": 338,
+      "s": 71,
+      "l": 42
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 26,
+    "wadaCategory": "red",
+    "nameJa": "苺色",
+    "readingJa": "いちごいろ"
+  },
+  {
+    "nameHans": "小豆色",
+    "nameHant": "小豆色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A94151",
+    "rgb": {
+      "r": 169,
+      "g": 65,
+      "b": 81
+    },
+    "hsl": {
+      "h": 351,
+      "s": 44,
+      "l": 46
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 27,
+    "wadaCategory": "red",
+    "nameJa": "小豆色",
+    "readingJa": "あずきいろ",
+    "dupOf": "#B04552"
+  },
+  {
+    "nameHans": "柿色",
+    "nameHant": "柿色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A84222",
+    "rgb": {
+      "r": 168,
+      "g": 66,
+      "b": 34
+    },
+    "hsl": {
+      "h": 14,
+      "s": 66,
+      "l": 40
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 28,
+    "wadaCategory": "red",
+    "nameJa": "柿色",
+    "readingJa": "かきいろ"
+  },
+  {
+    "nameHans": "红色",
+    "nameHant": "紅色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A62C37",
+    "rgb": {
+      "r": 166,
+      "g": 44,
+      "b": 55
+    },
+    "hsl": {
+      "h": 355,
+      "s": 58,
+      "l": 41
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 29,
+    "wadaCategory": "red",
+    "nameJa": "紅色",
+    "readingJa": "べにいろ"
+  },
+  {
+    "nameHans": "红桦色",
+    "nameHant": "紅樺色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#AB2439",
+    "rgb": {
+      "r": 171,
+      "g": 36,
+      "b": 57
+    },
+    "hsl": {
+      "h": 351,
+      "s": 65,
+      "l": 41
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 30,
+    "wadaCategory": "red",
+    "nameJa": "紅樺色",
+    "readingJa": "べにかばいろ",
+    "dupOf": "#B81A35"
+  },
+  {
+    "nameHans": "茜色",
+    "nameHant": "茜色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A72144",
+    "rgb": {
+      "r": 167,
+      "g": 33,
+      "b": 68
+    },
+    "hsl": {
+      "h": 344,
+      "s": 67,
+      "l": 39
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 31,
+    "wadaCategory": "red",
+    "nameJa": "茜色",
+    "readingJa": "あかねいろ"
+  },
+  {
+    "nameHans": "鸢茶色",
+    "nameHant": "鳶茶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#7C4226",
+    "rgb": {
+      "r": 124,
+      "g": 66,
+      "b": 38
+    },
+    "hsl": {
+      "h": 20,
+      "s": 53,
+      "l": 32
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 32,
+    "wadaCategory": "red",
+    "nameJa": "鳶茶色",
+    "readingJa": "とびちゃいろ",
+    "dupOf": "#81492C"
+  },
+  {
+    "nameHans": "鸢色",
+    "nameHant": "鳶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#793327",
+    "rgb": {
+      "r": 121,
+      "g": 51,
+      "b": 39
+    },
+    "hsl": {
+      "h": 9,
+      "s": 51,
+      "l": 31
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 33,
+    "wadaCategory": "red",
+    "nameJa": "鳶色",
+    "readingJa": "とびいろ"
+  },
+  {
+    "nameHans": "红海老茶",
+    "nameHant": "紅海老茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#82241F",
+    "rgb": {
+      "r": 130,
+      "g": 36,
+      "b": 31
+    },
+    "hsl": {
+      "h": 3,
+      "s": 61,
+      "l": 32
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 34,
+    "wadaCategory": "red",
+    "nameJa": "紅海老茶",
+    "readingJa": "べにえびちゃ"
+  },
+  {
+    "nameHans": "苏芳色",
+    "nameHant": "蘇芳色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#7D133A",
+    "rgb": {
+      "r": 125,
+      "g": 19,
+      "b": 58
+    },
+    "hsl": {
+      "h": 338,
+      "s": 74,
+      "l": 28
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 35,
+    "wadaCategory": "red",
+    "nameJa": "蘇芳色",
+    "readingJa": "すおういろ"
+  },
+  {
+    "nameHans": "海老茶色",
+    "nameHant": "海老茶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#802626",
+    "rgb": {
+      "r": 128,
+      "g": 38,
+      "b": 38
+    },
+    "hsl": {
+      "h": 0,
+      "s": 54,
+      "l": 33
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 36,
+    "wadaCategory": "red",
+    "nameJa": "海老茶色",
+    "readingJa": "えびちゃいろ",
+    "dupOf": "#822327"
+  },
+  {
+    "nameHans": "京紫",
+    "nameHant": "京紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#642D5E",
+    "rgb": {
+      "r": 100,
+      "g": 45,
+      "b": 94
+    },
+    "hsl": {
+      "h": 307,
+      "s": 38,
+      "l": 28
+    },
+    "hue": "purple",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 37,
+    "wadaCategory": "red",
+    "nameJa": "京紫",
+    "readingJa": "きょうむらさき"
+  },
+  {
+    "nameHans": "栗皮色",
+    "nameHant": "栗皮色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#6D4145",
+    "rgb": {
+      "r": 109,
+      "g": 65,
+      "b": 69
+    },
+    "hsl": {
+      "h": 355,
+      "s": 25,
+      "l": 34
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 38,
+    "wadaCategory": "red",
+    "nameJa": "栗皮色",
+    "readingJa": "くりかわいろ"
+  },
+  {
+    "nameHans": "蒸栗色",
+    "nameHant": "蒸栗色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F5ECC2",
+    "rgb": {
+      "r": 245,
+      "g": 236,
+      "b": 194
+    },
+    "hsl": {
+      "h": 49,
+      "s": 72,
+      "l": 86
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 39,
+    "wadaCategory": "yellow",
+    "nameJa": "蒸栗色",
+    "readingJa": "むしくりいろ",
+    "dupOf": "#ECEBC2"
+  },
+  {
+    "nameHans": "淡卵色",
+    "nameHant": "淡卵色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FFEFAE",
+    "rgb": {
+      "r": 255,
+      "g": 239,
+      "b": 174
+    },
+    "hsl": {
+      "h": 48,
+      "s": 100,
+      "l": 84
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 40,
+    "wadaCategory": "yellow",
+    "nameJa": "淡卵色",
+    "readingJa": "うすたまごいろ",
+    "dupOf": "#F7EEAD"
+  },
+  {
+    "nameHans": "淡黄蘗",
+    "nameHant": "淡黃蘗",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FBE6A0",
+    "rgb": {
+      "r": 251,
+      "g": 230,
+      "b": 160
+    },
+    "hsl": {
+      "h": 46,
+      "s": 92,
+      "l": 81
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 41,
+    "wadaCategory": "yellow",
+    "nameJa": "淡黄蘗",
+    "readingJa": "うすきはだ"
+  },
+  {
+    "nameHans": "白茶",
+    "nameHant": "白茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#EBD3A2",
+    "rgb": {
+      "r": 235,
+      "g": 211,
+      "b": 162
+    },
+    "hsl": {
+      "h": 40,
+      "s": 65,
+      "l": 78
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 42,
+    "wadaCategory": "yellow",
+    "nameJa": "白茶",
+    "readingJa": "しらちゃ"
+  },
+  {
+    "nameHans": "肌色",
+    "nameHant": "肌色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FDD4BD",
+    "rgb": {
+      "r": 253,
+      "g": 212,
+      "b": 189
+    },
+    "hsl": {
+      "h": 22,
+      "s": 94,
+      "l": 87
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 43,
+    "wadaCategory": "yellow",
+    "nameJa": "肌色",
+    "readingJa": "はだいろ"
+  },
+  {
+    "nameHans": "淡香色",
+    "nameHant": "淡香色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FCC79B",
+    "rgb": {
+      "r": 252,
+      "g": 199,
+      "b": 155
+    },
+    "hsl": {
+      "h": 27,
+      "s": 94,
+      "l": 80
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 44,
+    "wadaCategory": "yellow",
+    "nameJa": "淡香色",
+    "readingJa": "うすこういろ"
+  },
+  {
+    "nameHans": "砥粉色",
+    "nameHant": "砥粉色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#EEB480",
+    "rgb": {
+      "r": 238,
+      "g": 180,
+      "b": 128
+    },
+    "hsl": {
+      "h": 28,
+      "s": 76,
+      "l": 72
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 45,
+    "wadaCategory": "yellow",
+    "nameJa": "砥粉色",
+    "readingJa": "とのこいろ"
+  },
+  {
+    "nameHans": "玉蜀黍色",
+    "nameHant": "玉蜀黍色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FDC57E",
+    "rgb": {
+      "r": 253,
+      "g": 197,
+      "b": 126
+    },
+    "hsl": {
+      "h": 34,
+      "s": 97,
+      "l": 74
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 46,
+    "wadaCategory": "yellow",
+    "nameJa": "玉蜀黍色",
+    "readingJa": "とうもろこしいろ"
+  },
+  {
+    "nameHans": "卵色",
+    "nameHant": "卵色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FDBF68",
+    "rgb": {
+      "r": 253,
+      "g": 191,
+      "b": 104
+    },
+    "hsl": {
+      "h": 35,
+      "s": 97,
+      "l": 70
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 47,
+    "wadaCategory": "yellow",
+    "nameJa": "卵色",
+    "readingJa": "たまごいろ"
+  },
+  {
+    "nameHans": "金茶",
+    "nameHant": "金茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F3A257",
+    "rgb": {
+      "r": 243,
+      "g": 162,
+      "b": 87
+    },
+    "hsl": {
+      "h": 29,
+      "s": 87,
+      "l": 65
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 48,
+    "wadaCategory": "yellow",
+    "nameJa": "金茶",
+    "readingJa": "きんちゃ"
+  },
+  {
+    "nameHans": "香色",
+    "nameHant": "香色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#EEA78C",
+    "rgb": {
+      "r": 238,
+      "g": 167,
+      "b": 140
+    },
+    "hsl": {
+      "h": 17,
+      "s": 74,
+      "l": 74
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 49,
+    "wadaCategory": "yellow",
+    "nameJa": "香色",
+    "readingJa": "こういろ"
+  },
+  {
+    "nameHans": "染冬色",
+    "nameHant": "染冬色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#D8A37B",
+    "rgb": {
+      "r": 216,
+      "g": 163,
+      "b": 123
+    },
+    "hsl": {
+      "h": 26,
+      "s": 54,
+      "l": 66
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 50,
+    "wadaCategory": "yellow",
+    "nameJa": "染冬色",
+    "readingJa": "ふさいろ"
+  },
+  {
+    "nameHans": "落叶色",
+    "nameHant": "落葉色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C5A56E",
+    "rgb": {
+      "r": 197,
+      "g": 165,
+      "b": 110
+    },
+    "hsl": {
+      "h": 38,
+      "s": 43,
+      "l": 60
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 51,
+    "wadaCategory": "yellow",
+    "nameJa": "落葉色",
+    "readingJa": "おちばいろ",
+    "dupOf": "#C6A268"
+  },
+  {
+    "nameHans": "干色",
+    "nameHant": "幹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C59F6B",
+    "rgb": {
+      "r": 197,
+      "g": 159,
+      "b": 107
+    },
+    "hsl": {
+      "h": 35,
+      "s": 44,
+      "l": 60
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 52,
+    "wadaCategory": "yellow",
+    "nameJa": "幹色",
+    "readingJa": "みきいろ",
+    "dupOf": "#C6A268"
+  },
+  {
+    "nameHans": "桑白色茶",
+    "nameHant": "桑白色茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C1C494",
+    "rgb": {
+      "r": 193,
+      "g": 196,
+      "b": 148
+    },
+    "hsl": {
+      "h": 64,
+      "s": 29,
+      "l": 67
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 53,
+    "wadaCategory": "yellow",
+    "nameJa": "桑白色茶",
+    "readingJa": "くわいろしらちゃ",
+    "dupOf": "#BFC096"
+  },
+  {
+    "nameHans": "灰汁色",
+    "nameHant": "灰汁色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C2AE93",
+    "rgb": {
+      "r": 194,
+      "g": 174,
+      "b": 147
+    },
+    "hsl": {
+      "h": 34,
+      "s": 28,
+      "l": 67
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 54,
+    "wadaCategory": "yellow",
+    "nameJa": "灰汁色",
+    "readingJa": "あくいろ",
+    "dupOf": "#BEA78B"
+  },
+  {
+    "nameHans": "黄色",
+    "nameHant": "黃色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FFF200",
+    "rgb": {
+      "r": 255,
+      "g": 242,
+      "b": 0
+    },
+    "hsl": {
+      "h": 57,
+      "s": 100,
+      "l": 50
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 55,
+    "wadaCategory": "yellow",
+    "nameJa": "黄色",
+    "readingJa": "きいろ"
+  },
+  {
+    "nameHans": "金丝雀色",
+    "nameHant": "金絲雀色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F8ED43",
+    "rgb": {
+      "r": 248,
+      "g": 237,
+      "b": 67
+    },
+    "hsl": {
+      "h": 56,
+      "s": 93,
+      "l": 62
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 56,
+    "wadaCategory": "yellow",
+    "nameJa": "金糸雀色",
+    "readingJa": "かなりやいろ"
+  },
+  {
+    "nameHans": "馨金色",
+    "nameHant": "馨金色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FFDD00",
+    "rgb": {
+      "r": 255,
+      "g": 221,
+      "b": 0
+    },
+    "hsl": {
+      "h": 52,
+      "s": 100,
+      "l": 50
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 57,
+    "wadaCategory": "yellow",
+    "nameJa": "馨金色",
+    "readingJa": "こうこんいろ"
+  },
+  {
+    "nameHans": "淡青朽叶",
+    "nameHant": "淡青朽葉",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#CAB356",
+    "rgb": {
+      "r": 202,
+      "g": 179,
+      "b": 86
+    },
+    "hsl": {
+      "h": 48,
+      "s": 52,
+      "l": 56
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 58,
+    "wadaCategory": "yellow",
+    "nameJa": "淡青朽葉",
+    "readingJa": "うすあおくちば",
+    "dupOf": "#C0AD5E"
+  },
+  {
+    "nameHans": "油色",
+    "nameHant": "油色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#D6B43E",
+    "rgb": {
+      "r": 214,
+      "g": 180,
+      "b": 62
+    },
+    "hsl": {
+      "h": 47,
+      "s": 65,
+      "l": 54
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 59,
+    "wadaCategory": "yellow",
+    "nameJa": "油色",
+    "readingJa": "あぶらいろ",
+    "dupOf": "#D6BC46"
+  },
+  {
+    "nameHans": "山吹茶",
+    "nameHant": "山吹茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#E2B540",
+    "rgb": {
+      "r": 226,
+      "g": 181,
+      "b": 64
+    },
+    "hsl": {
+      "h": 43,
+      "s": 74,
+      "l": 57
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 60,
+    "wadaCategory": "yellow",
+    "nameJa": "山吹茶",
+    "readingJa": "やまぶきちゃ"
+  },
+  {
+    "nameHans": "山吹色",
+    "nameHant": "山吹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FCB315",
+    "rgb": {
+      "r": 252,
+      "g": 179,
+      "b": 21
+    },
+    "hsl": {
+      "h": 41,
+      "s": 97,
+      "l": 54
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 61,
+    "wadaCategory": "yellow",
+    "nameJa": "山吹色",
+    "readingJa": "やまぶきいろ"
+  },
+  {
+    "nameHans": "柑子色",
+    "nameHant": "柑子色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F99D1B",
+    "rgb": {
+      "r": 249,
+      "g": 157,
+      "b": 27
+    },
+    "hsl": {
+      "h": 35,
+      "s": 95,
+      "l": 54
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 62,
+    "wadaCategory": "yellow",
+    "nameJa": "柑子色",
+    "readingJa": "こうじいろ"
+  },
+  {
+    "nameHans": "深支子",
+    "nameHant": "深支子",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F68C50",
+    "rgb": {
+      "r": 246,
+      "g": 140,
+      "b": 80
+    },
+    "hsl": {
+      "h": 22,
+      "s": 90,
+      "l": 64
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 63,
+    "wadaCategory": "yellow",
+    "nameJa": "深支子",
+    "readingJa": "こくちなし",
+    "dupOf": "#F18F60"
+  },
+  {
+    "nameHans": "橙色",
+    "nameHant": "橙色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F37420",
+    "rgb": {
+      "r": 243,
+      "g": 116,
+      "b": 32
+    },
+    "hsl": {
+      "h": 24,
+      "s": 90,
+      "l": 54
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 64,
+    "wadaCategory": "yellow",
+    "nameJa": "橙色",
+    "readingJa": "とうしょく"
+  },
+  {
+    "nameHans": "杏色",
+    "nameHant": "杏色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#F15A30",
+    "rgb": {
+      "r": 241,
+      "g": 90,
+      "b": 48
+    },
+    "hsl": {
+      "h": 13,
+      "s": 87,
+      "l": 57
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 65,
+    "wadaCategory": "yellow",
+    "nameJa": "杏色",
+    "readingJa": "あんずいろ"
+  },
+  {
+    "nameHans": "蒲色",
+    "nameHant": "蒲色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#D96629",
+    "rgb": {
+      "r": 217,
+      "g": 102,
+      "b": 41
+    },
+    "hsl": {
+      "h": 21,
+      "s": 70,
+      "l": 51
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 66,
+    "wadaCategory": "yellow",
+    "nameJa": "蒲色",
+    "readingJa": "かばいろ"
+  },
+  {
+    "nameHans": "代赭色",
+    "nameHant": "代赭色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C27544",
+    "rgb": {
+      "r": 194,
+      "g": 117,
+      "b": 68
+    },
+    "hsl": {
+      "h": 23,
+      "s": 51,
+      "l": 51
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 67,
+    "wadaCategory": "yellow",
+    "nameJa": "代赭色",
+    "readingJa": "たいしゃいろ",
+    "dupOf": "#BC6E37"
+  },
+  {
+    "nameHans": "饴色",
+    "nameHant": "飴色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C16B27",
+    "rgb": {
+      "r": 193,
+      "g": 107,
+      "b": 39
+    },
+    "hsl": {
+      "h": 26,
+      "s": 66,
+      "l": 45
+    },
+    "hue": "orange",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 68,
+    "wadaCategory": "yellow",
+    "nameJa": "飴色",
+    "readingJa": "あめいろ",
+    "dupOf": "#BC6E37"
+  },
+  {
+    "nameHans": "黄菰色",
+    "nameHant": "黃菰色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C19F2C",
+    "rgb": {
+      "r": 193,
+      "g": 159,
+      "b": 44
+    },
+    "hsl": {
+      "h": 46,
+      "s": 63,
+      "l": 46
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 69,
+    "wadaCategory": "yellow",
+    "nameJa": "黄菰色",
+    "readingJa": "きぐさいろ"
+  },
+  {
+    "nameHans": "黄茶",
+    "nameHant": "黃茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#BC892B",
+    "rgb": {
+      "r": 188,
+      "g": 137,
+      "b": 43
+    },
+    "hsl": {
+      "h": 39,
+      "s": 63,
+      "l": 45
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 70,
+    "wadaCategory": "yellow",
+    "nameJa": "黄茶",
+    "readingJa": "きちゃ",
+    "dupOf": "#BE8A2F"
+  },
+  {
+    "nameHans": "菜种油色",
+    "nameHant": "菜種油色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B2B73E",
+    "rgb": {
+      "r": 178,
+      "g": 183,
+      "b": 62
+    },
+    "hsl": {
+      "h": 62,
+      "s": 49,
+      "l": 48
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 71,
+    "wadaCategory": "yellow",
+    "nameJa": "菜種油色",
+    "readingJa": "なたねゆいろ"
+  },
+  {
+    "nameHans": "青朽叶",
+    "nameHant": "青朽葉",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B09F36",
+    "rgb": {
+      "r": 176,
+      "g": 159,
+      "b": 54
+    },
+    "hsl": {
+      "h": 52,
+      "s": 53,
+      "l": 45
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 72,
+    "wadaCategory": "yellow",
+    "nameJa": "青朽葉",
+    "readingJa": "あおくちば"
+  },
+  {
+    "nameHans": "黄海松茶",
+    "nameHant": "黃海松茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#96874D",
+    "rgb": {
+      "r": 150,
+      "g": 135,
+      "b": 77
+    },
+    "hsl": {
+      "h": 48,
+      "s": 32,
+      "l": 45
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 73,
+    "wadaCategory": "yellow",
+    "nameJa": "黄海松茶",
+    "readingJa": "きみるちゃ"
+  },
+  {
+    "nameHans": "路考茶",
+    "nameHant": "路考茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#8B835B",
+    "rgb": {
+      "r": 139,
+      "g": 131,
+      "b": 91
+    },
+    "hsl": {
+      "h": 50,
+      "s": 21,
+      "l": 45
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 74,
+    "wadaCategory": "yellow",
+    "nameJa": "路考茶",
+    "readingJa": "ろこうちゃ",
+    "dupOf": "#877D52"
+  },
+  {
+    "nameHans": "利久茶",
+    "nameHant": "利久茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#848061",
+    "rgb": {
+      "r": 132,
+      "g": 128,
+      "b": 97
+    },
+    "hsl": {
+      "h": 53,
+      "s": 15,
+      "l": 45
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 75,
+    "wadaCategory": "yellow",
+    "nameJa": "利久茶",
+    "readingJa": "りきゅうちゃ"
+  },
+  {
+    "nameHans": "莺色",
+    "nameHant": "鶯色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#84875E",
+    "rgb": {
+      "r": 132,
+      "g": 135,
+      "b": 94
+    },
+    "hsl": {
+      "h": 64,
+      "s": 18,
+      "l": 45
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 76,
+    "wadaCategory": "yellow",
+    "nameJa": "鶯色",
+    "readingJa": "うぐいすいろ"
+  },
+  {
+    "nameHans": "榉栌色",
+    "nameHant": "櫸櫨色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#837E31",
+    "rgb": {
+      "r": 131,
+      "g": 126,
+      "b": 49
+    },
+    "hsl": {
+      "h": 56,
+      "s": 46,
+      "l": 35
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 77,
+    "wadaCategory": "yellow",
+    "nameJa": "欅櫨色",
+    "readingJa": "けやきはじいろ"
+  },
+  {
+    "nameHans": "银煤竹",
+    "nameHant": "銀煤竹",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#986F2D",
+    "rgb": {
+      "r": 152,
+      "g": 111,
+      "b": 45
+    },
+    "hsl": {
+      "h": 37,
+      "s": 54,
+      "l": 39
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 78,
+    "wadaCategory": "yellow",
+    "nameJa": "銀煤竹",
+    "readingJa": "ぎんすすだけ"
+  },
+  {
+    "nameHans": "丁字茶",
+    "nameHant": "丁字茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A36752",
+    "rgb": {
+      "r": 163,
+      "g": 103,
+      "b": 82
+    },
+    "hsl": {
+      "h": 16,
+      "s": 33,
+      "l": 48
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 79,
+    "wadaCategory": "yellow",
+    "nameJa": "丁字茶",
+    "readingJa": "ちょうじちゃ",
+    "dupOf": "#9A6655"
+  },
+  {
+    "nameHans": "海松茶",
+    "nameHant": "海松茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#6B7140",
+    "rgb": {
+      "r": 107,
+      "g": 113,
+      "b": 64
+    },
+    "hsl": {
+      "h": 67,
+      "s": 28,
+      "l": 35
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 80,
+    "wadaCategory": "yellow",
+    "nameJa": "海松茶",
+    "readingJa": "みるちゃ"
+  },
+  {
+    "nameHans": "莺茶",
+    "nameHant": "鶯茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#806E4B",
+    "rgb": {
+      "r": 128,
+      "g": 110,
+      "b": 75
+    },
+    "hsl": {
+      "h": 40,
+      "s": 26,
+      "l": 40
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 81,
+    "wadaCategory": "yellow",
+    "nameJa": "鶯茶",
+    "readingJa": "うぐいすちゃ"
+  },
+  {
+    "nameHans": "生壁色",
+    "nameHant": "生壁色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#635A3A",
+    "rgb": {
+      "r": 99,
+      "g": 90,
+      "b": 58
+    },
+    "hsl": {
+      "h": 47,
+      "s": 26,
+      "l": 31
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 82,
+    "wadaCategory": "yellow",
+    "nameJa": "生壁色",
+    "readingJa": "なまかべいろ"
+  },
+  {
+    "nameHans": "媚茶色",
+    "nameHant": "媚茶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#71502F",
+    "rgb": {
+      "r": 113,
+      "g": 80,
+      "b": 47
+    },
+    "hsl": {
+      "h": 30,
+      "s": 41,
+      "l": 31
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 83,
+    "wadaCategory": "yellow",
+    "nameJa": "媚茶色",
+    "readingJa": "こびちゃいろ"
+  },
+  {
+    "nameHans": "宪法色",
+    "nameHant": "憲法色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#644B1E",
+    "rgb": {
+      "r": 100,
+      "g": 75,
+      "b": 30
+    },
+    "hsl": {
+      "h": 39,
+      "s": 54,
+      "l": 25
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 84,
+    "wadaCategory": "yellow",
+    "nameJa": "憲法色",
+    "readingJa": "けんぽういろ"
+  },
+  {
+    "nameHans": "赤白橡",
+    "nameHant": "赤白橡",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#762C19",
+    "rgb": {
+      "r": 118,
+      "g": 44,
+      "b": 25
+    },
+    "hsl": {
+      "h": 12,
+      "s": 65,
+      "l": 28
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 85,
+    "wadaCategory": "yellow",
+    "nameJa": "赤白橡",
+    "readingJa": "あかしろつるばみ"
+  },
+  {
+    "nameHans": "烟草色",
+    "nameHant": "煙草色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#653514",
+    "rgb": {
+      "r": 101,
+      "g": 53,
+      "b": 20
+    },
+    "hsl": {
+      "h": 24,
+      "s": 67,
+      "l": 24
+    },
+    "hue": "brown",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 86,
+    "wadaCategory": "yellow",
+    "nameJa": "煙草色",
+    "readingJa": "たばこいろ",
+    "dupOf": "#68361A"
+  },
+  {
+    "nameHans": "焦茶色",
+    "nameHant": "焦茶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#4B3317",
+    "rgb": {
+      "r": 75,
+      "g": 51,
+      "b": 23
+    },
+    "hsl": {
+      "h": 32,
+      "s": 53,
+      "l": 19
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 87,
+    "wadaCategory": "yellow",
+    "nameJa": "焦茶色",
+    "readingJa": "こげちゃいろ"
+  },
+  {
+    "nameHans": "白绿",
+    "nameHant": "白綠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B5DECC",
+    "rgb": {
+      "r": 181,
+      "g": 222,
+      "b": 204
+    },
+    "hsl": {
+      "h": 154,
+      "s": 38,
+      "l": 79
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 88,
+    "wadaCategory": "green",
+    "nameJa": "白緑",
+    "readingJa": "びゃくろく",
+    "dupOf": "#B1D5C8"
+  },
+  {
+    "nameHans": "里叶色",
+    "nameHant": "裏葉色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B4CDC2",
+    "rgb": {
+      "r": 180,
+      "g": 205,
+      "b": 194
+    },
+    "hsl": {
+      "h": 154,
+      "s": 20,
+      "l": 75
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 89,
+    "wadaCategory": "green",
+    "nameJa": "裏葉色",
+    "readingJa": "うらはいろ"
+  },
+  {
+    "nameHans": "若苗色",
+    "nameHant": "若苗色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B7C2A9",
+    "rgb": {
+      "r": 183,
+      "g": 194,
+      "b": 169
+    },
+    "hsl": {
+      "h": 86,
+      "s": 17,
+      "l": 71
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 90,
+    "wadaCategory": "green",
+    "nameJa": "若苗色",
+    "readingJa": "わかなえいろ",
+    "dupOf": "#B3BDA9"
+  },
+  {
+    "nameHans": "若草色",
+    "nameHant": "若草色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#AFD472",
+    "rgb": {
+      "r": 175,
+      "g": 212,
+      "b": 114
+    },
+    "hsl": {
+      "h": 83,
+      "s": 53,
+      "l": 64
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 91,
+    "wadaCategory": "green",
+    "nameJa": "若草色",
+    "readingJa": "わかくさいろ"
+  },
+  {
+    "nameHans": "鹀色",
+    "nameHant": "鵐色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C7D14F",
+    "rgb": {
+      "r": 199,
+      "g": 209,
+      "b": 79
+    },
+    "hsl": {
+      "h": 65,
+      "s": 59,
+      "l": 56
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 92,
+    "wadaCategory": "green",
+    "nameJa": "鶸色",
+    "readingJa": "ひわいろ",
+    "dupOf": "#C3D94E"
+  },
+  {
+    "nameHans": "鹀萌木",
+    "nameHant": "鵐萌木",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#87C540",
+    "rgb": {
+      "r": 135,
+      "g": 197,
+      "b": 64
+    },
+    "hsl": {
+      "h": 88,
+      "s": 53,
+      "l": 51
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 93,
+    "wadaCategory": "green",
+    "nameJa": "鶸萌木",
+    "readingJa": "ひわもえぎ"
+  },
+  {
+    "nameHans": "苔色",
+    "nameHant": "苔色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A6A159",
+    "rgb": {
+      "r": 166,
+      "g": 161,
+      "b": 89
+    },
+    "hsl": {
+      "h": 56,
+      "s": 30,
+      "l": 50
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 94,
+    "wadaCategory": "green",
+    "nameJa": "苔色",
+    "readingJa": "こけいろ"
+  },
+  {
+    "nameHans": "千草鼠",
+    "nameHant": "千草鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#709390",
+    "rgb": {
+      "r": 112,
+      "g": 147,
+      "b": 144
+    },
+    "hsl": {
+      "h": 175,
+      "s": 14,
+      "l": 51
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 95,
+    "wadaCategory": "green",
+    "nameJa": "千草鼠",
+    "readingJa": "ちぐさねずみ"
+  },
+  {
+    "nameHans": "山鸠色",
+    "nameHant": "山鳩色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#6D7E77",
+    "rgb": {
+      "r": 109,
+      "g": 126,
+      "b": 119
+    },
+    "hsl": {
+      "h": 155,
+      "s": 7,
+      "l": 46
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 96,
+    "wadaCategory": "green",
+    "nameJa": "山鳩色",
+    "readingJa": "やまばといろ",
+    "dupOf": "#6B7D73"
+  },
+  {
+    "nameHans": "松叶色",
+    "nameHant": "松葉色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#8FA071",
+    "rgb": {
+      "r": 143,
+      "g": 160,
+      "b": 113
+    },
+    "hsl": {
+      "h": 82,
+      "s": 20,
+      "l": 54
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 97,
+    "wadaCategory": "green",
+    "nameJa": "松葉色",
+    "readingJa": "まつばいろ"
+  },
+  {
+    "nameHans": "老绿",
+    "nameHant": "老綠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#719470",
+    "rgb": {
+      "r": 113,
+      "g": 148,
+      "b": 112
+    },
+    "hsl": {
+      "h": 118,
+      "s": 14,
+      "l": 51
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 98,
+    "wadaCategory": "green",
+    "nameJa": "老緑",
+    "readingJa": "おいみどり",
+    "dupOf": "#698E6A"
+  },
+  {
+    "nameHans": "木贼色",
+    "nameHant": "木賊色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#648F7B",
+    "rgb": {
+      "r": 100,
+      "g": 143,
+      "b": 123
+    },
+    "hsl": {
+      "h": 152,
+      "s": 18,
+      "l": 48
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 99,
+    "wadaCategory": "green",
+    "nameJa": "木賊色",
+    "readingJa": "とくさいろ"
+  },
+  {
+    "nameHans": "若竹色",
+    "nameHant": "若竹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#00B49B",
+    "rgb": {
+      "r": 0,
+      "g": 180,
+      "b": 155
+    },
+    "hsl": {
+      "h": 172,
+      "s": 100,
+      "l": 35
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 100,
+    "wadaCategory": "green",
+    "nameJa": "若竹色",
+    "readingJa": "わかたけいろ"
+  },
+  {
+    "nameHans": "青竹色",
+    "nameHant": "青竹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#00978D",
+    "rgb": {
+      "r": 0,
+      "g": 151,
+      "b": 141
+    },
+    "hsl": {
+      "h": 176,
+      "s": 100,
+      "l": 30
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 101,
+    "wadaCategory": "green",
+    "nameJa": "青竹色",
+    "readingJa": "おおたけいろ"
+  },
+  {
+    "nameHans": "老竹色",
+    "nameHant": "老竹色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#00908A",
+    "rgb": {
+      "r": 0,
+      "g": 144,
+      "b": 138
+    },
+    "hsl": {
+      "h": 178,
+      "s": 100,
+      "l": 28
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 102,
+    "wadaCategory": "green",
+    "nameJa": "老竹色",
+    "readingJa": "おいたけいろ"
+  },
+  {
+    "nameHans": "绿色",
+    "nameHant": "綠色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#489B6E",
+    "rgb": {
+      "r": 72,
+      "g": 155,
+      "b": 110
+    },
+    "hsl": {
+      "h": 147,
+      "s": 37,
+      "l": 45
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 103,
+    "wadaCategory": "green",
+    "nameJa": "緑色",
+    "readingJa": "みどりいろ"
+  },
+  {
+    "nameHans": "草色",
+    "nameHant": "草色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#009465",
+    "rgb": {
+      "r": 0,
+      "g": 148,
+      "b": 101
+    },
+    "hsl": {
+      "h": 161,
+      "s": 100,
+      "l": 29
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 104,
+    "wadaCategory": "green",
+    "nameJa": "草色",
+    "readingJa": "くさいろ"
+  },
+  {
+    "nameHans": "翠峦",
+    "nameHant": "翠巒",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#819238",
+    "rgb": {
+      "r": 129,
+      "g": 146,
+      "b": 56
+    },
+    "hsl": {
+      "h": 71,
+      "s": 45,
+      "l": 40
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 105,
+    "wadaCategory": "green",
+    "nameJa": "翠巒",
+    "readingJa": "すいらん"
+  },
+  {
+    "nameHans": "常磐色",
+    "nameHant": "常磐色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#1A7444",
+    "rgb": {
+      "r": 26,
+      "g": 116,
+      "b": 68
+    },
+    "hsl": {
+      "h": 148,
+      "s": 63,
+      "l": 28
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 106,
+    "wadaCategory": "green",
+    "nameJa": "常磐色",
+    "readingJa": "ときわいろ",
+    "dupOf": "#2A6E3F"
+  },
+  {
+    "nameHans": "萌木色",
+    "nameHant": "萌木色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#437742",
+    "rgb": {
+      "r": 67,
+      "g": 119,
+      "b": 66
+    },
+    "hsl": {
+      "h": 119,
+      "s": 29,
+      "l": 36
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 107,
+    "wadaCategory": "green",
+    "nameJa": "萌木色",
+    "readingJa": "もえぎいろ",
+    "dupOf": "#4F794A"
+  },
+  {
+    "nameHans": "海松色",
+    "nameHant": "海松色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#555832",
+    "rgb": {
+      "r": 85,
+      "g": 88,
+      "b": 50
+    },
+    "hsl": {
+      "h": 65,
+      "s": 28,
+      "l": 27
+    },
+    "hue": "yellow",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 108,
+    "wadaCategory": "green",
+    "nameJa": "海松色",
+    "readingJa": "みるいろ"
+  },
+  {
+    "nameHans": "蓝海松茶",
+    "nameHant": "藍海松茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#42533E",
+    "rgb": {
+      "r": 66,
+      "g": 83,
+      "b": 62
+    },
+    "hsl": {
+      "h": 109,
+      "s": 14,
+      "l": 28
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 109,
+    "wadaCategory": "green",
+    "nameJa": "藍海松茶",
+    "readingJa": "あいみるちゃ",
+    "dupOf": "#3F503B"
+  },
+  {
+    "nameHans": "千岁茶",
+    "nameHant": "千歲茶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#253122",
+    "rgb": {
+      "r": 37,
+      "g": 49,
+      "b": 34
+    },
+    "hsl": {
+      "h": 108,
+      "s": 18,
+      "l": 16
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 110,
+    "wadaCategory": "green",
+    "nameJa": "千歳茶",
+    "readingJa": "せんざいちゃ"
+  },
+  {
+    "nameHans": "水色",
+    "nameHant": "水色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#BCE4E5",
+    "rgb": {
+      "r": 188,
+      "g": 228,
+      "b": 229
+    },
+    "hsl": {
+      "h": 181,
+      "s": 44,
+      "l": 82
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 111,
+    "wadaCategory": "blue",
+    "nameJa": "水色",
+    "readingJa": "みずいろ"
+  },
+  {
+    "nameHans": "瓶伺",
+    "nameHant": "瓶伺",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A7D4E4",
+    "rgb": {
+      "r": 167,
+      "g": 212,
+      "b": 228
+    },
+    "hsl": {
+      "h": 196,
+      "s": 53,
+      "l": 77
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 112,
+    "wadaCategory": "blue",
+    "nameJa": "覗覗",
+    "readingJa": "のぞき",
+    "dupOf": "#A2D2E2"
+  },
+  {
+    "nameHans": "深川鼠",
+    "nameHant": "深川鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A5C8D1",
+    "rgb": {
+      "r": 165,
+      "g": 200,
+      "b": 209
+    },
+    "hsl": {
+      "h": 192,
+      "s": 32,
+      "l": 73
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 113,
+    "wadaCategory": "blue",
+    "nameJa": "深川鼠",
+    "readingJa": "ふかがわねずみ",
+    "dupOf": "#A4C9CC"
+  },
+  {
+    "nameHans": "空色",
+    "nameHant": "空色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#97ACC8",
+    "rgb": {
+      "r": 151,
+      "g": 172,
+      "b": 200
+    },
+    "hsl": {
+      "h": 214,
+      "s": 31,
+      "l": 69
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 114,
+    "wadaCategory": "blue",
+    "nameJa": "空色",
+    "readingJa": "そらいろ"
+  },
+  {
+    "nameHans": "青磁色",
+    "nameHant": "青磁色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#96D1AA",
+    "rgb": {
+      "r": 150,
+      "g": 209,
+      "b": 170
+    },
+    "hsl": {
+      "h": 140,
+      "s": 39,
+      "l": 70
+    },
+    "hue": "green",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 115,
+    "wadaCategory": "blue",
+    "nameJa": "青磁色",
+    "readingJa": "せいじいろ"
+  },
+  {
+    "nameHans": "淡浅葱",
+    "nameHant": "淡淺蔥",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#78CDD0",
+    "rgb": {
+      "r": 120,
+      "g": 205,
+      "b": 208
+    },
+    "hsl": {
+      "h": 182,
+      "s": 48,
+      "l": 64
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 116,
+    "wadaCategory": "blue",
+    "nameJa": "淡浅葱",
+    "readingJa": "うすあさぎ"
+  },
+  {
+    "nameHans": "水浅葱",
+    "nameHant": "水淺蔥",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#62C6BF",
+    "rgb": {
+      "r": 98,
+      "g": 198,
+      "b": 191
+    },
+    "hsl": {
+      "h": 176,
+      "s": 47,
+      "l": 58
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 117,
+    "wadaCategory": "blue",
+    "nameJa": "水浅葱",
+    "readingJa": "みずあさぎ"
+  },
+  {
+    "nameHans": "花浅葱",
+    "nameHant": "花淺蔥",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#0093A5",
+    "rgb": {
+      "r": 0,
+      "g": 147,
+      "b": 165
+    },
+    "hsl": {
+      "h": 187,
+      "s": 100,
+      "l": 32
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 118,
+    "wadaCategory": "blue",
+    "nameJa": "花浅葱",
+    "readingJa": "はなあさぎ"
+  },
+  {
+    "nameHans": "浅葱色",
+    "nameHant": "淺蔥色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#00939B",
+    "rgb": {
+      "r": 0,
+      "g": 147,
+      "b": 155
+    },
+    "hsl": {
+      "h": 183,
+      "s": 100,
+      "l": 30
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 119,
+    "wadaCategory": "blue",
+    "nameJa": "浅葱色",
+    "readingJa": "あさぎいろ"
+  },
+  {
+    "nameHans": "纳户鼠",
+    "nameHant": "納戶鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#099197",
+    "rgb": {
+      "r": 9,
+      "g": 145,
+      "b": 151
+    },
+    "hsl": {
+      "h": 183,
+      "s": 89,
+      "l": 31
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 120,
+    "wadaCategory": "blue",
+    "nameJa": "納戸鼠",
+    "readingJa": "なんどねずみ",
+    "dupOf": "#108B96"
+  },
+  {
+    "nameHans": "浅缥",
+    "nameHant": "淺縹",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#5A82B3",
+    "rgb": {
+      "r": 90,
+      "g": 130,
+      "b": 179
+    },
+    "hsl": {
+      "h": 213,
+      "s": 37,
+      "l": 53
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 121,
+    "wadaCategory": "blue",
+    "nameJa": "浅縹",
+    "readingJa": "うすはなだ"
+  },
+  {
+    "nameHans": "青色",
+    "nameHant": "青色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#006EB8",
+    "rgb": {
+      "r": 0,
+      "g": 110,
+      "b": 184
+    },
+    "hsl": {
+      "h": 204,
+      "s": 100,
+      "l": 36
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 122,
+    "wadaCategory": "blue",
+    "nameJa": "青色",
+    "readingJa": "あおいろ",
+    "dupOf": "#3271AE"
+  },
+  {
+    "nameHans": "纳户色",
+    "nameHant": "納戶色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#007190",
+    "rgb": {
+      "r": 0,
+      "g": 113,
+      "b": 144
+    },
+    "hsl": {
+      "h": 193,
+      "s": 100,
+      "l": 28
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 123,
+    "wadaCategory": "blue",
+    "nameJa": "納戸色",
+    "readingJa": "なんどいろ",
+    "dupOf": "#006D87"
+  },
+  {
+    "nameHans": "活色",
+    "nameHant": "活色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#005B8D",
+    "rgb": {
+      "r": 0,
+      "g": 91,
+      "b": 141
+    },
+    "hsl": {
+      "h": 201,
+      "s": 100,
+      "l": 28
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 124,
+    "wadaCategory": "blue",
+    "nameJa": "活色",
+    "readingJa": "かついろ"
+  },
+  {
+    "nameHans": "蓝鼠",
+    "nameHant": "藍鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#547076",
+    "rgb": {
+      "r": 84,
+      "g": 112,
+      "b": 118
+    },
+    "hsl": {
+      "h": 191,
+      "s": 17,
+      "l": 40
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 125,
+    "wadaCategory": "blue",
+    "nameJa": "藍鼠",
+    "readingJa": "あいねずみ"
+  },
+  {
+    "nameHans": "海松蓝",
+    "nameHant": "海松藍",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#004F46",
+    "rgb": {
+      "r": 0,
+      "g": 79,
+      "b": 70
+    },
+    "hsl": {
+      "h": 173,
+      "s": 100,
+      "l": 15
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 126,
+    "wadaCategory": "blue",
+    "nameJa": "海松藍",
+    "readingJa": "みるあい"
+  },
+  {
+    "nameHans": "群青色",
+    "nameHant": "群青色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#1C4286",
+    "rgb": {
+      "r": 28,
+      "g": 66,
+      "b": 134
+    },
+    "hsl": {
+      "h": 218,
+      "s": 65,
+      "l": 32
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 127,
+    "wadaCategory": "blue",
+    "nameJa": "群青色",
+    "readingJa": "ぐんじょういろ"
+  },
+  {
+    "nameHans": "花色",
+    "nameHant": "花色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#40456A",
+    "rgb": {
+      "r": 64,
+      "g": 69,
+      "b": 106
+    },
+    "hsl": {
+      "h": 233,
+      "s": 25,
+      "l": 33
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 128,
+    "wadaCategory": "blue",
+    "nameJa": "花色",
+    "readingJa": "はないろ"
+  },
+  {
+    "nameHans": "蓝色",
+    "nameHant": "藍色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#064F6E",
+    "rgb": {
+      "r": 6,
+      "g": 79,
+      "b": 110
+    },
+    "hsl": {
+      "h": 198,
+      "s": 90,
+      "l": 23
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 129,
+    "wadaCategory": "blue",
+    "nameJa": "藍色",
+    "readingJa": "ばいろ"
+  },
+  {
+    "nameHans": "深缥",
+    "nameHant": "深縹",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#12354E",
+    "rgb": {
+      "r": 18,
+      "g": 53,
+      "b": 78
+    },
+    "hsl": {
+      "h": 205,
+      "s": 63,
+      "l": 19
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 130,
+    "wadaCategory": "blue",
+    "nameJa": "深縹",
+    "readingJa": "こきはなだ"
+  },
+  {
+    "nameHans": "褐色",
+    "nameHant": "褐色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#1E0E3F",
+    "rgb": {
+      "r": 30,
+      "g": 14,
+      "b": 63
+    },
+    "hsl": {
+      "h": 260,
+      "s": 64,
+      "l": 15
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 131,
+    "wadaCategory": "blue",
+    "nameJa": "褐色",
+    "readingJa": "かちいろ"
+  },
+  {
+    "nameHans": "绀色",
+    "nameHant": "紺色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#051230",
+    "rgb": {
+      "r": 5,
+      "g": 18,
+      "b": 48
+    },
+    "hsl": {
+      "h": 222,
+      "s": 81,
+      "l": 10
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 132,
+    "wadaCategory": "blue",
+    "nameJa": "紺色",
+    "readingJa": "こんいろ"
+  },
+  {
+    "nameHans": "铁色",
+    "nameHant": "鐵色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#112F2C",
+    "rgb": {
+      "r": 17,
+      "g": 47,
+      "b": 44
+    },
+    "hsl": {
+      "h": 174,
+      "s": 47,
+      "l": 13
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 133,
+    "wadaCategory": "blue",
+    "nameJa": "鉄色",
+    "readingJa": "てついろ"
+  },
+  {
+    "nameHans": "藤色",
+    "nameHant": "藤色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B5B1D8",
+    "rgb": {
+      "r": 181,
+      "g": 177,
+      "b": 216
+    },
+    "hsl": {
+      "h": 246,
+      "s": 33,
+      "l": 77
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 134,
+    "wadaCategory": "purple",
+    "nameJa": "藤色",
+    "readingJa": "ふじいろ"
+  },
+  {
+    "nameHans": "薄色",
+    "nameHant": "薄色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#C0A9B3",
+    "rgb": {
+      "r": 192,
+      "g": 169,
+      "b": 179
+    },
+    "hsl": {
+      "h": 334,
+      "s": 15,
+      "l": 71
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 135,
+    "wadaCategory": "purple",
+    "nameJa": "薄色",
+    "readingJa": "うすいろ"
+  },
+  {
+    "nameHans": "红藤",
+    "nameHant": "紅藤",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#CA92A8",
+    "rgb": {
+      "r": 202,
+      "g": 146,
+      "b": 168
+    },
+    "hsl": {
+      "h": 336,
+      "s": 35,
+      "l": 68
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 136,
+    "wadaCategory": "purple",
+    "nameJa": "紅藤",
+    "readingJa": "べにふじ"
+  },
+  {
+    "nameHans": "鸠羽紫",
+    "nameHant": "鳩羽紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B984AF",
+    "rgb": {
+      "r": 185,
+      "g": 132,
+      "b": 175
+    },
+    "hsl": {
+      "h": 311,
+      "s": 27,
+      "l": 62
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 137,
+    "wadaCategory": "purple",
+    "nameJa": "鳩羽紫",
+    "readingJa": "はとばむらさき"
+  },
+  {
+    "nameHans": "梅紫",
+    "nameHant": "梅紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#BF5892",
+    "rgb": {
+      "r": 191,
+      "g": 88,
+      "b": 146
+    },
+    "hsl": {
+      "h": 326,
+      "s": 45,
+      "l": 55
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 138,
+    "wadaCategory": "purple",
+    "nameJa": "梅紫",
+    "readingJa": "うめむらさき",
+    "dupOf": "#B95A89"
+  },
+  {
+    "nameHans": "浅紫",
+    "nameHant": "淺紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#9A72AA",
+    "rgb": {
+      "r": 154,
+      "g": 114,
+      "b": 170
+    },
+    "hsl": {
+      "h": 283,
+      "s": 25,
+      "l": 56
+    },
+    "hue": "purple",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 139,
+    "wadaCategory": "purple",
+    "nameJa": "浅紫",
+    "readingJa": "うすむらさき"
+  },
+  {
+    "nameHans": "半色",
+    "nameHant": "半色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A36AA5",
+    "rgb": {
+      "r": 163,
+      "g": 106,
+      "b": 165
+    },
+    "hsl": {
+      "h": 298,
+      "s": 25,
+      "l": 53
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 140,
+    "wadaCategory": "purple",
+    "nameJa": "半色",
+    "readingJa": "はしたいろ"
+  },
+  {
+    "nameHans": "藤纳户",
+    "nameHant": "藤納戶",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#80719E",
+    "rgb": {
+      "r": 128,
+      "g": 113,
+      "b": 158
+    },
+    "hsl": {
+      "h": 260,
+      "s": 19,
+      "l": 53
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 141,
+    "wadaCategory": "purple",
+    "nameJa": "藤納戸",
+    "readingJa": "ふじなんど"
+  },
+  {
+    "nameHans": "二蓝",
+    "nameHant": "二藍",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#66629C",
+    "rgb": {
+      "r": 102,
+      "g": 98,
+      "b": 156
+    },
+    "hsl": {
+      "h": 244,
+      "s": 23,
+      "l": 50
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 142,
+    "wadaCategory": "purple",
+    "nameJa": "二藍",
+    "readingJa": "ふたあい"
+  },
+  {
+    "nameHans": "桔梗色",
+    "nameHant": "桔梗色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#6450A1",
+    "rgb": {
+      "r": 100,
+      "g": 80,
+      "b": 161
+    },
+    "hsl": {
+      "h": 255,
+      "s": 34,
+      "l": 47
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 143,
+    "wadaCategory": "purple",
+    "nameJa": "桔梗色",
+    "readingJa": "ききょういろ"
+  },
+  {
+    "nameHans": "浅缥紫",
+    "nameHant": "淺縹紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#84565B",
+    "rgb": {
+      "r": 132,
+      "g": 86,
+      "b": 91
+    },
+    "hsl": {
+      "h": 353,
+      "s": 21,
+      "l": 43
+    },
+    "hue": "red_cool",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 144,
+    "wadaCategory": "purple",
+    "nameJa": "浅縹紫",
+    "readingJa": "うすはなだむらさき"
+  },
+  {
+    "nameHans": "藤鼠",
+    "nameHant": "藤鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#70727C",
+    "rgb": {
+      "r": 112,
+      "g": 114,
+      "b": 124
+    },
+    "hsl": {
+      "h": 230,
+      "s": 5,
+      "l": 46
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 145,
+    "wadaCategory": "purple",
+    "nameJa": "藤鼠",
+    "readingJa": "ふじねず"
+  },
+  {
+    "nameHans": "牡丹鼠",
+    "nameHant": "牡丹鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#8C4C62",
+    "rgb": {
+      "r": 140,
+      "g": 76,
+      "b": 98
+    },
+    "hsl": {
+      "h": 339,
+      "s": 30,
+      "l": 42
+    },
+    "hue": "pink",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 146,
+    "wadaCategory": "purple",
+    "nameJa": "牡丹鼠",
+    "readingJa": "ぼたんねずみ"
+  },
+  {
+    "nameHans": "葡萄色",
+    "nameHant": "葡萄色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#704357",
+    "rgb": {
+      "r": 112,
+      "g": 67,
+      "b": 87
+    },
+    "hsl": {
+      "h": 333,
+      "s": 25,
+      "l": 35
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 147,
+    "wadaCategory": "purple",
+    "nameJa": "葡萄色",
+    "readingJa": "えびいろ"
+  },
+  {
+    "nameHans": "浓色",
+    "nameHant": "濃色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#7A4456",
+    "rgb": {
+      "r": 122,
+      "g": 68,
+      "b": 86
+    },
+    "hsl": {
+      "h": 340,
+      "s": 28,
+      "l": 37
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 148,
+    "wadaCategory": "purple",
+    "nameJa": "濃色",
+    "readingJa": "こきいろ"
+  },
+  {
+    "nameHans": "桑染色",
+    "nameHant": "桑染色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#713B4C",
+    "rgb": {
+      "r": 113,
+      "g": 59,
+      "b": 76
+    },
+    "hsl": {
+      "h": 341,
+      "s": 31,
+      "l": 34
+    },
+    "hue": "red_warm",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 149,
+    "wadaCategory": "purple",
+    "nameJa": "桑染色",
+    "readingJa": "くわぞめいろ"
+  },
+  {
+    "nameHans": "紫色",
+    "nameHant": "紫色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#4F4086",
+    "rgb": {
+      "r": 79,
+      "g": 64,
+      "b": 134
+    },
+    "hsl": {
+      "h": 253,
+      "s": 35,
+      "l": 39
+    },
+    "hue": "blue",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 150,
+    "wadaCategory": "purple",
+    "nameJa": "紫色",
+    "readingJa": "むらさきいろ"
+  },
+  {
+    "nameHans": "堇蒲色",
+    "nameHant": "堇蒲色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#59256A",
+    "rgb": {
+      "r": 89,
+      "g": 37,
+      "b": 106
+    },
+    "hsl": {
+      "h": 285,
+      "s": 48,
+      "l": 28
+    },
+    "hue": "purple",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 151,
+    "wadaCategory": "purple",
+    "nameJa": "菫蒲色",
+    "readingJa": "すみれがあいいろ"
+  },
+  {
+    "nameHans": "杜若色",
+    "nameHant": "杜若色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#501345",
+    "rgb": {
+      "r": 80,
+      "g": 19,
+      "b": 69
+    },
+    "hsl": {
+      "h": 311,
+      "s": 62,
+      "l": 19
+    },
+    "hue": "purple",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 152,
+    "wadaCategory": "purple",
+    "nameJa": "杜若色",
+    "readingJa": "かきつばたいろ"
+  },
+  {
+    "nameHans": "黑紫",
+    "nameHant": "黑紫",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#4E1D4C",
+    "rgb": {
+      "r": 78,
+      "g": 29,
+      "b": 76
+    },
+    "hsl": {
+      "h": 302,
+      "s": 46,
+      "l": 21
+    },
+    "hue": "purple",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 153,
+    "wadaCategory": "purple",
+    "nameJa": "黒紫",
+    "readingJa": "こくし"
+  },
+  {
+    "nameHans": "白色",
+    "nameHant": "白色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 100
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 154,
+    "wadaCategory": "neutral",
+    "nameJa": "白色",
+    "readingJa": "しろいろ"
+  },
+  {
+    "nameHans": "银鼠",
+    "nameHant": "銀鼠",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#B6BFC1",
+    "rgb": {
+      "r": 182,
+      "g": 191,
+      "b": 193
+    },
+    "hsl": {
+      "h": 191,
+      "s": 8,
+      "l": 74
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#2F2F2F",
+    "source": "wada",
+    "wadaNum": 155,
+    "wadaCategory": "neutral",
+    "nameJa": "銀鼠",
+    "readingJa": "ぎんねず",
+    "dupOf": "#B2BFC3"
+  },
+  {
+    "nameHans": "鼠色",
+    "nameHant": "鼠色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A2B0AD",
+    "rgb": {
+      "r": 162,
+      "g": 176,
+      "b": 173
+    },
+    "hsl": {
+      "h": 167,
+      "s": 8,
+      "l": 66
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 156,
+    "wadaCategory": "neutral",
+    "nameJa": "鼠色",
+    "readingJa": "ねずみいろ"
+  },
+  {
+    "nameHans": "灰色",
+    "nameHant": "灰色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#A1A39A",
+    "rgb": {
+      "r": 161,
+      "g": 163,
+      "b": 154
+    },
+    "hsl": {
+      "h": 73,
+      "s": 5,
+      "l": 62
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 157,
+    "wadaCategory": "neutral",
+    "nameJa": "灰色",
+    "readingJa": "はいいろ",
+    "dupOf": "#A7AAA1"
+  },
+  {
+    "nameHans": "石板色",
+    "nameHant": "石板色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#34454C",
+    "rgb": {
+      "r": 52,
+      "g": 69,
+      "b": 76
+    },
+    "hsl": {
+      "h": 198,
+      "s": 19,
+      "l": 25
+    },
+    "hue": "cyan",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 158,
+    "wadaCategory": "neutral",
+    "nameJa": "石板色",
+    "readingJa": "せきばんいろ"
+  },
+  {
+    "nameHans": "黑色",
+    "nameHant": "黑色",
+    "namePy": "",
+    "categoryHans": "和田",
+    "categoryHant": "和田",
+    "term": "",
+    "hex": "#111314",
+    "rgb": {
+      "r": 17,
+      "g": 19,
+      "b": 20
+    },
+    "hsl": {
+      "h": 200,
+      "s": 8,
+      "l": 7
+    },
+    "hue": "neutral",
+    "fiveElements": "",
+    "sentenceHans": "",
+    "sentenceHant": "",
+    "authorHans": "",
+    "authorHant": "",
+    "sentenceFromHans": "",
+    "sentenceFromHant": "",
+    "fontColor": "#FFFFFF",
+    "source": "wada",
+    "wadaNum": 159,
+    "wadaCategory": "neutral",
+    "nameJa": "黒色",
+    "readingJa": "くろいろ"
   }
 ];
+
+window.wadaCombos = [{"id": 1, "hex": ["#D96629", "#0093A5"]}, {"id": 2, "hex": ["#F99D1B", "#12354E"]}, {"id": 3, "hex": ["#BB7125", "#FFEFAE"]}, {"id": 4, "hex": ["#C5A56E", "#59256A"]}, {"id": 5, "hex": ["#437742", "#064F6E"]}, {"id": 6, "hex": ["#F48067", "#051230"]}, {"id": 7, "hex": ["#F37420", "#B4CDC2"]}, {"id": 8, "hex": ["#C27544", "#B5B1D8"]}, {"id": 9, "hex": ["#642D5E", "#80719E"]}, {"id": 10, "hex": ["#C27544", "#8B835B"]}, {"id": 11, "hex": ["#EBD3A2", "#A2B0AD"]}, {"id": 12, "hex": ["#C5A56E", "#099197"]}, {"id": 13, "hex": ["#BB7125", "#8C4C62"]}, {"id": 14, "hex": ["#F27291", "#FBE6A0"]}, {"id": 15, "hex": ["#00978D", "#B5B1D8"]}, {"id": 16, "hex": ["#82241F", "#A7D4E4"]}, {"id": 17, "hex": ["#DA525D", "#00B49B"]}, {"id": 18, "hex": ["#D1B0A7", "#4E1D4C"]}, {"id": 19, "hex": ["#653514", "#87C540"]}, {"id": 20, "hex": ["#78CDD0", "#CA92A8"]}, {"id": 21, "hex": ["#F48067", "#00B49B"]}, {"id": 22, "hex": ["#FFF200", "#1C4286"]}, {"id": 23, "hex": ["#FDC57E", "#9A72AA"]}, {"id": 24, "hex": ["#644B1E", "#8C4C62"]}, {"id": 25, "hex": ["#C55347", "#BCE4E5"]}, {"id": 26, "hex": ["#F3A257", "#71502F"]}, {"id": 27, "hex": ["#F8B6BA", "#34454C"]}, {"id": 28, "hex": ["#762C19", "#051230"]}, {"id": 29, "hex": ["#84875E", "#97ACC8"]}, {"id": 30, "hex": ["#AB2439", "#A2B0AD"]}, {"id": 31, "hex": ["#DD4027", "#FFEFAE"]}, {"id": 32, "hex": ["#D8A37B", "#87C540"]}, {"id": 33, "hex": ["#BB7125", "#34454C"]}, {"id": 34, "hex": ["#F37F94", "#B6BFC1"]}, {"id": 35, "hex": ["#B59392", "#A62C37"]}, {"id": 36, "hex": ["#C19F2C", "#B5DECC"]}, {"id": 37, "hex": ["#A84222", "#59256A"]}, {"id": 38, "hex": ["#1A7444", "#1C4286"]}, {"id": 39, "hex": ["#CC1236", "#005B8D"]}, {"id": 40, "hex": ["#C56127", "#B2B73E"]}, {"id": 41, "hex": ["#8B835B", "#78CDD0"]}, {"id": 42, "hex": ["#E2B540", "#4F4086"]}, {"id": 43, "hex": ["#F8B6BA", "#A36AA5"]}, {"id": 44, "hex": ["#00908A", "#5A82B3"]}, {"id": 45, "hex": ["#FDD4BD", "#F8ED43"]}, {"id": 46, "hex": ["#F37420", "#111314"]}, {"id": 47, "hex": ["#C55347", "#C0A9B3"]}, {"id": 48, "hex": ["#B73F74", "#005B8D"]}, {"id": 49, "hex": ["#A7D4E4", "#006EB8"]}, {"id": 50, "hex": ["#EBD3A2", "#4E1D4C"]}, {"id": 51, "hex": ["#A62C37", "#006EB8"]}, {"id": 52, "hex": ["#F5ECC2", "#111314"]}, {"id": 53, "hex": ["#F99D1B", "#4E1D4C"]}, {"id": 54, "hex": ["#00978D", "#A5C8D1"]}, {"id": 55, "hex": ["#D46D7A", "#FFFFFF"]}, {"id": 56, "hex": ["#C0A9B3", "#4F4086"]}, {"id": 57, "hex": ["#7A4456", "#34454C"]}, {"id": 58, "hex": ["#793327", "#00B49B"]}, {"id": 59, "hex": ["#F37F94", "#B09F36"]}, {"id": 60, "hex": ["#FFEFAE", "#12354E"]}, {"id": 61, "hex": ["#C7D14F", "#501345"]}, {"id": 62, "hex": ["#FFF200", "#111314"]}, {"id": 63, "hex": ["#6D4145", "#0093A5"]}, {"id": 64, "hex": ["#A36AA5", "#66629C"]}, {"id": 65, "hex": ["#C19F2C", "#78CDD0"]}, {"id": 66, "hex": ["#D6B43E", "#6B7140"]}, {"id": 67, "hex": ["#5A82B3", "#12354E"]}, {"id": 68, "hex": ["#B59392", "#FFF200"]}, {"id": 69, "hex": ["#A1A39A", "#111314"]}, {"id": 70, "hex": ["#BB7125", "#555832"]}, {"id": 71, "hex": ["#AB2439", "#D8A37B"]}, {"id": 72, "hex": ["#F5ECC2", "#A7D4E4"]}, {"id": 73, "hex": ["#71502F", "#8FA071"]}, {"id": 74, "hex": ["#B5DECC", "#099197"]}, {"id": 75, "hex": ["#A7D4E4", "#40456A"]}, {"id": 76, "hex": ["#FFEFAE", "#A1A39A"]}, {"id": 77, "hex": ["#DA525D", "#064F6E"]}, {"id": 78, "hex": ["#EEB480", "#62C6BF"]}, {"id": 79, "hex": ["#762C19", "#099197"]}, {"id": 80, "hex": ["#F5ECC2", "#9A72AA"]}, {"id": 81, "hex": ["#F3A257", "#A1A39A"]}, {"id": 82, "hex": ["#793327", "#4E1D4C"]}, {"id": 83, "hex": ["#C1C494", "#40456A"]}, {"id": 84, "hex": ["#FDD4BD", "#112F2C"]}, {"id": 85, "hex": ["#C56127", "#007190"]}, {"id": 86, "hex": ["#BB7125", "#00B49B"]}, {"id": 87, "hex": ["#F8B6BA", "#B2B73E"]}, {"id": 88, "hex": ["#FDD4BD", "#006EB8"]}, {"id": 89, "hex": ["#F99D1B", "#40456A"]}, {"id": 90, "hex": ["#F37F94", "#A36AA5"]}, {"id": 91, "hex": ["#6D4145", "#C16B27"]}, {"id": 92, "hex": ["#F58E84", "#00978D"]}, {"id": 93, "hex": ["#B09F36", "#A5C8D1"]}, {"id": 94, "hex": ["#EBD3A2", "#004F46"]}, {"id": 95, "hex": ["#793327", "#1E0E3F"]}, {"id": 96, "hex": ["#E2B540", "#837E31"]}, {"id": 97, "hex": ["#F8B6BA", "#C55347"]}, {"id": 98, "hex": ["#762C19", "#40456A"]}, {"id": 99, "hex": ["#FFEFAE", "#0093A5"]}, {"id": 100, "hex": ["#96874D", "#80719E"]}, {"id": 101, "hex": ["#E0B3B6", "#1C4286"]}, {"id": 102, "hex": ["#EBD3A2", "#C16B27"]}, {"id": 103, "hex": ["#C27544", "#4E1D4C"]}, {"id": 104, "hex": ["#A62C37", "#F5ECC2"]}, {"id": 105, "hex": ["#E0B3B6", "#719470"]}, {"id": 106, "hex": ["#007190", "#1E0E3F"]}, {"id": 107, "hex": ["#FFDD00", "#848061"]}, {"id": 108, "hex": ["#F37F94", "#A84222"]}, {"id": 109, "hex": ["#FFEFAE", "#42533E"]}, {"id": 110, "hex": ["#7C4226", "#4B3317"]}, {"id": 111, "hex": ["#FFEFAE", "#AFD472"]}, {"id": 112, "hex": ["#F48067", "#111314"]}, {"id": 113, "hex": ["#FDD4BD", "#4B3317"]}, {"id": 114, "hex": ["#FCB315", "#007190"]}, {"id": 115, "hex": ["#FBE6A0", "#F15A30"]}, {"id": 116, "hex": ["#E0B3B6", "#6450A1"]}, {"id": 117, "hex": ["#CC1236", "#111314"]}, {"id": 118, "hex": ["#E2B540", "#4B3317"]}, {"id": 119, "hex": ["#A5C8D1", "#12354E"]}, {"id": 120, "hex": ["#E0B3B6", "#AB2439"]}, {"id": 121, "hex": ["#7C4226", "#D8A37B", "#555832"]}, {"id": 122, "hex": ["#CC1236", "#FDBF68", "#00978D"]}, {"id": 123, "hex": ["#F58E84", "#F8ED43", "#7A4456"]}, {"id": 124, "hex": ["#802626", "#E2B540", "#A6A159"]}, {"id": 125, "hex": ["#D1B0A7", "#0093A5", "#40456A"]}, {"id": 126, "hex": ["#EBD3A2", "#E2B540", "#1C4286"]}, {"id": 127, "hex": ["#FDC57E", "#648F7B", "#66629C"]}, {"id": 128, "hex": ["#F8B6BA", "#62C6BF", "#9A72AA"]}, {"id": 129, "hex": ["#FFDD00", "#BC892B", "#97ACC8"]}, {"id": 130, "hex": ["#BB7125", "#A62C37", "#4F4086"]}, {"id": 131, "hex": ["#BB7125", "#D96629", "#00939B"]}, {"id": 132, "hex": ["#F5ECC2", "#F3A257", "#B09F36"]}, {"id": 133, "hex": ["#82241F", "#B09F36", "#00B49B"]}, {"id": 134, "hex": ["#F37F94", "#9A72AA", "#59256A"]}, {"id": 135, "hex": ["#F5ECC2", "#437742", "#97ACC8"]}, {"id": 136, "hex": ["#CB2F43", "#009465", "#59256A"]}, {"id": 137, "hex": ["#C55347", "#FDC57E", "#648F7B"]}, {"id": 138, "hex": ["#F3A257", "#F8ED43", "#62C6BF"]}, {"id": 139, "hex": ["#97ACC8", "#051230", "#B6BFC1"]}, {"id": 140, "hex": ["#F3A257", "#007190", "#34454C"]}, {"id": 141, "hex": ["#F37420", "#AFD472", "#12354E"]}, {"id": 142, "hex": ["#A94151", "#C19F2C", "#97ACC8"]}, {"id": 143, "hex": ["#006EB8", "#B984AF", "#A1A39A"]}, {"id": 144, "hex": ["#B73F74", "#F37420", "#111314"]}, {"id": 145, "hex": ["#7C4226", "#B2B73E", "#1E0E3F"]}, {"id": 146, "hex": ["#BC892B", "#635A3A", "#1A7444"]}, {"id": 147, "hex": ["#F27291", "#82241F", "#B5DECC"]}, {"id": 148, "hex": ["#D6B43E", "#FCB315", "#0093A5"]}, {"id": 149, "hex": ["#D6B43E", "#F37420", "#112F2C"]}, {"id": 150, "hex": ["#FDD4BD", "#B2B73E", "#B4CDC2"]}, {"id": 151, "hex": ["#F5ECC2", "#F99D1B", "#064F6E"]}, {"id": 152, "hex": ["#C55347", "#793327", "#A5C8D1"]}, {"id": 153, "hex": ["#F37F94", "#FCB315", "#B2B73E"]}, {"id": 154, "hex": ["#CC1236", "#FFF200", "#006EB8"]}, {"id": 155, "hex": ["#EB5324", "#00978D", "#051230"]}, {"id": 156, "hex": ["#D6B43E", "#96D1AA", "#4F4086"]}, {"id": 157, "hex": ["#7D133A", "#D6B43E", "#5A82B3"]}, {"id": 158, "hex": ["#F8ED43", "#C27544", "#87C540"]}, {"id": 159, "hex": ["#BC892B", "#78CDD0", "#B5B1D8"]}, {"id": 160, "hex": ["#C19F2C", "#71502F", "#547076"]}, {"id": 161, "hex": ["#7C4226", "#EEB480", "#005B8D"]}, {"id": 162, "hex": ["#D46D7A", "#8FA071", "#B984AF"]}, {"id": 163, "hex": ["#FFDD00", "#B5DECC", "#007190"]}, {"id": 164, "hex": ["#DD4027", "#FCB315", "#4F4086"]}, {"id": 165, "hex": ["#E0B3B6", "#F27291", "#6D4145"]}, {"id": 166, "hex": ["#F48067", "#FBE6A0", "#112F2C"]}, {"id": 167, "hex": ["#C2AE93", "#A7D4E4", "#064F6E"]}, {"id": 168, "hex": ["#F8ED43", "#064F6E", "#8C4C62"]}, {"id": 169, "hex": ["#F8B6BA", "#FFEFAE", "#A1A39A"]}, {"id": 170, "hex": ["#B73F74", "#FCB315", "#59256A"]}, {"id": 171, "hex": ["#802626", "#F99D1B", "#B4CDC2"]}, {"id": 172, "hex": ["#C27544", "#007190", "#59256A"]}, {"id": 173, "hex": ["#F8ED43", "#762C19", "#B5DECC"]}, {"id": 174, "hex": ["#F8B6BA", "#C0A9B3", "#7A4456"]}, {"id": 175, "hex": ["#EEB480", "#C1C494", "#6450A1"]}, {"id": 176, "hex": ["#F9C1CE", "#FDD4BD", "#78CDD0"]}, {"id": 177, "hex": ["#802626", "#96874D", "#B5B1D8"]}, {"id": 178, "hex": ["#EBD3A2", "#A5C8D1", "#099197"]}, {"id": 179, "hex": ["#DD4027", "#F3A257", "#1C4286"]}, {"id": 180, "hex": ["#FDC57E", "#9A72AA", "#B6BFC1"]}, {"id": 181, "hex": ["#A62C37", "#4F4086", "#501345"]}, {"id": 182, "hex": ["#BB7125", "#4B3317", "#051230"]}, {"id": 183, "hex": ["#70727C", "#8C4C62", "#59256A"]}, {"id": 184, "hex": ["#F27291", "#EBD3A2", "#848061"]}, {"id": 185, "hex": ["#B59392", "#C55347", "#FFEFAE"]}, {"id": 186, "hex": ["#793327", "#D8A37B", "#006EB8"]}, {"id": 187, "hex": ["#005B8D", "#C0A9B3", "#A36AA5"]}, {"id": 188, "hex": ["#8FA071", "#97ACC8", "#96D1AA"]}, {"id": 189, "hex": ["#F8ED43", "#253122", "#62C6BF"]}, {"id": 190, "hex": ["#EBD3A2", "#D96629", "#111314"]}, {"id": 191, "hex": ["#B59392", "#E2B540", "#006EB8"]}, {"id": 192, "hex": ["#FDBF68", "#4B3317", "#70727C"]}, {"id": 193, "hex": ["#F48067", "#FBE6A0", "#00908A"]}, {"id": 194, "hex": ["#EB5324", "#FDD4BD", "#5A82B3"]}, {"id": 195, "hex": ["#F27291", "#FFEFAE", "#B6BFC1"]}, {"id": 196, "hex": ["#B2B73E", "#A7D4E4", "#6450A1"]}, {"id": 197, "hex": ["#F37F94", "#66629C", "#B6BFC1"]}, {"id": 198, "hex": ["#AE5224", "#FFDD00", "#489B6E"]}, {"id": 199, "hex": ["#AB544D", "#806E4B", "#1C4286"]}, {"id": 200, "hex": ["#A62C37", "#C1C494", "#719470"]}, {"id": 201, "hex": ["#F48067", "#837E31", "#96D1AA"]}, {"id": 202, "hex": ["#B5DECC", "#96D1AA", "#34454C"]}, {"id": 203, "hex": ["#FFEFAE", "#EEA78C", "#555832"]}, {"id": 204, "hex": ["#B73F74", "#C27544", "#A5C8D1"]}, {"id": 205, "hex": ["#802626", "#EEA78C", "#4F4086"]}, {"id": 206, "hex": ["#F8B6BA", "#F3A257", "#C27544"]}, {"id": 207, "hex": ["#A36752", "#B4CDC2", "#111314"]}, {"id": 208, "hex": ["#F5ECC2", "#099197", "#007190"]}, {"id": 209, "hex": ["#EBD3A2", "#F99D1B", "#97ACC8"]}, {"id": 210, "hex": ["#FDC57E", "#F8ED43", "#555832"]}, {"id": 211, "hex": ["#F68C50", "#A6A159", "#051230"]}, {"id": 212, "hex": ["#AB2439", "#986F2D", "#97ACC8"]}, {"id": 213, "hex": ["#EEA78C", "#FFDD00", "#A7D4E4"]}, {"id": 214, "hex": ["#EBD3A2", "#A36752", "#4F4086"]}, {"id": 215, "hex": ["#FDBF68", "#006EB8", "#BF5892"]}, {"id": 216, "hex": ["#EB5324", "#489B6E", "#111314"]}, {"id": 217, "hex": ["#802626", "#D8A37B", "#1A7444"]}, {"id": 218, "hex": ["#005B8D", "#B5B1D8", "#70727C"]}, {"id": 219, "hex": ["#EB5324", "#719470", "#004F46"]}, {"id": 220, "hex": ["#B71F57", "#D8A37B", "#A36AA5"]}, {"id": 221, "hex": ["#A62C37", "#B6BFC1", "#111314"]}, {"id": 222, "hex": ["#E2B540", "#F99D1B", "#C16B27"]}, {"id": 223, "hex": ["#B59392", "#D8A37B", "#B5DECC"]}, {"id": 224, "hex": ["#F27291", "#547076", "#7A4456"]}, {"id": 225, "hex": ["#CC1236", "#004F46", "#704357"]}, {"id": 226, "hex": ["#6D4145", "#FDBF68", "#4F4086"]}, {"id": 227, "hex": ["#F9C1CE", "#A5C8D1", "#0093A5"]}, {"id": 228, "hex": ["#A62C37", "#FFEFAE", "#B6BFC1"]}, {"id": 229, "hex": ["#F3A257", "#253122", "#B6BFC1"]}, {"id": 230, "hex": ["#F48067", "#B5DECC", "#96D1AA"]}, {"id": 231, "hex": ["#E0B3B6", "#793327", "#5A82B3"]}, {"id": 232, "hex": ["#CC1236", "#EEB480", "#051230"]}, {"id": 233, "hex": ["#A62C37", "#96874D", "#40456A"]}, {"id": 234, "hex": ["#FDC57E", "#71502F", "#A7D4E4"]}, {"id": 235, "hex": ["#EBD3A2", "#F99D1B", "#C0A9B3"]}, {"id": 236, "hex": ["#BC892B", "#1C4286", "#84565B"]}, {"id": 237, "hex": ["#A62C37", "#762C19", "#97ACC8"]}, {"id": 238, "hex": ["#D8A37B", "#501345", "#A1A39A"]}, {"id": 239, "hex": ["#B59392", "#CAB356", "#B4CDC2"]}, {"id": 240, "hex": ["#F6917E", "#FFF200", "#0093A5"]}, {"id": 241, "hex": ["#DD4027", "#FFEFAE", "#C5A56E", "#547076"]}, {"id": 242, "hex": ["#F37F94", "#AE5224", "#1A7444", "#111314"]}, {"id": 243, "hex": ["#BB7125", "#EBD3A2", "#6B7140", "#34454C"]}, {"id": 244, "hex": ["#B59392", "#C56127", "#6D7E77", "#007190"]}, {"id": 245, "hex": ["#A62C37", "#819238", "#12354E", "#34454C"]}, {"id": 246, "hex": ["#F8B6BA", "#A84222", "#F5ECC2", "#FDC57E"]}, {"id": 247, "hex": ["#BB7125", "#FFDD00", "#00978D", "#1C4286"]}, {"id": 248, "hex": ["#F37F94", "#BC892B", "#B5B1D8", "#704357"]}, {"id": 249, "hex": ["#793327", "#C2AE93", "#D6B43E", "#547076"]}, {"id": 250, "hex": ["#CAB356", "#F15A30", "#00B49B", "#BCE4E5"]}, {"id": 251, "hex": ["#A72144", "#FFF200", "#1A7444", "#34454C"]}, {"id": 252, "hex": ["#DA525D", "#BB7125", "#C19F2C", "#099197"]}, {"id": 253, "hex": ["#F8ED43", "#F68C50", "#501345", "#34454C"]}, {"id": 254, "hex": ["#F8B6BA", "#F5ECC2", "#837E31", "#CA92A8"]}, {"id": 255, "hex": ["#BB7125", "#CAB356", "#78CDD0", "#111314"]}, {"id": 256, "hex": ["#EEA78C", "#F37420", "#009465", "#111314"]}, {"id": 257, "hex": ["#E31F26", "#FCB315", "#006EB8", "#A36AA5"]}, {"id": 258, "hex": ["#802626", "#EEB480", "#837E31", "#007190"]}, {"id": 259, "hex": ["#F8ED43", "#099197", "#005B8D", "#A1A39A"]}, {"id": 260, "hex": ["#D46D7A", "#EEA78C", "#B4CDC2", "#00B49B"]}, {"id": 261, "hex": ["#A72144", "#FFEFAE", "#78CDD0", "#A1A39A"]}, {"id": 262, "hex": ["#DA525D", "#EBD3A2", "#B09F36", "#437742"]}, {"id": 263, "hex": ["#AE5224", "#EEB480", "#B5DECC", "#34454C"]}, {"id": 264, "hex": ["#F8B6BA", "#DD4027", "#B7C2A9", "#0093A5"]}, {"id": 265, "hex": ["#D46D7A", "#FFDD00", "#A6A159", "#1E0E3F"]}, {"id": 266, "hex": ["#E31F26", "#EBD3A2", "#8FA071", "#00978D"]}, {"id": 267, "hex": ["#FDBF68", "#F99D1B", "#00978D", "#006EB8"]}, {"id": 268, "hex": ["#B59392", "#BB7125", "#253122", "#BCE4E5"]}, {"id": 269, "hex": ["#BB7125", "#802626", "#A36AA5", "#111314"]}, {"id": 270, "hex": ["#DA525D", "#F5ECC2", "#6B7140", "#437742"]}, {"id": 271, "hex": ["#B71F57", "#96D1AA", "#099197", "#112F2C"]}, {"id": 272, "hex": ["#FFEFAE", "#F37420", "#B5DECC", "#97ACC8"]}, {"id": 273, "hex": ["#F9C1CE", "#7D133A", "#A36752", "#B6BFC1"]}, {"id": 274, "hex": ["#F15A30", "#8B835B", "#5A82B3", "#9A72AA"]}, {"id": 275, "hex": ["#C55347", "#C2AE93", "#762C19", "#7A4456"]}, {"id": 276, "hex": ["#F37F94", "#FDD4BD", "#AFD472", "#111314"]}, {"id": 277, "hex": ["#F27291", "#B73F74", "#837E31", "#1E0E3F"]}, {"id": 278, "hex": ["#FDBF68", "#D6B43E", "#437742", "#004F46"]}, {"id": 279, "hex": ["#BB7125", "#EEA78C", "#C2AE93", "#12354E"]}, {"id": 280, "hex": ["#DA525D", "#555832", "#CA92A8", "#7A4456"]}, {"id": 281, "hex": ["#FFEFAE", "#00978D", "#96D1AA", "#007190"]}, {"id": 282, "hex": ["#DA525D", "#C59F6B", "#96D1AA", "#B984AF"]}, {"id": 283, "hex": ["#AB544D", "#802626", "#719470", "#62C6BF"]}, {"id": 284, "hex": ["#E2625E", "#FFDD00", "#00B49B", "#004F46"]}, {"id": 285, "hex": ["#B59392", "#AE5224", "#F15A30", "#B5DECC"]}, {"id": 286, "hex": ["#AE5224", "#FCB315", "#00939B", "#40456A"]}, {"id": 287, "hex": ["#F37F94", "#CAB356", "#A7D4E4", "#78CDD0"]}, {"id": 288, "hex": ["#F99D1B", "#644B1E", "#7A4456", "#111314"]}, {"id": 289, "hex": ["#F8ED43", "#C7D14F", "#40456A", "#1E0E3F"]}, {"id": 290, "hex": ["#6D4145", "#FFEFAE", "#555832", "#96D1AA"]}, {"id": 291, "hex": ["#C7D14F", "#00B49B", "#96D1AA", "#78CDD0"]}, {"id": 292, "hex": ["#FFEFAE", "#EEB480", "#C5A56E", "#C2AE93"]}, {"id": 293, "hex": ["#BB7125", "#B5DECC", "#709390", "#489B6E"]}, {"id": 294, "hex": ["#F5ECC2", "#FDBF68", "#437742", "#97ACC8"]}, {"id": 295, "hex": ["#FDBF68", "#FFF200", "#006EB8", "#1E0E3F"]}, {"id": 296, "hex": ["#F5ECC2", "#D8A37B", "#71502F", "#34454C"]}, {"id": 297, "hex": ["#AE5224", "#F99D1B", "#6B7140", "#40456A"]}, {"id": 298, "hex": ["#BB7125", "#F8ED43", "#F15A30", "#111314"]}, {"id": 299, "hex": ["#C53C69", "#EEA78C", "#819238", "#007190"]}, {"id": 300, "hex": ["#F48067", "#FDBF68", "#B5DECC", "#78CDD0"]}, {"id": 301, "hex": ["#E31F26", "#EBD3A2", "#8FA071", "#A36AA5"]}, {"id": 302, "hex": ["#FDBF68", "#C2AE93", "#BCE4E5", "#007190"]}, {"id": 303, "hex": ["#FBE6A0", "#F15A30", "#253122", "#B6BFC1"]}, {"id": 304, "hex": ["#793327", "#FDBF68", "#8B835B", "#00978D"]}, {"id": 305, "hex": ["#EEB480", "#FFDD00", "#B2B73E", "#B5DECC"]}, {"id": 306, "hex": ["#F8ED43", "#00978D", "#009465", "#BCE4E5"]}, {"id": 307, "hex": ["#CC1236", "#B5B1D8", "#A36AA5", "#501345"]}, {"id": 308, "hex": ["#D1B0A7", "#CB2F43", "#D96629", "#96D1AA"]}, {"id": 309, "hex": ["#F3A257", "#F68C50", "#40456A", "#064F6E"]}, {"id": 310, "hex": ["#F5ECC2", "#EEB480", "#837E31", "#253122"]}, {"id": 311, "hex": ["#AB2439", "#FDBF68", "#B7C2A9", "#C7D14F"]}, {"id": 312, "hex": ["#AE5224", "#F99D1B", "#709390", "#005B8D"]}, {"id": 313, "hex": ["#CC1236", "#FFF200", "#1A7444", "#111314"]}, {"id": 314, "hex": ["#F37F94", "#793327", "#1C4286", "#4E1D4C"]}, {"id": 315, "hex": ["#F48067", "#F5ECC2", "#F3A257", "#BF5892"]}, {"id": 316, "hex": ["#82241F", "#009465", "#4F4086", "#59256A"]}, {"id": 317, "hex": ["#FCC79B", "#C2AE93", "#F8ED43", "#B5DECC"]}, {"id": 318, "hex": ["#806E4B", "#42533E", "#004F46", "#112F2C"]}, {"id": 319, "hex": ["#BB7125", "#FFDD00", "#F99D1B", "#437742"]}, {"id": 320, "hex": ["#F58E84", "#F5ECC2", "#819238", "#A5C8D1"]}, {"id": 321, "hex": ["#B59392", "#F5ECC2", "#253122", "#97ACC8"]}, {"id": 322, "hex": ["#E31F26", "#A84222", "#BF5892", "#6450A1"]}, {"id": 323, "hex": ["#FDC57E", "#B2B73E", "#762C19", "#111314"]}, {"id": 324, "hex": ["#AB2439", "#5A82B3", "#A36AA5", "#B6BFC1"]}, {"id": 325, "hex": ["#DA525D", "#FBE6A0", "#E2B540", "#112F2C"]}, {"id": 326, "hex": ["#F5ECC2", "#F15A30", "#AFD472", "#87C540"]}, {"id": 327, "hex": ["#F37F94", "#BB7125", "#C2AE93", "#C0A9B3"]}, {"id": 328, "hex": ["#A84222", "#F68C50", "#4B3317", "#00908A"]}, {"id": 329, "hex": ["#FDBF68", "#C0A9B3", "#501345", "#34454C"]}, {"id": 330, "hex": ["#C1C494", "#BCE4E5", "#97ACC8", "#099197"]}, {"id": 331, "hex": ["#C53C69", "#1E0E3F", "#9A72AA", "#4F4086"]}, {"id": 332, "hex": ["#F58E84", "#CB2F43", "#253122", "#004F46"]}, {"id": 333, "hex": ["#AE5224", "#F8ED43", "#96D1AA", "#006EB8"]}, {"id": 334, "hex": ["#FDD4BD", "#837E31", "#AFD472", "#007190"]}, {"id": 335, "hex": ["#82241F", "#F99D1B", "#4F4086", "#34454C"]}, {"id": 336, "hex": ["#F37F94", "#793327", "#FFEFAE", "#42533E"]}, {"id": 337, "hex": ["#6D4145", "#CA92A8", "#713B4C", "#111314"]}, {"id": 338, "hex": ["#A62C37", "#FCB315", "#004F46", "#C0A9B3"]}, {"id": 339, "hex": ["#D8A37B", "#D96629", "#A5C8D1", "#40456A"]}, {"id": 340, "hex": ["#F15A30", "#00B49B", "#B6BFC1", "#111314"]}, {"id": 341, "hex": ["#F48067", "#437742", "#253122", "#A5C8D1"]}, {"id": 342, "hex": ["#F8B6BA", "#FDBF68", "#986F2D", "#253122"]}, {"id": 343, "hex": ["#AE5224", "#EBD3A2", "#635A3A", "#064F6E"]}, {"id": 344, "hex": ["#FDC57E", "#1C4286", "#A36AA5", "#111314"]}, {"id": 345, "hex": ["#793327", "#BCE4E5", "#62C6BF", "#6450A1"]}, {"id": 346, "hex": ["#B73F74", "#B5DECC", "#C7D14F", "#6D7E77"]}, {"id": 347, "hex": ["#A6A159", "#00B49B", "#005B8D", "#B984AF"]}, {"id": 348, "hex": ["#C1C494", "#437742", "#253122", "#501345"]}];

@@ -1,0 +1,160 @@
+idx,japanese,reading,english,hex_text,hex_fill,category
+1,鴇色,ときいろ,HERMOSA PINK,#f9c1ce,#f9c1ce,red and reddish-purple colours
+2,肉色,にくいろ,Corinthian Pink,#f8b6ba,#f8b6ba,red and reddish-purple colours
+3,一斤染,いっこんぞめ,Cameo Pink,#e0b3b6,#e0b3b6,red and reddish-purple colours
+4,桜鼠,さくらねずみ,Fawn,#d1b0a7,#d1b0a7,red and reddish-purple colours
+5,梅鼠,うめねずみ,Light Brown Drab,#b59392,#b59392,red and reddish-purple colours
+6,珊瑚朱色,さんごしゅいろ,Coral Red,#f58e84,#f58e84,red and reddish-purple colours
+7,柿色,かきいろ,Fresh Color,#f6917e,#f6917e,red and reddish-purple colours
+8,洗朱,あらいしゅ,Grenadine Pink,#f48067,#f48068,red and reddish-purple colours
+9,浅紅,あさくれない,Eosine Pink,#f37f94,#f37f94,red and reddish-purple colours
+10,紅梅色,こうばいいろ,Spinel Red,#f27291,#f27291,red and reddish-purple colours
+11,長春色,ちょうしゅんいろ,Old Rose,#d46d7a,#d46c7a,red and reddish-purple colours
+12,緋褪色,ひざめいろ,Eugenia Red | A,#e2625e,#e2625e,red and reddish-purple colours
+13,浅緋,うすひ,Eugenia Red | B,#da525d,#da525d,red and reddish-purple colours
+14,檜皮色,ひわだいろ,Raw Sienna,#bb7125,#bb7025,red and reddish-purple colours
+15,柿渋色,かきしぶいろ,Vinaceous Tawny,#c56127,#c56127,red and reddish-purple colours
+16,紅柿色,べにがきいろ,Jasper Red,#eb5324,#eb5324,red and reddish-purple colours
+17,赤色,あかいろ,Spectrum Red,#e31f26,#e41e26,red and reddish-purple colours
+18,朱色,しゅいろ,Red Orange,#dd4027,#dd4027,red and reddish-purple colours
+19,雀茶,すずめちゃ,Etruscan Red,#c55347,#c55346,red and reddish-purple colours
+20,栗梅,くりうめ,Burnt Sienna,#ae5224,#ae5224,red and reddish-purple colours
+21,小豆茶,あずきちゃ,Ochre Red,#ab544d,#ab544d,red and reddish-purple colours
+22,紅,くれない,Scarlet,#cb2f43,#cb2e43,red and reddish-purple colours
+23,臙脂色,えんじいろ,Carmine,#cc1236,#cc1335,red and reddish-purple colours
+24,浅蘇芳,うすすおう,Indian Lake,#c53c69,#c53d69,red and reddish-purple colours
+25,牡丹色,ぼたんいろ,Rosolanc Purple,#b73f74,#b73f74,red and reddish-purple colours
+26,苺色,いちごいろ,Pomegranite Purple,#b71f57,#b71e57,red and reddish-purple colours
+27,小豆色,あずきいろ,Hydrangea Red,#a94151,#a94151,red and reddish-purple colours
+28,柿色,かきいろ,Brick Red,#a84222,#a84122,red and reddish-purple colours
+29,紅色,べにいろ,Carmine Red,#a62c37,#a62c38,red and reddish-purple colours
+30,紅樺色,べにかばいろ,Pompeian Red,#ab2439,#ab2439,red and reddish-purple colours
+31,茜色,あかねいろ,Red,#a72144,#a72143,red and reddish-purple colours
+32,鳶茶色,とびちゃいろ,Brown,#7c4226,#7c4226,red and reddish-purple colours
+33,鳶色,とびいろ,Hay's Russet,#793327,#793327,red and reddish-purple colours
+34,紅海老茶,べにえびちゃ,Vandyke Red,#82241f,#82241f,red and reddish-purple colours
+35,蘇芳色,すおういろ,Pansy Purple,#7d133a,#7e133a,red and reddish-purple colours
+36,海老茶色,えびちゃいろ,Pale Burnt Lake,#802626,#802626,red and reddish-purple colours
+37,京紫,きょうむらさき,Violet Red,#642d5e,#642d5e,red and reddish-purple colours
+38,栗皮色,くりかわいろ,Vistoris Lake,#6d4145,#6d4145,red and reddish-purple colours
+39,蒸栗色,むしくりいろ,Sulpher Yellow,#f5ecc2,#f5ecc2,yellow and yellowish-red colours
+40,淡卵色,うすたまごいろ,Pale Lemon Yellow,#ffefae,#ffefaf,yellow and yellowish-red colours
+41,淡黄蘗,うすきはだ,Naples Yellow,#fbe6a0,#fae69f,yellow and yellowish-red colours
+42,白茶,しらちゃ,Ivory Buff,#ebd3a2,#ebd3a2,yellow and yellowish-red colours
+43,肌色,はだいろ,Seashell Pink,#fdd4bd,#fcd5bd,yellow and yellowish-red colours
+44,淡香色,うすこういろ,Light Pinkish Cinnamon,#fcc79b,#fcc79b,yellow and yellowish-red colours
+45,砥粉色,とのこいろ,Pinkish Cinnamon,#eeb480,#eeb47f,yellow and yellowish-red colours
+46,玉蜀黍色,とうもろこしいろ,Cinnamon Buff,#fdc57e,#fdc57e,yellow and yellowish-red colours
+47,卵色,たまごいろ,Cream Yellow,#fdbf68,#febe68,yellow and yellowish-red colours
+48,金茶,きんちゃ,Golden Yellow,#f3a257,#f3a257,yellow and yellowish-red colours
+49,香色,こういろ,Vinaceous Cinnamon,#eea78c,#eda78c,yellow and yellowish-red colours
+50,染冬色,ふさいろ,Ochraceous Salmon,#d8a37b,#d8a37b,yellow and yellowish-red colours
+51,落葉色,おちばいろ,Isabella Color,#c5a56e,#c5a56e,yellow and yellowish-red colours
+52,幹色,みきいろ,Maple,#c59f6b,#c59f6b,yellow and yellowish-red colours
+53,桑白色茶,くわいろしらちゃ,Olive Buff,#c1c494,#c2c494,yellow and yellowish-red colours
+54,灰汁色,あくいろ,Ecru,#c2ae93,#c2ae93,yellow and yellowish-red colours
+55,黄色,きいろ,Yellow,#fff200,#fff200,yellow and yellowish-red colours
+56,金糸雀色,かなりやいろ,Lemon Yellow,#f8ed43,#f8ed43,yellow and yellowish-red colours
+57,馨金色,こうこんいろ,Apricot Yellow,#ffdd00,#ffdd00,yellow and yellowish-red colours
+58,淡青朽葉,うすあおくちば,Pyrite Yellow,#cab356,#cab356,yellow and yellowish-red colours
+59,油色,あぶらいろ,Olive Ocher,#d6b43e,#d6b43e,yellow and yellowish-red colours
+60,山吹茶,やまぶきちゃ,Yellow Ocher,#e2b540,#e2b540,yellow and yellowish-red colours
+61,山吹色,やまぶきいろ,Orange Yellow,#fcb315,#fcb315,yellow and yellowish-red colours
+62,柑子色,こうじいろ,Yellow Orange,#f99d1b,#f99d1b,yellow and yellowish-red colours
+63,深支子,こくちなし,Apricot Orange,#f68c50,#f68c50,yellow and yellowish-red colours
+64,橙色,とうしょく,Orange,#f37420,#f37420,yellow and yellowish-red colours
+65,杏色,あんずいろ,Peach Red,#f15a30,#f05a30,yellow and yellowish-red colours
+66,蒲色,かばいろ,English Red,#d96629,#d96629,yellow and yellowish-red colours
+67,代赭色,たいしゃいろ,Cinnamon Rufous,#c27544,#c27544,yellow and yellowish-red colours
+68,飴色,あめいろ,Orange Rufous,#c16b27,#c16b27,yellow and yellowish-red colours
+69,黄菰色,きぐさいろ,Sulphine Yellow,#c19f2c,#c29f2d,yellow and yellowish-red colours
+70,黄茶,きちゃ,Khaki,#bc892b,#bc892a,yellow and yellowish-red colours
+71,菜種油色,なたねゆいろ,Citron Yellow,#b2b73e,#b2b73e,yellow and yellowish-red colours
+72,青朽葉,あおくちば,Citrine,#b09f36,#b09f36,yellow and yellowish-red colours
+73,黄海松茶,きみるちゃ,Buffy Citrine,#96874d,#95884d,yellow and yellowish-red colours
+74,路考茶,ろこうちゃ,Dark Citrine,#8b835b,#8c835b,yellow and yellowish-red colours
+75,利久茶,りきゅうちゃ,Light Grayish Olive,#848061,#848061,yellow and yellowish-red colours
+76,鶯色,うぐいすいろ,Krongbergs Green,#84875e,#85875d,yellow and yellowish-red colours
+77,欅櫨色,けやきはじいろ,Olive,#837e31,#837e31,yellow and yellowish-red colours
+78,銀煤竹,ぎんすすだけ,Orange Citrine,#986f2d,#986f2d,yellow and yellowish-red colours
+79,丁字茶,ちょうじちゃ,Sudan Brown,#a36752,#a26752,yellow and yellowish-red colours
+80,海松茶,みるちゃ,Olive Green,#6b7140,#6b7140,yellow and yellowish-red colours
+81,鶯茶,うぐいすちゃ,Light Brownish Olive,#806e4b,#806e4a,yellow and yellowish-red colours
+82,生壁色,なまかべいろ,Deep Grayish Olive,#635a3a,#625a3a,yellow and yellowish-red colours
+83,媚茶色,こびちゃいろ,Pale Raw Umber,#71502f,#71502f,yellow and yellowish-red colours
+84,憲法色,けんぽういろ,Sepia,#644b1e,#644b1e,yellow and yellowish-red colours
+85,赤白橡,あかしろつるばみ,Madder Brown,#762c19,#762c19,yellow and yellowish-red colours
+86,煙草色,たばこいろ,Mars Brown Tobacco,#653514,#663514,yellow and yellowish-red colours
+87,焦茶色,こげちゃいろ,Vandyke Brown,#4b3317,#4b3317,yellow and yellowish-red colours
+88,白緑,びゃくろく,Turquoise Green,#b5decc,#b5decc,green and yellowish-green colours
+89,裏葉色,うらはいろ,Glaucous Green,#b4cdc2,#b4cdc2,green and yellowish-green colours
+90,若苗色,わかなえいろ,Dark Greenish Glaucous,#b7c2a9,#b7c2a9,green and yellowish-green colours
+91,若草色,わかくさいろ,Yellow Green,#afd472,#afd472,green and yellowish-green colours
+92,鶸色,ひわいろ,Light Green Yellow,#c7d14f,#c7d14f,green and yellowish-green colours
+93,鶸萌木,ひわもえぎ,Night Green,#87c540,#88c540,green and yellowish-green colours
+94,苔色,こけいろ,Olive Yellow,#a6a159,#a6a158,green and yellowish-green colours
+95,千草鼠,ちぐさねずみ,Artemesia Green,#709390,#709390,green and yellowish-green colours
+96,山鳩色,やまばといろ,Andover Green,#6d7e77,#6d7e77,green and yellowish-green colours
+97,松葉色,まつばいろ,Rainette Green,#8fa071,#8fa071,green and yellowish-green colours
+98,老緑,おいみどり,Chromium Green,#719470,#719470,green and yellowish-green colours
+99,木賊色,とくさいろ,Pistachio Green,#648f7b,#648f7b,green and yellowish-green colours
+100,若竹色,わかたけいろ,Sea Green,#00b49b,#00b49b,green and yellowish-green colours
+101,青竹色,おおたけいろ,Benzol Green,#00978d,#00978d,green and yellowish-green colours
+102,老竹色,おいたけいろ,Light Porcelain Green,#00908a,#00908a,green and yellowish-green colours
+103,緑色,みどりいろ,Green,#489b6e,#489b6f,green and yellowish-green colours
+104,草色,くさいろ,Dull Viridian Green,#009465,#009466,green and yellowish-green colours
+105,翠巒,すいらん,Oil Green,#819238,#819239,green and yellowish-green colours
+106,常磐色,ときわいろ,Diamine Green,#1a7444,#1a7444,green and yellowish-green colours
+107,萌木色,もえぎいろ,Cossack Green,#437742,#427743,green and yellowish-green colours
+108,海松色,みるいろ,Lincoln Green,#555832,#565832,green and yellowish-green colours
+109,藍海松茶,あいみるちゃ,Blackish Olive,#42533e,#41543e,green and yellowish-green colours
+110,千歳茶,せんざいちゃ,Deep Slate Olive,#253122,#243122,green and yellowish-green colours
+111,水色,みずいろ,Nile Blue,#bce4e5,#bce4e5,blue and bluish-green colours
+112,覗覗,のぞき,Pale King's Blue,#a7d4e4,#a7d4e4,blue and bluish-green colours
+113,深川鼠,ふかがわねずみ,Light Glaucous Blue,#a5c8d1,#a5c8d1,blue and bluish-green colours
+114,空色,そらいろ,Salvia Blue,#97acc8,#97acc8,blue and bluish-green colours
+115,青磁色,せいじいろ,Cobalt Green,#96d1aa,#97d1aa,blue and bluish-green colours
+116,淡浅葱,うすあさぎ,Calamine Blue,#78cdd0,#78cdd0,blue and bluish-green colours
+117,水浅葱,みずあさぎ,Venice Green,#62c6bf,#62c6bf,blue and bluish-green colours
+118,花浅葱,はなあさぎ,Cerulian Blue,#0093a5,#0093a4,blue and bluish-green colours
+119,浅葱色,あさぎいろ,Peacock Blue,#00939b,#00939b,blue and bluish-green colours
+120,納戸鼠,なんどねずみ,Green Blue,#099197,#0a9197,blue and bluish-green colours
+121,浅縹,うすはなだ,Olympic Blue,#5a82b3,#5b82b3,blue and bluish-green colours
+122,青色,あおいろ,Blue,#006eb8,#006eb8,blue and bluish-green colours
+123,納戸色,なんどいろ,Antwarp Blue,#007190,#017190,blue and bluish-green colours
+124,活色,かついろ,Helvetia Blue,#005b8d,#005b8d,blue and bluish-green colours
+125,藍鼠,あいねずみ,Dark Medici Blue,#547076,#547076,blue and bluish-green colours
+126,海松藍,みるあい,Dusky Green,#004f46,#004f46,blue and bluish-green colours
+127,群青色,ぐんじょういろ,Deep Lyons Blue,#1c4286,#1c4286,blue and bluish-green colours
+128,花色,はないろ,Violet Blue,#40456a,#40456a,blue and bluish-green colours
+129,藍色,ばいろ,Vandar Poel's Blue,#064f6e,#054f6e,blue and bluish-green colours
+130,深縹,こきはなだ,Dark Tyrian Blue,#12354e,#13354e,blue and bluish-green colours
+131,褐色,かちいろ,Dull Violet Black,#1e0e3f,#1e0e3f,blue and bluish-green colours
+132,紺色,こんいろ,Deep Indigo,#051230,#051230,blue and bluish-green colours
+133,鉄色,てついろ,Deep Slate Green,#112f2c,#112f2c,blue and bluish-green colours
+134,藤色,ふじいろ,Grayish Lavender - A,#b5b1d8,#b5b1d8,purple and bluish-purple colours
+135,薄色,うすいろ,Grayish Lavender - B,#c0a9b3,#c0a9b4,purple and bluish-purple colours
+136,紅藤,べにふじ,Laelia Pink,#ca92a8,#cb92a8,purple and bluish-purple colours
+137,鳩羽紫,はとばむらさき,Lilac,#b984af,#b984b0,purple and bluish-purple colours
+138,梅紫,うめむらさき,Eupatorium Purple,#bf5892,#bf5892,purple and bluish-purple colours
+139,浅紫,うすむらさき,Light Mauve,#9a72aa,#9a72a9,purple and bluish-purple colours
+140,半色,はしたいろ,Aconite Violet,#a36aa5,#a36aa5,purple and bluish-purple colours
+141,藤納戸,ふじなんど,Dull Blue Violet,#80719e,#81719e,purple and bluish-purple colours
+142,二藍,ふたあい,Dark Soft Violet,#66629c,#66629c,purple and bluish-purple colours
+143,桔梗色,ききょういろ,Blue Violet,#6450a1,#6450a1,purple and bluish-purple colours
+144,浅縹紫,うすはなだむらさき,Purple Drab,#84565b,#84565c,purple and bluish-purple colours
+145,藤鼠,ふじねず,Deep Violet / Plumbeous,#70727c,#70727c,purple and bluish-purple colours
+146,牡丹鼠,ぼたんねずみ,Veronia Purple,#8c4c62,#8c4c63,purple and bluish-purple colours
+147,葡萄色,えびいろ,Dark Slate Purple,#704357,#704357,purple and bluish-purple colours
+148,濃色,こきいろ,Taupe Brown,#7a4456,#7a4456,purple and bluish-purple colours
+149,桑染色,くわぞめいろ,Violet Carmine,#713b4c,#713b4c,purple and bluish-purple colours
+150,紫色,むらさきいろ,Violet,#4f4086,#4f4086,purple and bluish-purple colours
+151,菫蒲色,すみれがあいいろ,Red Violet,#59256a,#5a2569,purple and bluish-purple colours
+152,杜若色,かきつばたいろ,Cotinga Purple,#501345,#501345,purple and bluish-purple colours
+153,黒紫,こくし,Dusky Madder Violet,#4e1d4c,#4e1d4c,purple and bluish-purple colours
+154,白色,しろいろ,White,#ffffff,#ffffff,"white, gray, and black colours"
+155,銀鼠,ぎんねず,Neutral Gray,#b6bfc1,#b6bfc1,"white, gray, and black colours"
+156,鼠色,ねずみいろ,Mineral Gray,#a2b0ad,#a2b0ad,"white, gray, and black colours"
+157,灰色,はいいろ,Warm Gray,#a1a39a,#a1a39a,"white, gray, and black colours"
+158,石板色,せきばんいろ,Slate Color,#34454c,#33464c,"white, gray, and black colours"
+159,黒色,くろいろ,Black,#111314,#111314,"white, gray, and black colours"

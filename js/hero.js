@@ -44,13 +44,18 @@ export function selectViewerColor(c, source = null) {
 				.replace(/([，。；！？])/g, "$1<br>")
 				.replace(/<br>$/, ""); // Remove trailing break if present
 			poetry.innerHTML = formattedPoem;
+		} else if (c.source === "wada" && c.nameJa) {
+			// No poem for Wada colors: show the original Japanese name and reading
+			poetry.innerText = c.readingJa ? `${c.nameJa}（${c.readingJa}）` : c.nameJa;
 		} else {
 			poetry.innerText = "";
 		}
 	}
-	
+
 	if (citation) {
-		citation.innerText = ` — ${c.authorHans || ""}  [${c.sentenceFromHans || ""}]`;
+		citation.innerText = c.sentenceHans
+			? ` — ${c.authorHans || ""}  [${c.sentenceFromHans || ""}]`
+			: "";
 	}
 
 	// Adaptive text & seal button contrast based on selected color light/dark properties
