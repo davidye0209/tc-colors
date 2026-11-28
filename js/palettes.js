@@ -36,11 +36,8 @@ export function renderPalettes() {
 		const typeInfo = paletteTypes[key];
 		const paletteColors = calculatePaletteColors(key, baseColor);
 
-		// Ensure we have 9 colors and sort them strictly by Lightness (Descending)
-		// This makes the mapping predictable: [0]=A (Top Left), [1]=B (Top Right)... [8]=I (Bottom Right)
-		const sortedColors = [...paletteColors]
-			.filter(Boolean)
-			.sort((a, b) => b.hsl.l - a.hsl.l);
+		// The engine returns colors in block order ([0] = block a ... [8] = block i); do not re-sort.
+		const sortedColors = paletteColors.filter(Boolean);
 
 		// Create palette block container
 		const blockContainer = document.createElement("div");

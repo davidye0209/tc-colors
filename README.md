@@ -11,14 +11,14 @@ An immersive, fun and synesthetic exploration of a curated palette of traditiona
 
 ### Exploring Palettes
 
-Six pre-built palettes all made of colors from the book, displayed Mondrian style.
+Six 9-color palettes built from the book's colors and the Wada (Sanzo) colors, displayed Mondrian style. Each palette places its colors in the blocks by role.
 
-- Harmonious
-- Accent
-- Balance
-- Complementary
-- Gradient
-- Misty - Author's pick.
+- **相依 Variations:** subtle variations of the color, lighter, darker, more muted and more vivid.
+- **相生 Series:** eight colorblind-safe colors for multi-series charts, in order of use, plus a reference gray.
+- **淡墨 Gradient:** a 9-step light-to-dark ramp, diluted toward paper above the color and deepened below it.
+- **烟雨 Misty:** a muted hue wheel at the color's own lightness (author's pick). Wada colors show their Wada combinations (4-, 2- and 3-color) here instead.
+- **留白 UI:** a web UI kit: background, surface, primary, container, secondary, muted text, text, tertiary and accent.
+- **交错 Diverging:** a diverging scale from the color through a light neutral to its painter's-wheel complement.
 
 Re-build palettes on the fly inside the palette viewer.
 
