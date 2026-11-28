@@ -2,7 +2,7 @@
 
 import { state, paletteTypes, CHRONO_TERMS, showToast } from "./app.js";
 import { selectViewerColor } from "./hero.js";
-import { calculatePalette } from "./palette-engine.js";
+import { calculatePalette, getWadaCombos } from "./palette-engine.js";
 
 // Palette logic lives in palette-engine.js (pure, OKLab-based). This wrapper supplies the DB and term order.
 export function calculatePaletteColors(paletteKey, c) {
@@ -34,6 +34,11 @@ export function renderPalettes() {
 	// Stack all 6 palettes vertically based on the BASE color
 	Object.keys(paletteTypes).forEach((key) => {
 		const typeInfo = paletteTypes[key];
+		// Wada anchors: 烟雨 slot shows their Wada combos instead
+		if (key === "misty" && baseColor.source === "wada") {
+			grid.appendChild(buildWadaCombos(baseColor));
+			return;
+		}
 		const paletteColors = calculatePaletteColors(key, baseColor);
 
 		// The engine returns colors in block order ([0] = block a ... [8] = block i); do not re-sort.
@@ -107,6 +112,37 @@ export function renderPalettes() {
 		blockContainer.appendChild(bookmark);
 		grid.appendChild(blockContainer);
 	});
+}
+
+// Wada anchors: all curated combos containing the anchor (4-color, then 2, then 3) as strip rows, in the 烟雨 slot.
+// Names show on hover only.
+function buildWadaCombos(baseColor) {
+	const block = document.createElement("div");
+	block.className = "palette-group-block";
+	const title = document.createElement("div");
+	title.className = "palette-group-title";
+	title.innerHTML = "和田 <span>配色</span>";
+	block.appendChild(title);
+
+	const list = document.createElement("div");
+	list.className = "wada-combo-list";
+	let prevSize = null;
+	getWadaCombos(baseColor, state.colorsDb, window.wadaCombos).forEach((cb) => {
+		const row = document.createElement("div");
+		row.className = "wada-combo" + (prevSize !== null && cb.size !== prevSize ? " group-start" : "");
+		prevSize = cb.size;
+		cb.colors.forEach((node) => {
+			const sw = document.createElement("div");
+			sw.className = "wada-combo-swatch";
+			sw.style.backgroundColor = node.hex;
+			sw.title = `${node.nameHans} ${node.hex}`;
+			sw.onclick = () => selectViewerColor(node, "palettes");
+			row.appendChild(sw);
+		});
+		list.appendChild(row);
+	});
+	block.appendChild(list);
+	return block;
 }
 
 // Global handler for inline reconstruct button

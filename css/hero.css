@@ -130,12 +130,28 @@
 	writing-mode: horizontal-tb; /* Horizontal lines */
 	text-align: right; /* Aligned to the right */
 	direction: rtl; /* Writes from right to left */
+	white-space: nowrap; /* The footer sits in a narrow box; never wrap a link line */
 }
 
 .page-footer .footer-link {
 	cursor: pointer;
 	transition: all 0.2s ease;
 	display: block; /* Ensure each link is on its own line */
+}
+
+/* Two inline book links on one line; isolate so the rtl footer keeps their left-to-right order */
+.page-footer .footer-books {
+	direction: ltr;
+	unicode-bidi: isolate;
+	white-space: nowrap;
+}
+.page-footer .footer-sep {
+	margin: 0 0.5em;
+}
+.page-footer .footer-books .footer-link {
+	display: inline;
+	color: inherit;
+	text-decoration: none;
 }
 
 .page-footer .footer-link:hover {

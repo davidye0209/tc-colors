@@ -825,3 +825,34 @@
 		align-items: center; /* Center the bookmark inside its wrapper */
 	}
 }
+
+/* Wada combos (replaces 烟雨 for Wada colors): strip rows, scrolls inside the Mondrian height.
+   Rows are 168px (divisible by 2, 3, 4) so strips have whole-pixel widths; the extra width holds the scrollbar. */
+.wada-combo-list {
+	width: 180px;
+	max-height: 400px;
+	overflow-y: auto;
+	margin-bottom: 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	scrollbar-width: thin;
+	box-sizing: border-box;
+}
+.wada-combo {
+	display: flex;
+	width: 168px;
+	height: 34px;
+	flex-shrink: 0;
+}
+.wada-combo.group-start {
+	margin-top: 10px;
+}
+.wada-combo-swatch {
+	flex: 1;
+	cursor: pointer;
+	transition: filter 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.wada-combo-swatch:hover {
+	filter: brightness(1.05);
+}

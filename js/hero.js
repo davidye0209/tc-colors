@@ -34,7 +34,7 @@ export function selectViewerColor(c, source = null) {
 	};
 	const elementZh = elementsMap[c.fiveElements] || "";
 	if (metaBadge) {
-		metaBadge.innerText = `${c.categoryHans} · ${elementZh}`;
+		metaBadge.innerText = elementZh ? `${c.categoryHans} · ${elementZh}` : c.categoryHans;
 	}
 	
 	if (poetry) {
