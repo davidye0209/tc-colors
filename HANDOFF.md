@@ -1,6 +1,6 @@
 # Handoff: Wada (Sanzo) colors into tc-colors
 
-Branch `sanzo-merge` (off `main`). Not pushed, no PR yet.
+Branch `sanzo-merge` (off `main`). Pushed; PR #1 open (https://github.com/davidye0209/tc-colors/pull/1).
 
 ## Goal
 1. Record the Wada colors with Chinese names. 2. Expand the color space. 3. Improve combos and palettes.
@@ -33,24 +33,32 @@ Branch `sanzo-merge` (off `main`). Not pushed, no PR yet.
 ## Combo analysis (computed in CIELCh, not the artist's RYB wheel)
 Larger combos get more contrast: median lightness range 27 / 40 / 48 for 2/3/4 colors, opposed-hue share 15% / 35% / 46%, 82% of 4-color combos span 3+ Sanzo categories. 335/348 use at least one new color. Old palettes are rule-based around one anchor. Wada combos are hand-picked, cross-hue, and usually a vivid accent over muted grounds. No rationale text exists in the Figma files.
 
+## Done since (frontend, PowerPoint, search)
+- **Frontend (PR #1, `sanzo-merge`):** Wada anchors show a 和田 配色 strip block (all curated combos containing the anchor, 4-color, then 2, then 3; 168px rows, names on hover) in the 烟雨 slot; old colors keep 烟雨. Hero badge no longer shows a dangling `·`. Title and logo are 中日传统色; footer is `中国传统色 | 配色事典` linked to the two Amazon pages. Needs HTTP, not `file://` (module scripts).
+- **PowerPoint: done.** Final theme `mockups/中日传统色-theme-colors.xml` (12 slots): Bg1 白色 `#FFFFFF`, Text1 瑾瑜 `#1E2732`, Bg2 黄丹 `#EA5514`, Text2 珊瑚赫 `#C12C1F`, Accent1 鸦雏 `#6A5B6D` (brand), Accent2 迷楼灰 `#91828F` (brand), Accent3 青冥 `#3271AE`, Accent4 翠微 `#4C8045`, Accent5 柘黄 `#C67915`, Accent6 铜青 `#3D8E86`, hyperlink 青冥, followed 鸦雏. Not installed anywhere: enter the hex values via Design > Variants > Colors > Customize Colors (or try the Mac `Theme Colors` folder; path unverified). Chosen by taste: the user's r-plot-style series colors, judged on a white slide canvas (`build_bluegreen.mjs`), not by a search; the earlier CVD / hue-wheel / Wada-combo candidates (A, B, C) were rejected. Used mostly for shape fill, arrows, text-box background. Caveats: Text2 on Bg2 is 1.6:1 (assumed unused together); white text on 鸦雏 (6.3:1), dark text on 迷楼灰 (4.2:1); the picker's tint rows are computed by PowerPoint and land 0.03-0.05 OKLab from a set color (cannot be changed).
+- **10x6 gradient swatch:** `scripts/build_gradients.mjs` -> `mockups/gradients.html` + `colors_clr_ppt.json`. Columns 瑾瑜 鸦雏 迷楼灰 珊瑚赫 纁黄 黄丹 柘黄 翠微 铜青 青冥; base at step 4; every cell is a set color. Snap error mean 0.032, max 0.094 (dark saturated reds are sparse); 瑾瑜 column uneven. To do: review columns, hand-fix weak steps.
+- **Mac color panel:** list swatch size is not controllable (hex-only names tested, no hack). Image Palettes works: `scripts/make_palette_images.swift` renders flat-color PNGs (460x300 / 460x301, pixels verified) to `mockups/img_ppt/` (10x6) and `mockups/img_all/` (12 hue lists); `build_palette_images_preview.mjs` -> `palette_images.html` is the name/hex legend. Lists as `.clr`: `make_clr.mjs` + `make_clr.swift` -> `mockups/clr/`, `clr_ppt/`, `clr_ppt_hex/` (Color Palettes tab, small icons).
+- **Search:** Wada colors now have pinyin (`namePy`, `pypinyin`, `色` forced to `se`), so `ban` finds 半色. Reading to settle: 瓶伺 is `PING CI`, may want `PING SI` (窥伺).
+- Not committed: `scripts/build_ppt.mjs`, `build_gradients.mjs`, `build_bluegreen.mjs`, `build_clr_preview.mjs`, `build_palette_images_preview.mjs`, `make_clr.*`, `make_palette_images.swift`, plus the earlier kits/proposals/six scripts, and the pinyin change to `colors_db.js`, `scripts/build_wada_db.py`, `sanzo/name_review.csv`.
+
 ## Next
-1. **Frontend** (`js/palettes.js`, `js/app.js`, CSS):
-   - Preview of the target: `node scripts/build_six.mjs` -> `mockups/six.html`. No extra labels in blocks.
-   - Wada colors: replace the 烟雨 block with the Wada combos panel (`getWadaCombos`): 4-color combos on top, then 2, then 3. Old colors keep 烟雨.
-   - `paletteTypes` subtitles in `js/app.js`: 相生 `春生夏长, 秋收冬藏` no longer fits (now chart series). Review the others.
+1. **Search:** Wada colors still not found by Japanese name, reading (`readingJa`), English name (in `sanzo/sanzo_colors.csv`, not in the DB), or `和田`. Plan: search `nameJa`, `readingJa`, `wadaNum`; add `nameEn` to the DB and search it.
+2. **Frontend left:**
+   - `paletteTypes` subtitles in `js/app.js`: 相生 `春生夏长, 秋收冬藏` no longer fits (now chart series); 留白 and 交错 also changed meaning. User will write new subtitles.
    - README lists English names (Variations, Series, Gradient, Misty, UI, Diverging); decide whether the UI shows them.
    - Wada grouping and the `categoryHans` label (placeholder `和田`). `hue` family on Wada colors is 1-NN on old labels (~69% leave-one-out); review before the Groups tab shows it.
-2. **Kits page (future).** `scripts/build_kits.mjs` -> `mockups/kits.html` is a working draft: variations grid, gradients, RYB harmonies (complementary, split, triad, square, analogous), chart kit (series, soft series, ramps, diverging, grays, R export in `theme.R` format), PowerPoint theme (12 Office slots + `<a:clrScheme>` XML), web UI kit (+ semantic colors, CSS export). To do: build a formal page, then decide the selections for each kit (which variants ship, series length, ramp steps, semantic colors, export formats).
-3. **Cleanup:** `colors_flat.json`, `colors_grouped.json`, `colors.js`, `colors.json` are not updated and not loaded by the app. Regenerate from `colors_db.js` or delete once nothing outside the repo uses them. `colors_flat.json` has 384 entries but 379 unique hexes (5 old duplicates).
-4. Push and open a PR when ready.
+3. **Kits: data viz and web UI still open** (PowerPoint is done). `scripts/build_kits.mjs` -> `mockups/kits.html` is a working draft: chart kit (series, soft series, ramps, diverging, grays, R export in `theme.R` format), web UI kit (+ semantic colors, CSS export). Lessons from PowerPoint: the user prefers hue-distinct colors at similar lightness and moderate-to-vivid chroma (like the r-plot-style series), brand purple is 鸦雏 / 迷楼灰 / 紫茎屏风, and judge candidates on a real canvas, not as swatches. Colorblind safety was dropped for PowerPoint; decide for charts.
+4. **Cleanup:** `colors_flat.json`, `colors_grouped.json`, `colors.js`, `colors.json` are not updated and not loaded by the app. Regenerate from `colors_db.js` or delete once nothing outside the repo uses them. `colors_flat.json` has 384 entries but 379 unique hexes (5 old duplicates).
+5. Commit the pending scripts and pinyin change, push to PR #1.
 
 ## Mockups (all self-contained, gitignored, rebuild from repo root)
 - `build_six.mjs` -> `six.html`: the palette panel as it should render.
 - `build_kits.mjs` (+ `scripts/kits.js`) -> `kits.html`: kits draft, compared with the r-plot-style kit.
 - `build_mockup.mjs` -> `palettes.html`: engine vs legacy (`main`) palettes.
+- `build_ppt.mjs` -> `ppt.html`: PowerPoint theme candidates in the 10x6 picker layout (candidates A, C, V1-V5, U, U2; U2 shipped). `build_bluegreen.mjs` -> `bluegreen.html`: blue/green options on a slide. `build_gradients.mjs` -> `gradients.html`. `build_clr_preview.mjs` -> `clr.html` (older lists preview). `build_palette_images_preview.mjs` -> `palette_images.html`.
 - `build_proposals.mjs` (+ `scripts/proposals.js`) -> `proposals.html`: earlier exploration. Its critique text describes the pre-redesign palettes. Ideas kept for later: 借和 (borrow Wada combos for old colors with a near-twin, 287/384 within 0.04 OKLab), 时令 (solar-term palette), 同字 (colors sharing a name character).
 
 ## Rebuild
 - `scripts/extract.py`, `extract2.py`, `nn.py`, `combo.py` read raw Figma JSON from `/tmp/figma_work` (not saved; refetch with `curl -H "X-Figma-Token: $(cat ~/.config/figma/token)" "https://api.figma.com/v1/files/<KEY>/nodes?ids=<NODE>&depth=10"`) and have absolute output paths. They produce the CSVs in `sanzo/`.
-- `/tmp/venv_oc/bin/python scripts/build_wada_db.py` (run from repo root; needs `opencc-python-reimplemented`) rebuilds `colors_db.js` from `sanzo/*.csv`. It is idempotent.
+- `/tmp/venv_oc/bin/python scripts/build_wada_db.py` (run from repo root; needs `opencc-python-reimplemented` and `pypinyin`) rebuilds `colors_db.js` from `sanzo/*.csv`. It is idempotent.
 - Scripts and names to review live in `sanzo/name_review.csv`.

@@ -10773,7 +10773,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鸨色",
     "nameHant": "鴇色",
-    "namePy": "",
+    "namePy": "BAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10807,7 +10807,7 @@ window.colorsDatabase = [
   {
     "nameHans": "肉色",
     "nameHant": "肉色",
-    "namePy": "",
+    "namePy": "ROU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10840,7 +10840,7 @@ window.colorsDatabase = [
   {
     "nameHans": "一斤染",
     "nameHant": "一斤染",
-    "namePy": "",
+    "namePy": "YI JIN RAN",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10874,7 +10874,7 @@ window.colorsDatabase = [
   {
     "nameHans": "樱鼠",
     "nameHant": "櫻鼠",
-    "namePy": "",
+    "namePy": "YING SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10907,7 +10907,7 @@ window.colorsDatabase = [
   {
     "nameHans": "梅鼠",
     "nameHant": "梅鼠",
-    "namePy": "",
+    "namePy": "MEI SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10940,7 +10940,7 @@ window.colorsDatabase = [
   {
     "nameHans": "珊瑚朱色",
     "nameHant": "珊瑚朱色",
-    "namePy": "",
+    "namePy": "SHAN HU ZHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -10973,7 +10973,7 @@ window.colorsDatabase = [
   {
     "nameHans": "柿色",
     "nameHant": "柿色",
-    "namePy": "",
+    "namePy": "SHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11006,7 +11006,7 @@ window.colorsDatabase = [
   {
     "nameHans": "洗朱",
     "nameHant": "洗朱",
-    "namePy": "",
+    "namePy": "XI ZHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11040,7 +11040,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅红",
     "nameHant": "淺紅",
-    "namePy": "",
+    "namePy": "QIAN HONG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11073,7 +11073,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红梅色",
     "nameHant": "紅梅色",
-    "namePy": "",
+    "namePy": "HONG MEI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11106,7 +11106,7 @@ window.colorsDatabase = [
   {
     "nameHans": "长春色",
     "nameHant": "長春色",
-    "namePy": "",
+    "namePy": "CHANG CHUN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11140,7 +11140,7 @@ window.colorsDatabase = [
   {
     "nameHans": "绯褪色",
     "nameHant": "緋褪色",
-    "namePy": "",
+    "namePy": "FEI TUI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11173,7 +11173,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅绯",
     "nameHant": "淺緋",
-    "namePy": "",
+    "namePy": "QIAN FEI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11206,7 +11206,7 @@ window.colorsDatabase = [
   {
     "nameHans": "桧皮色",
     "nameHant": "檜皮色",
-    "namePy": "",
+    "namePy": "GUI PI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11239,7 +11239,7 @@ window.colorsDatabase = [
   {
     "nameHans": "柿涩色",
     "nameHant": "柿澀色",
-    "namePy": "",
+    "namePy": "SHI SE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11273,7 +11273,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红柿色",
     "nameHant": "紅柿色",
-    "namePy": "",
+    "namePy": "HONG SHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11307,7 +11307,7 @@ window.colorsDatabase = [
   {
     "nameHans": "赤色",
     "nameHant": "赤色",
-    "namePy": "",
+    "namePy": "CHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11341,7 +11341,7 @@ window.colorsDatabase = [
   {
     "nameHans": "朱色",
     "nameHant": "朱色",
-    "namePy": "",
+    "namePy": "ZHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11374,7 +11374,7 @@ window.colorsDatabase = [
   {
     "nameHans": "雀茶",
     "nameHant": "雀茶",
-    "namePy": "",
+    "namePy": "QUE CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11408,7 +11408,7 @@ window.colorsDatabase = [
   {
     "nameHans": "栗梅",
     "nameHant": "栗梅",
-    "namePy": "",
+    "namePy": "LI MEI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11441,7 +11441,7 @@ window.colorsDatabase = [
   {
     "nameHans": "小豆茶",
     "nameHant": "小豆茶",
-    "namePy": "",
+    "namePy": "XIAO DOU CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11474,7 +11474,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红",
     "nameHant": "紅",
-    "namePy": "",
+    "namePy": "HONG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11507,7 +11507,7 @@ window.colorsDatabase = [
   {
     "nameHans": "臙脂色",
     "nameHant": "臙脂色",
-    "namePy": "",
+    "namePy": "YAN ZHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11540,7 +11540,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅苏芳",
     "nameHant": "淺蘇芳",
-    "namePy": "",
+    "namePy": "QIAN SU FANG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11573,7 +11573,7 @@ window.colorsDatabase = [
   {
     "nameHans": "牡丹色",
     "nameHant": "牡丹色",
-    "namePy": "",
+    "namePy": "MU DAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11607,7 +11607,7 @@ window.colorsDatabase = [
   {
     "nameHans": "莓色",
     "nameHant": "莓色",
-    "namePy": "",
+    "namePy": "MEI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11640,7 +11640,7 @@ window.colorsDatabase = [
   {
     "nameHans": "小豆色",
     "nameHant": "小豆色",
-    "namePy": "",
+    "namePy": "XIAO DOU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11674,7 +11674,7 @@ window.colorsDatabase = [
   {
     "nameHans": "柿色",
     "nameHant": "柿色",
-    "namePy": "",
+    "namePy": "SHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11707,7 +11707,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红色",
     "nameHant": "紅色",
-    "namePy": "",
+    "namePy": "HONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11740,7 +11740,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红桦色",
     "nameHant": "紅樺色",
-    "namePy": "",
+    "namePy": "HONG HUA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11774,7 +11774,7 @@ window.colorsDatabase = [
   {
     "nameHans": "茜色",
     "nameHant": "茜色",
-    "namePy": "",
+    "namePy": "QIAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11807,7 +11807,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鸢茶色",
     "nameHant": "鳶茶色",
-    "namePy": "",
+    "namePy": "YUAN CHA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11841,7 +11841,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鸢色",
     "nameHant": "鳶色",
-    "namePy": "",
+    "namePy": "YUAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11874,7 +11874,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红海老茶",
     "nameHant": "紅海老茶",
-    "namePy": "",
+    "namePy": "HONG HAI LAO CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11907,7 +11907,7 @@ window.colorsDatabase = [
   {
     "nameHans": "苏芳色",
     "nameHant": "蘇芳色",
-    "namePy": "",
+    "namePy": "SU FANG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11940,7 +11940,7 @@ window.colorsDatabase = [
   {
     "nameHans": "海老茶色",
     "nameHant": "海老茶色",
-    "namePy": "",
+    "namePy": "HAI LAO CHA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -11974,7 +11974,7 @@ window.colorsDatabase = [
   {
     "nameHans": "京紫",
     "nameHant": "京紫",
-    "namePy": "",
+    "namePy": "JING ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12007,7 +12007,7 @@ window.colorsDatabase = [
   {
     "nameHans": "栗皮色",
     "nameHant": "栗皮色",
-    "namePy": "",
+    "namePy": "LI PI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12040,7 +12040,7 @@ window.colorsDatabase = [
   {
     "nameHans": "蒸栗色",
     "nameHant": "蒸栗色",
-    "namePy": "",
+    "namePy": "ZHENG LI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12074,7 +12074,7 @@ window.colorsDatabase = [
   {
     "nameHans": "淡卵色",
     "nameHant": "淡卵色",
-    "namePy": "",
+    "namePy": "DAN LUAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12108,7 +12108,7 @@ window.colorsDatabase = [
   {
     "nameHans": "淡黄蘗",
     "nameHant": "淡黃蘗",
-    "namePy": "",
+    "namePy": "DAN HUANG BO",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12141,7 +12141,7 @@ window.colorsDatabase = [
   {
     "nameHans": "白茶",
     "nameHant": "白茶",
-    "namePy": "",
+    "namePy": "BAI CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12174,7 +12174,7 @@ window.colorsDatabase = [
   {
     "nameHans": "肌色",
     "nameHant": "肌色",
-    "namePy": "",
+    "namePy": "JI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12207,7 +12207,7 @@ window.colorsDatabase = [
   {
     "nameHans": "淡香色",
     "nameHant": "淡香色",
-    "namePy": "",
+    "namePy": "DAN XIANG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12240,7 +12240,7 @@ window.colorsDatabase = [
   {
     "nameHans": "砥粉色",
     "nameHant": "砥粉色",
-    "namePy": "",
+    "namePy": "DI FEN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12273,7 +12273,7 @@ window.colorsDatabase = [
   {
     "nameHans": "玉蜀黍色",
     "nameHant": "玉蜀黍色",
-    "namePy": "",
+    "namePy": "YU SHU SHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12306,7 +12306,7 @@ window.colorsDatabase = [
   {
     "nameHans": "卵色",
     "nameHant": "卵色",
-    "namePy": "",
+    "namePy": "LUAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12339,7 +12339,7 @@ window.colorsDatabase = [
   {
     "nameHans": "金茶",
     "nameHant": "金茶",
-    "namePy": "",
+    "namePy": "JIN CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12372,7 +12372,7 @@ window.colorsDatabase = [
   {
     "nameHans": "香色",
     "nameHant": "香色",
-    "namePy": "",
+    "namePy": "XIANG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12405,7 +12405,7 @@ window.colorsDatabase = [
   {
     "nameHans": "染冬色",
     "nameHant": "染冬色",
-    "namePy": "",
+    "namePy": "RAN DONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12438,7 +12438,7 @@ window.colorsDatabase = [
   {
     "nameHans": "落叶色",
     "nameHant": "落葉色",
-    "namePy": "",
+    "namePy": "LUO YE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12472,7 +12472,7 @@ window.colorsDatabase = [
   {
     "nameHans": "干色",
     "nameHant": "幹色",
-    "namePy": "",
+    "namePy": "GAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12506,7 +12506,7 @@ window.colorsDatabase = [
   {
     "nameHans": "桑白色茶",
     "nameHant": "桑白色茶",
-    "namePy": "",
+    "namePy": "SANG BAI SE CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12540,7 +12540,7 @@ window.colorsDatabase = [
   {
     "nameHans": "灰汁色",
     "nameHant": "灰汁色",
-    "namePy": "",
+    "namePy": "HUI ZHI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12574,7 +12574,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黄色",
     "nameHant": "黃色",
-    "namePy": "",
+    "namePy": "HUANG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12607,7 +12607,7 @@ window.colorsDatabase = [
   {
     "nameHans": "金丝雀色",
     "nameHant": "金絲雀色",
-    "namePy": "",
+    "namePy": "JIN SI QUE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12640,7 +12640,7 @@ window.colorsDatabase = [
   {
     "nameHans": "馨金色",
     "nameHant": "馨金色",
-    "namePy": "",
+    "namePy": "XIN JIN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12673,7 +12673,7 @@ window.colorsDatabase = [
   {
     "nameHans": "淡青朽叶",
     "nameHant": "淡青朽葉",
-    "namePy": "",
+    "namePy": "DAN QING XIU YE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12707,7 +12707,7 @@ window.colorsDatabase = [
   {
     "nameHans": "油色",
     "nameHant": "油色",
-    "namePy": "",
+    "namePy": "YOU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12741,7 +12741,7 @@ window.colorsDatabase = [
   {
     "nameHans": "山吹茶",
     "nameHant": "山吹茶",
-    "namePy": "",
+    "namePy": "SHAN CHUI CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12774,7 +12774,7 @@ window.colorsDatabase = [
   {
     "nameHans": "山吹色",
     "nameHant": "山吹色",
-    "namePy": "",
+    "namePy": "SHAN CHUI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12807,7 +12807,7 @@ window.colorsDatabase = [
   {
     "nameHans": "柑子色",
     "nameHant": "柑子色",
-    "namePy": "",
+    "namePy": "GAN ZI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12840,7 +12840,7 @@ window.colorsDatabase = [
   {
     "nameHans": "深支子",
     "nameHant": "深支子",
-    "namePy": "",
+    "namePy": "SHEN ZHI ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12874,7 +12874,7 @@ window.colorsDatabase = [
   {
     "nameHans": "橙色",
     "nameHant": "橙色",
-    "namePy": "",
+    "namePy": "CHENG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12907,7 +12907,7 @@ window.colorsDatabase = [
   {
     "nameHans": "杏色",
     "nameHant": "杏色",
-    "namePy": "",
+    "namePy": "XING SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12940,7 +12940,7 @@ window.colorsDatabase = [
   {
     "nameHans": "蒲色",
     "nameHant": "蒲色",
-    "namePy": "",
+    "namePy": "PU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -12973,7 +12973,7 @@ window.colorsDatabase = [
   {
     "nameHans": "代赭色",
     "nameHant": "代赭色",
-    "namePy": "",
+    "namePy": "DAI ZHE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13007,7 +13007,7 @@ window.colorsDatabase = [
   {
     "nameHans": "饴色",
     "nameHant": "飴色",
-    "namePy": "",
+    "namePy": "YI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13041,7 +13041,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黄菰色",
     "nameHant": "黃菰色",
-    "namePy": "",
+    "namePy": "HUANG GU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13074,7 +13074,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黄茶",
     "nameHant": "黃茶",
-    "namePy": "",
+    "namePy": "HUANG CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13108,7 +13108,7 @@ window.colorsDatabase = [
   {
     "nameHans": "菜种油色",
     "nameHant": "菜種油色",
-    "namePy": "",
+    "namePy": "CAI ZHONG YOU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13141,7 +13141,7 @@ window.colorsDatabase = [
   {
     "nameHans": "青朽叶",
     "nameHant": "青朽葉",
-    "namePy": "",
+    "namePy": "QING XIU YE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13174,7 +13174,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黄海松茶",
     "nameHant": "黃海松茶",
-    "namePy": "",
+    "namePy": "HUANG HAI SONG CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13207,7 +13207,7 @@ window.colorsDatabase = [
   {
     "nameHans": "路考茶",
     "nameHant": "路考茶",
-    "namePy": "",
+    "namePy": "LU KAO CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13241,7 +13241,7 @@ window.colorsDatabase = [
   {
     "nameHans": "利久茶",
     "nameHant": "利久茶",
-    "namePy": "",
+    "namePy": "LI JIU CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13274,7 +13274,7 @@ window.colorsDatabase = [
   {
     "nameHans": "莺色",
     "nameHant": "鶯色",
-    "namePy": "",
+    "namePy": "YING SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13307,7 +13307,7 @@ window.colorsDatabase = [
   {
     "nameHans": "榉栌色",
     "nameHant": "櫸櫨色",
-    "namePy": "",
+    "namePy": "JU LU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13340,7 +13340,7 @@ window.colorsDatabase = [
   {
     "nameHans": "银煤竹",
     "nameHant": "銀煤竹",
-    "namePy": "",
+    "namePy": "YIN MEI ZHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13373,7 +13373,7 @@ window.colorsDatabase = [
   {
     "nameHans": "丁字茶",
     "nameHant": "丁字茶",
-    "namePy": "",
+    "namePy": "DING ZI CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13407,7 +13407,7 @@ window.colorsDatabase = [
   {
     "nameHans": "海松茶",
     "nameHant": "海松茶",
-    "namePy": "",
+    "namePy": "HAI SONG CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13440,7 +13440,7 @@ window.colorsDatabase = [
   {
     "nameHans": "莺茶",
     "nameHant": "鶯茶",
-    "namePy": "",
+    "namePy": "YING CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13473,7 +13473,7 @@ window.colorsDatabase = [
   {
     "nameHans": "生壁色",
     "nameHant": "生壁色",
-    "namePy": "",
+    "namePy": "SHENG BI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13506,7 +13506,7 @@ window.colorsDatabase = [
   {
     "nameHans": "媚茶色",
     "nameHant": "媚茶色",
-    "namePy": "",
+    "namePy": "MEI CHA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13539,7 +13539,7 @@ window.colorsDatabase = [
   {
     "nameHans": "宪法色",
     "nameHant": "憲法色",
-    "namePy": "",
+    "namePy": "XIAN FA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13572,7 +13572,7 @@ window.colorsDatabase = [
   {
     "nameHans": "赤白橡",
     "nameHant": "赤白橡",
-    "namePy": "",
+    "namePy": "CHI BAI XIANG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13605,7 +13605,7 @@ window.colorsDatabase = [
   {
     "nameHans": "烟草色",
     "nameHant": "煙草色",
-    "namePy": "",
+    "namePy": "YAN CAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13639,7 +13639,7 @@ window.colorsDatabase = [
   {
     "nameHans": "焦茶色",
     "nameHant": "焦茶色",
-    "namePy": "",
+    "namePy": "JIAO CHA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13672,7 +13672,7 @@ window.colorsDatabase = [
   {
     "nameHans": "白绿",
     "nameHant": "白綠",
-    "namePy": "",
+    "namePy": "BAI LV",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13706,7 +13706,7 @@ window.colorsDatabase = [
   {
     "nameHans": "里叶色",
     "nameHant": "裏葉色",
-    "namePy": "",
+    "namePy": "LI YE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13739,7 +13739,7 @@ window.colorsDatabase = [
   {
     "nameHans": "若苗色",
     "nameHant": "若苗色",
-    "namePy": "",
+    "namePy": "RUO MIAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13773,7 +13773,7 @@ window.colorsDatabase = [
   {
     "nameHans": "若草色",
     "nameHant": "若草色",
-    "namePy": "",
+    "namePy": "RUO CAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13806,7 +13806,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鹀色",
     "nameHant": "鵐色",
-    "namePy": "",
+    "namePy": "WU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13840,7 +13840,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鹀萌木",
     "nameHant": "鵐萌木",
-    "namePy": "",
+    "namePy": "WU MENG MU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13873,7 +13873,7 @@ window.colorsDatabase = [
   {
     "nameHans": "苔色",
     "nameHant": "苔色",
-    "namePy": "",
+    "namePy": "TAI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13906,7 +13906,7 @@ window.colorsDatabase = [
   {
     "nameHans": "千草鼠",
     "nameHant": "千草鼠",
-    "namePy": "",
+    "namePy": "QIAN CAO SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13939,7 +13939,7 @@ window.colorsDatabase = [
   {
     "nameHans": "山鸠色",
     "nameHant": "山鳩色",
-    "namePy": "",
+    "namePy": "SHAN JIU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -13973,7 +13973,7 @@ window.colorsDatabase = [
   {
     "nameHans": "松叶色",
     "nameHant": "松葉色",
-    "namePy": "",
+    "namePy": "SONG YE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14006,7 +14006,7 @@ window.colorsDatabase = [
   {
     "nameHans": "老绿",
     "nameHant": "老綠",
-    "namePy": "",
+    "namePy": "LAO LV",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14040,7 +14040,7 @@ window.colorsDatabase = [
   {
     "nameHans": "木贼色",
     "nameHant": "木賊色",
-    "namePy": "",
+    "namePy": "MU ZEI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14073,7 +14073,7 @@ window.colorsDatabase = [
   {
     "nameHans": "若竹色",
     "nameHant": "若竹色",
-    "namePy": "",
+    "namePy": "RUO ZHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14106,7 +14106,7 @@ window.colorsDatabase = [
   {
     "nameHans": "青竹色",
     "nameHant": "青竹色",
-    "namePy": "",
+    "namePy": "QING ZHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14139,7 +14139,7 @@ window.colorsDatabase = [
   {
     "nameHans": "老竹色",
     "nameHant": "老竹色",
-    "namePy": "",
+    "namePy": "LAO ZHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14172,7 +14172,7 @@ window.colorsDatabase = [
   {
     "nameHans": "绿色",
     "nameHant": "綠色",
-    "namePy": "",
+    "namePy": "LV SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14205,7 +14205,7 @@ window.colorsDatabase = [
   {
     "nameHans": "草色",
     "nameHant": "草色",
-    "namePy": "",
+    "namePy": "CAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14238,7 +14238,7 @@ window.colorsDatabase = [
   {
     "nameHans": "翠峦",
     "nameHant": "翠巒",
-    "namePy": "",
+    "namePy": "CUI LUAN",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14271,7 +14271,7 @@ window.colorsDatabase = [
   {
     "nameHans": "常磐色",
     "nameHant": "常磐色",
-    "namePy": "",
+    "namePy": "CHANG PAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14305,7 +14305,7 @@ window.colorsDatabase = [
   {
     "nameHans": "萌木色",
     "nameHant": "萌木色",
-    "namePy": "",
+    "namePy": "MENG MU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14339,7 +14339,7 @@ window.colorsDatabase = [
   {
     "nameHans": "海松色",
     "nameHant": "海松色",
-    "namePy": "",
+    "namePy": "HAI SONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14372,7 +14372,7 @@ window.colorsDatabase = [
   {
     "nameHans": "蓝海松茶",
     "nameHant": "藍海松茶",
-    "namePy": "",
+    "namePy": "LAN HAI SONG CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14406,7 +14406,7 @@ window.colorsDatabase = [
   {
     "nameHans": "千岁茶",
     "nameHant": "千歲茶",
-    "namePy": "",
+    "namePy": "QIAN SUI CHA",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14439,7 +14439,7 @@ window.colorsDatabase = [
   {
     "nameHans": "水色",
     "nameHant": "水色",
-    "namePy": "",
+    "namePy": "SHUI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14472,7 +14472,7 @@ window.colorsDatabase = [
   {
     "nameHans": "瓶伺",
     "nameHant": "瓶伺",
-    "namePy": "",
+    "namePy": "PING CI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14506,7 +14506,7 @@ window.colorsDatabase = [
   {
     "nameHans": "深川鼠",
     "nameHant": "深川鼠",
-    "namePy": "",
+    "namePy": "SHEN CHUAN SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14540,7 +14540,7 @@ window.colorsDatabase = [
   {
     "nameHans": "空色",
     "nameHant": "空色",
-    "namePy": "",
+    "namePy": "KONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14573,7 +14573,7 @@ window.colorsDatabase = [
   {
     "nameHans": "青磁色",
     "nameHant": "青磁色",
-    "namePy": "",
+    "namePy": "QING CI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14606,7 +14606,7 @@ window.colorsDatabase = [
   {
     "nameHans": "淡浅葱",
     "nameHant": "淡淺蔥",
-    "namePy": "",
+    "namePy": "DAN QIAN CONG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14639,7 +14639,7 @@ window.colorsDatabase = [
   {
     "nameHans": "水浅葱",
     "nameHant": "水淺蔥",
-    "namePy": "",
+    "namePy": "SHUI QIAN CONG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14672,7 +14672,7 @@ window.colorsDatabase = [
   {
     "nameHans": "花浅葱",
     "nameHant": "花淺蔥",
-    "namePy": "",
+    "namePy": "HUA QIAN CONG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14705,7 +14705,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅葱色",
     "nameHant": "淺蔥色",
-    "namePy": "",
+    "namePy": "QIAN CONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14738,7 +14738,7 @@ window.colorsDatabase = [
   {
     "nameHans": "纳户鼠",
     "nameHant": "納戶鼠",
-    "namePy": "",
+    "namePy": "NA HU SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14772,7 +14772,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅缥",
     "nameHant": "淺縹",
-    "namePy": "",
+    "namePy": "QIAN PIAO",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14805,7 +14805,7 @@ window.colorsDatabase = [
   {
     "nameHans": "青色",
     "nameHant": "青色",
-    "namePy": "",
+    "namePy": "QING SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14839,7 +14839,7 @@ window.colorsDatabase = [
   {
     "nameHans": "纳户色",
     "nameHant": "納戶色",
-    "namePy": "",
+    "namePy": "NA HU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14873,7 +14873,7 @@ window.colorsDatabase = [
   {
     "nameHans": "活色",
     "nameHant": "活色",
-    "namePy": "",
+    "namePy": "HUO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14906,7 +14906,7 @@ window.colorsDatabase = [
   {
     "nameHans": "蓝鼠",
     "nameHant": "藍鼠",
-    "namePy": "",
+    "namePy": "LAN SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14939,7 +14939,7 @@ window.colorsDatabase = [
   {
     "nameHans": "海松蓝",
     "nameHant": "海松藍",
-    "namePy": "",
+    "namePy": "HAI SONG LAN",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -14972,7 +14972,7 @@ window.colorsDatabase = [
   {
     "nameHans": "群青色",
     "nameHant": "群青色",
-    "namePy": "",
+    "namePy": "QUN QING SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15005,7 +15005,7 @@ window.colorsDatabase = [
   {
     "nameHans": "花色",
     "nameHant": "花色",
-    "namePy": "",
+    "namePy": "HUA SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15038,7 +15038,7 @@ window.colorsDatabase = [
   {
     "nameHans": "蓝色",
     "nameHant": "藍色",
-    "namePy": "",
+    "namePy": "LAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15071,7 +15071,7 @@ window.colorsDatabase = [
   {
     "nameHans": "深缥",
     "nameHant": "深縹",
-    "namePy": "",
+    "namePy": "SHEN PIAO",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15104,7 +15104,7 @@ window.colorsDatabase = [
   {
     "nameHans": "褐色",
     "nameHant": "褐色",
-    "namePy": "",
+    "namePy": "HE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15137,7 +15137,7 @@ window.colorsDatabase = [
   {
     "nameHans": "绀色",
     "nameHant": "紺色",
-    "namePy": "",
+    "namePy": "GAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15170,7 +15170,7 @@ window.colorsDatabase = [
   {
     "nameHans": "铁色",
     "nameHant": "鐵色",
-    "namePy": "",
+    "namePy": "TIE SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15203,7 +15203,7 @@ window.colorsDatabase = [
   {
     "nameHans": "藤色",
     "nameHant": "藤色",
-    "namePy": "",
+    "namePy": "TENG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15236,7 +15236,7 @@ window.colorsDatabase = [
   {
     "nameHans": "薄色",
     "nameHant": "薄色",
-    "namePy": "",
+    "namePy": "BAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15269,7 +15269,7 @@ window.colorsDatabase = [
   {
     "nameHans": "红藤",
     "nameHant": "紅藤",
-    "namePy": "",
+    "namePy": "HONG TENG",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15302,7 +15302,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鸠羽紫",
     "nameHant": "鳩羽紫",
-    "namePy": "",
+    "namePy": "JIU YU ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15335,7 +15335,7 @@ window.colorsDatabase = [
   {
     "nameHans": "梅紫",
     "nameHant": "梅紫",
-    "namePy": "",
+    "namePy": "MEI ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15369,7 +15369,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅紫",
     "nameHant": "淺紫",
-    "namePy": "",
+    "namePy": "QIAN ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15402,7 +15402,7 @@ window.colorsDatabase = [
   {
     "nameHans": "半色",
     "nameHant": "半色",
-    "namePy": "",
+    "namePy": "BAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15435,7 +15435,7 @@ window.colorsDatabase = [
   {
     "nameHans": "藤纳户",
     "nameHant": "藤納戶",
-    "namePy": "",
+    "namePy": "TENG NA HU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15468,7 +15468,7 @@ window.colorsDatabase = [
   {
     "nameHans": "二蓝",
     "nameHant": "二藍",
-    "namePy": "",
+    "namePy": "ER LAN",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15501,7 +15501,7 @@ window.colorsDatabase = [
   {
     "nameHans": "桔梗色",
     "nameHant": "桔梗色",
-    "namePy": "",
+    "namePy": "JIE GENG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15534,7 +15534,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浅缥紫",
     "nameHant": "淺縹紫",
-    "namePy": "",
+    "namePy": "QIAN PIAO ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15567,7 +15567,7 @@ window.colorsDatabase = [
   {
     "nameHans": "藤鼠",
     "nameHant": "藤鼠",
-    "namePy": "",
+    "namePy": "TENG SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15600,7 +15600,7 @@ window.colorsDatabase = [
   {
     "nameHans": "牡丹鼠",
     "nameHant": "牡丹鼠",
-    "namePy": "",
+    "namePy": "MU DAN SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15633,7 +15633,7 @@ window.colorsDatabase = [
   {
     "nameHans": "葡萄色",
     "nameHant": "葡萄色",
-    "namePy": "",
+    "namePy": "PU TAO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15666,7 +15666,7 @@ window.colorsDatabase = [
   {
     "nameHans": "浓色",
     "nameHant": "濃色",
-    "namePy": "",
+    "namePy": "NONG SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15699,7 +15699,7 @@ window.colorsDatabase = [
   {
     "nameHans": "桑染色",
     "nameHant": "桑染色",
-    "namePy": "",
+    "namePy": "SANG RAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15732,7 +15732,7 @@ window.colorsDatabase = [
   {
     "nameHans": "紫色",
     "nameHant": "紫色",
-    "namePy": "",
+    "namePy": "ZI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15765,7 +15765,7 @@ window.colorsDatabase = [
   {
     "nameHans": "堇蒲色",
     "nameHant": "堇蒲色",
-    "namePy": "",
+    "namePy": "JIN PU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15798,7 +15798,7 @@ window.colorsDatabase = [
   {
     "nameHans": "杜若色",
     "nameHant": "杜若色",
-    "namePy": "",
+    "namePy": "DU RUO SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15831,7 +15831,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黑紫",
     "nameHant": "黑紫",
-    "namePy": "",
+    "namePy": "HEI ZI",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15864,7 +15864,7 @@ window.colorsDatabase = [
   {
     "nameHans": "白色",
     "nameHant": "白色",
-    "namePy": "",
+    "namePy": "BAI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15897,7 +15897,7 @@ window.colorsDatabase = [
   {
     "nameHans": "银鼠",
     "nameHant": "銀鼠",
-    "namePy": "",
+    "namePy": "YIN SHU",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15931,7 +15931,7 @@ window.colorsDatabase = [
   {
     "nameHans": "鼠色",
     "nameHant": "鼠色",
-    "namePy": "",
+    "namePy": "SHU SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15964,7 +15964,7 @@ window.colorsDatabase = [
   {
     "nameHans": "灰色",
     "nameHant": "灰色",
-    "namePy": "",
+    "namePy": "HUI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -15998,7 +15998,7 @@ window.colorsDatabase = [
   {
     "nameHans": "石板色",
     "nameHant": "石板色",
-    "namePy": "",
+    "namePy": "SHI BAN SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
@@ -16031,7 +16031,7 @@ window.colorsDatabase = [
   {
     "nameHans": "黑色",
     "nameHant": "黑色",
-    "namePy": "",
+    "namePy": "HEI SE",
     "categoryHans": "和田",
     "categoryHant": "和田",
     "term": "",
