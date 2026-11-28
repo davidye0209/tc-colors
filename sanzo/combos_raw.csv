@@ -1,0 +1,1033 @@
+combo,n_colors,pos,name,hex,hex_fill,label_name,n_labels
+1,2,1,English Red,#D96629,#D96629,English Red,2
+1,2,2,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,2
+2,2,1,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,2
+2,2,2,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,2
+3,2,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,2
+3,2,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+4,2,1,Isabella Color,#C5A56E,#C5A56E,Isabella Color,2
+4,2,2,Red Violet,#59256A,#59256A,Red Violet,2
+5,2,1,Cossack Green,#437742,#437742,Cossack Green,2
+5,2,2,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,2
+6,2,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,2
+6,2,2,Deep Indigo,#051230,#051230,Deep Indigo,2
+7,2,1,Orange,#F37420,#F37420,Orange,2
+7,2,2,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,2
+8,2,1,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,2
+8,2,2,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,2
+9,2,1,Violet Red,#642D5E,#642D5E,Violet Red,2
+9,2,2,Dull Blue Violet,#80719E,#80719E,Dull Blue Violet,2
+10,2,1,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,2
+10,2,2,Dark Citrine,#8B835B,#8B835B,Dark Citrine,2
+11,2,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,2
+11,2,2,Mineral Gray,#A2B0AD,#A2B0AD,Mineral Gray,2
+12,2,1,Isabella Color,#C5A56E,#C5A56E,Isabella Color,2
+12,2,2,Green Blue,#099197,#099197,Green Blue,2
+13,2,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,2
+13,2,2,Vernonia Purple,#8C4C62,#8C4C62,Vernonia Purple,2
+14,2,1,Spinel Red,#F27291,#F27291,Spinel Red,2
+14,2,2,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,2
+15,2,1,Benzol Green,#00978D,#00978D,Benzol Green,2
+15,2,2,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,2
+16,2,1,Vandyke Red,#82241F,#82241F,Vandyke Red,2
+16,2,2,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,2
+17,2,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,2
+17,2,2,Sea Green,#00B49B,#00B49B,Sea Green,2
+18,2,1,Fawn,#D1B0A7,#D1B0A7,Fawn,2
+18,2,2,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,2
+19,2,1,Mars Brown Tobacco,#653514,#653514,Mars Brown Tobacco,2
+19,2,2,Night Green,#87C540,#87C540,Night Green,2
+20,2,1,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,2
+20,2,2,Laelia Pink,#CA92A8,#CA92A8,Laelia Pink,2
+21,2,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,2
+21,2,2,Sea Green,#00B49B,#00B49B,Sea Green,2
+22,2,1,Yellow,#FFF200,#FFF200,Yellow,2
+22,2,2,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,2
+23,2,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,2
+23,2,2,Light Mauve,#9A72AA,#9A72AA,Light Mauve,2
+24,2,1,Sepia,#644B1E,#644B1E,Sepia,2
+24,2,2,Vernonia Purple,#8C4C62,#8C4C62,Vernonia Purple,2
+25,2,1,Etruscan Red,#C55347,#C55347,Etruscan Red,2
+25,2,2,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,2
+26,2,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,2
+26,2,2,Pale Raw Umber,#71502F,#71502F,Pale Raw Umber,2
+27,2,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,2
+27,2,2,Slate Color,#34454C,#34454C,Slate Color,2
+28,2,1,Madder Brown,#762C19,#762C19,Madder Brown,2
+28,2,2,Deep Indigo,#051230,#051230,Deep Indigo,2
+29,2,1,Kronberg's Green,#84875E,#84875E,Kronberg's Green,2
+29,2,2,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,2
+30,2,1,Pompeian Red,#AB2439,#AB2439,Pompeian Red,2
+30,2,2,Mineral Gray,#A2B0AD,#A2B0AD,Mineral Gray,2
+31,2,1,Red Orange,#DD4027,#DD4027,Red Orange,2
+31,2,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+32,2,1,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,2
+32,2,2,Night Green,#87C540,#87C540,Night Green,2
+33,2,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,2
+33,2,2,Slate Color,#34454C,#34454C,Slate Color,2
+34,2,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,2
+34,2,2,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,2
+35,2,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,2
+35,2,2,Carmine Red,#A62C37,#A62C37,Carmine Red,2
+36,2,1,Sulphine Yellow,#C19F2C,#C19F2C,Sulphine Yellow,2
+36,2,2,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,2
+37,2,1,Brick Red,#A84222,#A84222,Brick Red,2
+37,2,2,Red Violet,#59256A,#59256A,Red Violet,2
+38,2,1,Diamine Green,#1A7444,#1A7444,Diamine Green,2
+38,2,2,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,2
+39,2,1,Carmine,#CC1236,#CC1236,Carmine,2
+39,2,2,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,2
+40,2,1,Vinaceous Tawny,#C56127,#C56127,Vinaceous Tawny,2
+40,2,2,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,2
+41,2,1,Dark Citrine,#8B835B,#8B835B,Dark Citrine,2
+41,2,2,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,2
+42,2,1,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,2
+42,2,2,Violet,#4F4086,#4F4086,Violet,2
+43,2,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,2
+43,2,2,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,2
+44,2,1,Light Porcelain Green,#00908A,#00908A,Light Porcelain Green,2
+44,2,2,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,2
+45,2,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,2
+45,2,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,2
+46,2,1,Orange,#F37420,#F37420,Orange,2
+46,2,2,Black,#111314,#111314,Black,2
+47,2,1,Etruscan Red,#C55347,#C55347,Etruscan Red,2
+47,2,2,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,2
+48,2,1,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,2
+48,2,2,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,2
+49,2,1,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,2
+49,2,2,Blue,#006EB8,#006EB8,Blue,2
+50,2,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,2
+50,2,2,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,2
+51,2,1,Carmine Red,#A62C37,#A62C37,Carmine Red,2
+51,2,2,Blue,#006EB8,#006EB8,Blue,2
+52,2,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,2
+52,2,2,Black,#111314,#111314,Black,2
+53,2,1,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,2
+53,2,2,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,2
+54,2,1,Benzol Green,#00978D,#00978D,Benzol Green,2
+54,2,2,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,2
+55,2,1,Old Rose,#D46D7A,#D46D7A,Old Rose,2
+55,2,2,White,#FFFFFF,#FFFFFF,White,2
+56,2,1,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,2
+56,2,2,Violet,#4F4086,#4F4086,Violet,2
+57,2,1,Taupe Brown,#7A4456,#7A4456,Taupe Brown,2
+57,2,2,Slate Color,#34454C,#34454C,Slate Color,2
+58,2,1,Hay's Russet,#793327,#793327,Hay's Russet,2
+58,2,2,Sea Green,#00B49B,#00B49B,Sea Green,2
+59,2,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,2
+59,2,2,Citrine,#B09F36,#B09F36,Citrine,2
+60,2,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+60,2,2,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,2
+61,2,1,Light Green Yellow,#C7D14F,#C7D14F,Light Green Yellow,2
+61,2,2,Cotinga Purple,#501345,#501345,Cotinga Purple,2
+62,2,1,Yellow,#FFF200,#FFF200,Yellow,2
+62,2,2,Black,#111314,#111314,Black,2
+63,2,1,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,2
+63,2,2,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,2
+64,2,1,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,2
+64,2,2,Dark Soft Violet,#66629C,#66629C,Dark Soft Violet,2
+65,2,1,Sulphine Yellow,#C19F2C,#C19F2C,Sulphine Yellow,2
+65,2,2,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,2
+66,2,1,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,2
+66,2,2,Olive Green,#6B7140,#6B7140,Olive Green,2
+67,2,1,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,2
+67,2,2,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,2
+68,2,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,2
+68,2,2,Yellow,#FFF200,#FFF200,Yellow,2
+69,2,1,Warm Gray,#A1A39A,#A1A39A,Warm Gray,2
+69,2,2,Black,#111314,#111314,Black,2
+70,2,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,2
+70,2,2,Lincoln Green,#555832,#555832,Lincoln Green,2
+71,2,1,Pompeian Red,#AB2439,#AB2439,Pompeian Red,2
+71,2,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,2
+72,2,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,2
+72,2,2,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,2
+73,2,1,Pale Raw Umber,#71502F,#71502F,Pale Raw Umber,2
+73,2,2,Rainette Green,#8FA071,#8FA071,Rainette Green,2
+74,2,1,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,2
+74,2,2,Green Blue,#099197,#099197,Green Blue,2
+75,2,1,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,2
+75,2,2,Violet Blue,#40456A,#40456A,Violet Blue,2
+76,2,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+76,2,2,Warm Gray,#A1A39A,#A1A39A,Warm Gray,2
+77,2,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,2
+77,2,2,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,2
+78,2,1,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,2
+78,2,2,Venice Green,#62C6BF,#62C6BF,Venice Green,2
+79,2,1,Madder Brown,#762C19,#762C19,Madder Brown,2
+79,2,2,Green Blue,#099197,#099197,Green Blue,2
+80,2,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,2
+80,2,2,Light Mauve,#9A72AA,#9A72AA,Light Mauve,2
+81,2,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,2
+81,2,2,Warm Gray,#A1A39A,#A1A39A,Warm Gray,2
+82,2,1,Hay's Russet,#793327,#793327,Hay's Russet,2
+82,2,2,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,2
+83,2,1,Olive Buff,#C1C494,#C1C494,Olive Buff,2
+83,2,2,Violet Blue,#40456A,#40456A,Violet Blue,2
+84,2,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,2
+84,2,2,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,2
+85,2,1,Vinaceous Tawny,#C56127,#C56127,Vinaceous Tawny,2
+85,2,2,Antwerp Blue,#007190,#007190,Antwerp Blue,2
+86,2,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,2
+86,2,2,Sea Green,#00B49B,#00B49B,Sea Green,2
+87,2,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,2
+87,2,2,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,2
+88,2,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,2
+88,2,2,Blue,#006EB8,#006EB8,Blue,2
+89,2,1,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,2
+89,2,2,Violet Blue,#40456A,#40456A,Violet Blue,2
+90,2,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,2
+90,2,2,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,2
+91,2,1,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,2
+91,2,2,Orange Rufous,#C16B27,#C16B27,Orange Rufous,2
+92,2,1,Coral Red,#F58E84,#F58E84,Coral Red,2
+92,2,2,Benzol Green,#00978D,#00978D,Benzol Green,2
+93,2,1,Citrine,#B09F36,#B09F36,Citrine,2
+93,2,2,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,2
+94,2,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,2
+94,2,2,Dusky Green,#004F46,#004F46,Dusky Green,2
+95,2,1,Hay's Russet,#793327,#793327,Hay's Russet,2
+95,2,2,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,2
+96,2,1,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,2
+96,2,2,Olive,#837E31,#837E31,Olive,2
+97,2,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,2
+97,2,2,Etruscan Red,#C55347,#C55347,Etruscan Red,2
+98,2,1,Madder Brown,#762C19,#762C19,Madder Brown,2
+98,2,2,Violet Blue,#40456A,#40456A,Violet Blue,2
+99,2,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+99,2,2,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,2
+100,2,1,Buffy Citrine,#96874D,#96874D,Buffy Citrine,2
+100,2,2,Dull Blue Violet,#80719E,#80719E,Dull Blue Violet,2
+101,2,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,2
+101,2,2,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,2
+102,2,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,2
+102,2,2,Orange Rufous,#C16B27,#C16B27,Orange Rufous,2
+103,2,1,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,2
+103,2,2,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,2
+104,2,1,Carmine Red,#A62C37,#A62C37,Carmine Red,2
+104,2,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,2
+105,2,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,2
+105,2,2,Chromium Green,#719470,#719470,Chromium Green,2
+106,2,1,Antwerp Blue,#007190,#007190,Antwerp Blue,2
+106,2,2,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,2
+107,2,1,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,2
+107,2,2,Light Grayish Olive,#848061,#848061,Light Grayish Olive,2
+108,2,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,2
+108,2,2,Brick Red,#A84222,#A84222,Brick Red,2
+109,2,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+109,2,2,Blackish Olive,#42533E,#42533E,Blackish Olive,2
+110,2,1,Brown,#7C4226,#7C4226,Brown,2
+110,2,2,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,2
+111,2,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,2
+111,2,2,Yellow Green,#AFD472,#AFD472,Yellow Green,2
+112,2,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,2
+112,2,2,Black,#111314,#111314,Black,2
+113,2,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,2
+113,2,2,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,2
+114,2,1,Orange Yellow,#FCB315,#FCB315,Orange Yellow,2
+114,2,2,Antwerp Blue,#007190,#007190,Antwerp Blue,2
+115,2,1,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,2
+115,2,2,Peach Red,#F15A30,#F15A30,Peach Red,2
+116,2,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,2
+116,2,2,Blue Violet,#6450A1,#6450A1,Blue Violet,2
+117,2,1,Carmine,#CC1236,#CC1236,Carmine,2
+117,2,2,Black,#111314,#111314,Black,2
+118,2,1,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,2
+118,2,2,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,2
+119,2,1,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,2
+119,2,2,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,2
+120,2,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,2
+120,2,2,Pompeian Red,#AB2439,#AB2439,Pompeian Red,2
+121,3,1,Brown,#7C4226,#7C4226,Brown,3
+121,3,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+121,3,3,Lincoln Green,#555832,#555832,Lincoln Green,3
+122,3,1,Carmine,#CC1236,#CC1236,Carmine,3
+122,3,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,3
+122,3,3,Benzol Green,#00978D,#00978D,Benzol Green,3
+123,3,1,Coral Red,#F58E84,#F58E84,Coral Red,3
+123,3,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+123,3,3,Taupe Brown,#7A4456,#7A4456,Taupe Brown,3
+124,3,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,3
+124,3,2,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,3
+124,3,3,Olive Yellow,#A6A159,#A6A159,Olive Yellow,3
+125,3,1,Fawn,#D1B0A7,#D1B0A7,Fawn,3
+125,3,2,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,3
+125,3,3,Violet Blue,#40456A,#40456A,Violet Blue,3
+126,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+126,3,2,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,3
+126,3,3,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,3
+127,3,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,3
+127,3,2,Pistachio Green,#648F7B,#648F7B,Pistachio Green,3
+127,3,3,Dark Soft Violet,#66629C,#66629C,Dark Soft Violet,3
+128,3,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,3
+128,3,2,Venice Green,#62C6BF,#62C6BF,Venice Green,3
+128,3,3,Light Mauve,#9A72AA,#9A72AA,Light Mauve,3
+129,3,1,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,3
+129,3,2,Khaki / Tawny Olive,#BC892B,#BC892B,Khaki / Tawny Olive,3
+129,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+130,3,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,3
+130,3,2,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+130,3,3,Violet,#4F4086,#4F4086,Violet,3
+131,3,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,3
+131,3,2,English Red,#D96629,#D96629,English Red,3
+131,3,3,Peacock Blue,#00939B,#00939B,Peacock Blue,3
+132,3,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,3
+132,3,2,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+132,3,3,Citrine,#B09F36,#B09F36,Citrine,3
+133,3,1,Vandyke Red,#82241F,#82241F,Vandyke Red,3
+133,3,2,Citrine,#B09F36,#B09F36,Citrine,3
+133,3,3,Sea Green,#00B49B,#00B49B,Sea Green,3
+134,3,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,3
+134,3,2,Light Mauve,#9A72AA,#9A72AA,Light Mauve,3
+134,3,3,Red Violet,#59256A,#59256A,Red Violet,3
+135,3,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,3
+135,3,2,Cossack Green,#437742,#437742,Cossack Green,3
+135,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+136,3,1,Scarlet,#CB2F43,#CB2F43,Scarlet,3
+136,3,2,Dull Viridian Green,#009465,#009465,Dull Viridian Green,3
+136,3,3,Red Violet,#59256A,#59256A,Red Violet,3
+137,3,1,Etruscan Red,#C55347,#C55347,Etruscan Red,3
+137,3,2,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,3
+137,3,3,Pistachio Green,#648F7B,#648F7B,Pistachio Green,3
+138,3,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+138,3,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+138,3,3,Venice Green,#62C6BF,#62C6BF,Venice Green,3
+139,3,1,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+139,3,2,Deep Indigo,#051230,#051230,Deep Indigo,3
+139,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+140,3,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+140,3,2,Antwerp Blue,#007190,#007190,Antwerp Blue,3
+140,3,3,Slate Color,#34454C,#34454C,Slate Color,3
+141,3,1,Orange,#F37420,#F37420,Orange,3
+141,3,2,Yellow Green,#AFD472,#AFD472,Yellow Green,3
+141,3,3,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,3
+142,3,1,Hydrangea Red,#A94151,#A94151,Hydrangea Red,3
+142,3,2,Sulphine Yellow,#C19F2C,#C19F2C,Sulphine Yellow,3
+142,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+143,3,1,Blue,#006EB8,#006EB8,Blue,3
+143,3,2,Lilac,#B984AF,#B984AF,Lilac,3
+143,3,3,Warm Gray,#A1A39A,#A1A39A,Warm Gray,3
+144,3,1,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,3
+144,3,2,Orange,#F37420,#F37420,Orange,3
+144,3,3,Black,#111314,#111314,Black,3
+145,3,1,Brown,#7C4226,#7C4226,Brown,3
+145,3,2,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,3
+145,3,3,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,3
+146,3,1,Khaki / Tawny Olive,#BC892B,#BC892B,Khaki / Tawny Olive,3
+146,3,2,Deep Grayish Olive,#635A3A,#635A3A,Deep Grayish Olive,3
+146,3,3,Diamine Green,#1A7444,#1A7444,Diamine Green,3
+147,3,1,Spinel Red,#F27291,#F27291,Spinel Red,3
+147,3,2,Vandyke Red,#82241F,#82241F,Vandyke Red,3
+147,3,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+148,3,1,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,3
+148,3,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,3
+148,3,3,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,3
+149,3,1,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,3
+149,3,2,Orange,#F37420,#F37420,Orange,3
+149,3,3,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,3
+150,3,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,3
+150,3,2,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,3
+150,3,3,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,3
+151,3,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,3
+151,3,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,3
+151,3,3,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,3
+152,3,1,Etruscan Red,#C55347,#C55347,Etruscan Red,3
+152,3,2,Hay's Russet,#793327,#793327,Hay's Russet,3
+152,3,3,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,3
+153,3,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,3
+153,3,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,3
+153,3,3,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,3
+154,3,1,Carmine,#CC1236,#CC1236,Carmine,3
+154,3,2,Yellow,#FFF200,#FFF200,Yellow,3
+154,3,3,Blue,#006EB8,#006EB8,Blue,3
+155,3,1,Jasper Red,#EB5324,#EB5324,Jasper Red,3
+155,3,2,Benzol Green,#00978D,#00978D,Benzol Green,3
+155,3,3,Deep Indigo,#051230,#051230,Deep Indigo,3
+156,3,1,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,3
+156,3,2,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,3
+156,3,3,Violet,#4F4086,#4F4086,Violet,3
+157,3,1,Pansy Purple,#7D133A,#7D133A,Pansy Purple,3
+157,3,2,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,3
+157,3,3,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,3
+158,3,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+158,3,2,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,3
+158,3,3,Night Green,#87C540,#87C540,Night Green,3
+159,3,1,Khaki / Tawny Olive,#BC892B,#BC892B,Khaki / Tawny Olive,3
+159,3,2,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,3
+159,3,3,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,3
+160,3,1,Sulphine Yellow,#C19F2C,#C19F2C,Sulphine Yellow,3
+160,3,2,Pale Raw Umber,#71502F,#71502F,Pale Raw Umber,3
+160,3,3,Dark Medici Blue,#547076,#547076,Dark Medici Blue,3
+161,3,1,Brown,#7C4226,#7C4226,Brown,3
+161,3,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,3
+161,3,3,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,3
+162,3,1,Old Rose,#D46D7A,#D46D7A,Old Rose,3
+162,3,2,Rainette Green,#8FA071,#8FA071,Rainette Green,3
+162,3,3,Lilac,#B984AF,#B984AF,Lilac,3
+163,3,1,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,3
+163,3,2,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+163,3,3,Antwerp Blue,#007190,#007190,Antwerp Blue,3
+164,3,1,Red Orange,#DD4027,#DD4027,Red Orange,3
+164,3,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,3
+164,3,3,Violet,#4F4086,#4F4086,Violet,3
+165,3,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,3
+165,3,2,Spinel Red,#F27291,#F27291,Spinel Red,3
+165,3,3,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,3
+166,3,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,3
+166,3,2,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,3
+166,3,3,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,3
+167,3,1,Ecru,#C2AE93,#C2AE93,Ecru,3
+167,3,2,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,3
+167,3,3,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,3
+168,3,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+168,3,2,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,3
+168,3,3,Vernonia Purple,#8C4C62,#8C4C62,Vernonia Purple,3
+169,3,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,3
+169,3,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,3
+169,3,3,Warm Gray,#A1A39A,#A1A39A,Warm Gray,3
+170,3,1,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,3
+170,3,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,3
+170,3,3,Red Violet,#59256A,#59256A,Red Violet,3
+171,3,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,3
+171,3,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,3
+171,3,3,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,3
+172,3,1,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,3
+172,3,2,Antwerp Blue,#007190,#007190,Antwerp Blue,3
+172,3,3,Red Violet,#59256A,#59256A,Red Violet,3
+173,3,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+173,3,2,Madder Brown,#762C19,#762C19,Madder Brown,3
+173,3,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+174,3,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,3
+174,3,2,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,3
+174,3,3,Taupe Brown,#7A4456,#7A4456,Taupe Brown,3
+175,3,1,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,3
+175,3,2,Olive Buff,#C1C494,#C1C494,Olive Buff,3
+175,3,3,Blue Violet,#6450A1,#6450A1,Blue Violet,3
+176,3,1,Hermosa Pink,#F9C1CE,#F9C1CE,Hermosa Pink,3
+176,3,2,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,3
+176,3,3,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,3
+177,3,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,3
+177,3,2,Buffy Citrine,#96874D,#96874D,Buffy Citrine,3
+177,3,3,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,3
+178,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+178,3,2,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,3
+178,3,3,Green Blue,#099197,#099197,Green Blue,3
+179,3,1,Red Orange,#DD4027,#DD4027,Red Orange,3
+179,3,2,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+179,3,3,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,3
+180,3,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,3
+180,3,2,Light Mauve,#9A72AA,#9A72AA,Light Mauve,3
+180,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+181,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+181,3,2,Violet,#4F4086,#4F4086,Violet,3
+181,3,3,Cotinga Purple,#501345,#501345,Cotinga Purple,3
+182,3,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,3
+182,3,2,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,3
+182,3,3,Deep Indigo,#051230,#051230,Deep Indigo,3
+183,3,1,Deep Violet Plumbeous,#70727C,#70727C,Deep Violet Plumbeous,3
+183,3,2,Vernonia Purple,#8C4C62,#8C4C62,Vernonia Purple,3
+183,3,3,Red Violet,#59256A,#59256A,Red Violet,3
+184,3,1,Spinel Red,#F27291,#F27291,Spinel Red,3
+184,3,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+184,3,3,Light Grayish Olive,#848061,#848061,Light Grayish Olive,3
+185,3,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,3
+185,3,2,Etruscan Red,#C55347,#C55347,Etruscan Red,3
+185,3,3,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,3
+186,3,1,Hay's Russet,#793327,#793327,Hay's Russet,3
+186,3,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+186,3,3,Blue,#006EB8,#006EB8,Blue,3
+187,3,1,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,3
+187,3,2,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,3
+187,3,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,3
+188,3,1,Rainette Green,#8FA071,#8FA071,Rainette Green,3
+188,3,2,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+188,3,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,3
+189,3,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+189,3,2,Deep Slate Olive,#253122,#253122,Deep Slate Olive,3
+189,3,3,Venice Green,#62C6BF,#62C6BF,Venice Green,3
+190,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+190,3,2,English Red,#D96629,#D96629,English Red,3
+190,3,3,Black,#111314,#111314,Black,3
+191,3,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,3
+191,3,2,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,3
+191,3,3,Blue,#006EB8,#006EB8,Blue,3
+192,3,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,3
+192,3,2,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,3
+192,3,3,Deep Violet Plumbeous,#70727C,#70727C,Deep Violet Plumbeous,3
+193,3,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,3
+193,3,2,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,3
+193,3,3,Light Porcelain Green,#00908A,#00908A,Light Porcelain Green,3
+194,3,1,Jasper Red,#EB5324,#EB5324,Jasper Red,3
+194,3,2,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,3
+194,3,3,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,3
+195,3,1,Spinel Red,#F27291,#F27291,Spinel Red,3
+195,3,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,3
+195,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+196,3,1,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,3
+196,3,2,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,3
+196,3,3,Blue Violet,#6450A1,#6450A1,Blue Violet,3
+197,3,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,3
+197,3,2,Dark Soft Violet,#66629C,#66629C,Dark Soft Violet,3
+197,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+198,3,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,3
+198,3,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,3
+198,3,3,Green,#489B6E,#489B6E,Green,3
+199,3,1,Ocher Red,#AB544D,#AB544D,Ocher Red,3
+199,3,2,Light Brownish Olive,#806E4B,#806E4B,Light Brownish Olive,3
+199,3,3,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,3
+200,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+200,3,2,Olive Buff,#C1C494,#C1C494,Olive Buff,3
+200,3,3,Chromium Green,#719470,#719470,Chromium Green,3
+201,3,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,3
+201,3,2,Olive,#837E31,#837E31,Olive,3
+201,3,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,3
+202,3,1,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+202,3,2,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,3
+202,3,3,Slate Color,#34454C,#34454C,Slate Color,3
+203,3,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,3
+203,3,2,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,3
+203,3,3,Lincoln Green,#555832,#555832,Lincoln Green,3
+204,3,1,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,3
+204,3,2,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,3
+204,3,3,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,3
+205,3,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,3
+205,3,2,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,3
+205,3,3,Violet,#4F4086,#4F4086,Violet,3
+206,3,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,3
+206,3,2,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+206,3,3,Cinnamon Rufous,#C27544,#C27544,Cinnamon Rufous,3
+207,3,1,Sudan Brown,#A36752,#A36752,Sudan Brown,3
+207,3,2,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,3
+207,3,3,Black,#111314,#111314,Black,3
+208,3,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,3
+208,3,2,Green Blue,#099197,#099197,Green Blue,3
+208,3,3,Antwerp Blue,#007190,#007190,Antwerp Blue,3
+209,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+209,3,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,3
+209,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+210,3,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,3
+210,3,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,3
+210,3,3,Lincoln Green,#555832,#555832,Lincoln Green,3
+211,3,1,Apricot Orange,#F68C50,#F68C50,Apricot Orange,3
+211,3,2,Olive Yellow,#A6A159,#A6A159,Olive Yellow,3
+211,3,3,Deep Indigo,#051230,#051230,Deep Indigo,3
+212,3,1,Pompeian Red,#AB2439,#AB2439,Pompeian Red,3
+212,3,2,Orange Citrine,#986F2D,#986F2D,Orange Citrine,3
+212,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+213,3,1,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,3
+213,3,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,3
+213,3,3,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,3
+214,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+214,3,2,Sudan Brown,#A36752,#A36752,Sudan Brown,3
+214,3,3,Violet,#4F4086,#4F4086,Violet,3
+215,3,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,3
+215,3,2,Blue,#006EB8,#006EB8,Blue,3
+215,3,3,Eupatorium Purple,#BF5892,#BF5892,Eupatorium Purple,3
+216,3,1,Jasper Red,#EB5324,#EB5324,Jasper Red,3
+216,3,2,Green,#489B6E,#489B6E,Green,3
+216,3,3,Black,#111314,#111314,Black,3
+217,3,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,3
+217,3,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+217,3,3,Diamine Green,#1A7444,#1A7444,Diamine Green,3
+218,3,1,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,3
+218,3,2,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,3
+218,3,3,Deep Violet Plumbeous,#70727C,#70727C,Deep Violet Plumbeous,3
+219,3,1,Jasper Red,#EB5324,#EB5324,Jasper Red,3
+219,3,2,Chromium Green,#719470,#719470,Chromium Green,3
+219,3,3,Dusky Green,#004F46,#004F46,Dusky Green,3
+220,3,1,Pomegranate Purple,#B71F57,#B71F57,Pomegranate Purple,3
+220,3,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+220,3,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,3
+221,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+221,3,2,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+221,3,3,Black,#111314,#111314,Black,3
+222,3,1,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,3
+222,3,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,3
+222,3,3,Orange Rufous,#C16B27,#C16B27,Orange Rufous,3
+223,3,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,3
+223,3,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+223,3,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+224,3,1,Spinel Red,#F27291,#F27291,Spinel Red,3
+224,3,2,Dark Medici Blue,#547076,#547076,Dark Medici Blue,3
+224,3,3,Taupe Brown,#7A4456,#7A4456,Taupe Brown,3
+225,3,1,Carmine,#CC1236,#CC1236,Carmine,3
+225,3,2,Dusky Green,#004F46,#004F46,Dusky Green,3
+225,3,3,Dark Slate Purple,#704357,#704357,Dark Slate Purple,3
+226,3,1,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,3
+226,3,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,3
+226,3,3,Violet,#4F4086,#4F4086,Violet,3
+227,3,1,Hermosa Pink,#F9C1CE,#F9C1CE,Hermosa Pink,3
+227,3,2,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,3
+227,3,3,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,3
+228,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+228,3,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,3
+228,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+229,3,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,3
+229,3,2,Deep Slate Olive,#253122,#253122,Deep Slate Olive,3
+229,3,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,3
+230,3,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,3
+230,3,2,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,3
+230,3,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,3
+231,3,1,Cameo Pink,#E0B3B6,#E0B3B6,Cameo Pink,3
+231,3,2,Hay's Russet,#793327,#793327,Hay's Russet,3
+231,3,3,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,3
+232,3,1,Carmine,#CC1236,#CC1236,Carmine,3
+232,3,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,3
+232,3,3,Deep Indigo,#051230,#051230,Deep Indigo,3
+233,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+233,3,2,Buffy Citrine,#96874D,#96874D,Buffy Citrine,3
+233,3,3,Violet Blue,#40456A,#40456A,Violet Blue,3
+234,3,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,3
+234,3,2,Pale Raw Umber,#71502F,#71502F,Pale Raw Umber,3
+234,3,3,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,3
+235,3,1,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,3
+235,3,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,3
+235,3,3,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,3
+236,3,1,Khaki / Tawny Olive,#BC892B,#BC892B,Khaki / Tawny Olive,3
+236,3,2,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,3
+236,3,3,Purple Drab,#84565B,#84565B,Purple Drab,3
+237,3,1,Carmine Red,#A62C37,#A62C37,Carmine Red,3
+237,3,2,Madder Brown,#762C19,#762C19,Madder Brown,3
+237,3,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,3
+238,3,1,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,3
+238,3,2,Cotinga Purple,#501345,#501345,Cotinga Purple,3
+238,3,3,Warm Gray,#A1A39A,#A1A39A,Warm Gray,3
+239,3,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,3
+239,3,2,Pyrite Yellow,#CAB356,#CAB356,Pyrite Yellow,3
+239,3,3,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,3
+240,3,1,Fresh Color,#F6917E,#F6917E,Fresh Color,3
+240,3,2,Yellow,#FFF200,#FFF200,Yellow,3
+240,3,3,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,3
+241,4,1,Red Orange,#DD4027,#DD4027,Red Orange,4
+241,4,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+241,4,3,Isabella Color,#C5A56E,#C5A56E,Isabella Color,4
+241,4,4,Dark Medici Blue,#547076,#547076,Dark Medici Blue,4
+242,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+242,4,2,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+242,4,3,Diamine Green,#1A7444,#1A7444,Diamine Green,4
+242,4,4,Black,#111314,#111314,Black,4
+243,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+243,4,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,4
+243,4,3,Olive Green,#6B7140,#6B7140,Olive Green,4
+243,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+244,4,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,4
+244,4,2,Vinaceous Tawny,#C56127,#C56127,Vinaceous Tawny,4
+244,4,3,Andover Green,#6D7E77,#6D7E77,Andover Green,4
+244,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+245,4,1,Carmine Red,#A62C37,#A62C37,Carmine Red,4
+245,4,2,Oil Green,#819238,#819238,Oil Green,4
+245,4,3,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,4
+245,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+246,4,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,4
+246,4,2,Brick Red,#A84222,#A84222,Brick Red,4
+246,4,3,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+246,4,4,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,4
+247,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+247,4,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,4
+247,4,3,Benzol Green,#00978D,#00978D,Benzol Green,4
+247,4,4,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,4
+248,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+248,4,2,Khaki / Tawny Olive,#BC892B,#BC892B,Khaki / Tawny Olive,4
+248,4,3,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,4
+248,4,4,Dark Slate Purple,#704357,#704357,Dark Slate Purple,4
+249,4,1,Hay's Russet,#793327,#793327,Hay's Russet,4
+249,4,2,Ecru,#C2AE93,#C2AE93,Ecru,4
+249,4,3,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,4
+249,4,4,Dark Medici Blue,#547076,#547076,Dark Medici Blue,4
+250,4,1,Pyrite Yellow,#CAB356,#CAB356,Pyrite Yellow,4
+250,4,2,Peach Red,#F15A30,#F15A30,Peach Red,4
+250,4,3,Sea Green,#00B49B,#00B49B,Sea Green,4
+250,4,4,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+251,4,1,Red,#A72144,#A72144,Red,4
+251,4,2,Yellow,#FFF200,#FFF200,Yellow,4
+251,4,3,Diamine Green,#1A7444,#1A7444,Diamine Green,4
+251,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+252,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+252,4,2,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+252,4,3,Sulphine Yellow,#C19F2C,#C19F2C,Sulphine Yellow,4
+252,4,4,Green Blue,#099197,#099197,Green Blue,4
+253,4,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+253,4,2,Apricot Orange,#F68C50,#F68C50,Apricot Orange,4
+253,4,3,Cotinga Purple,#501345,#501345,Cotinga Purple,4
+253,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+254,4,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,4
+254,4,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+254,4,3,Olive,#837E31,#837E31,Olive,4
+254,4,4,Laelia Pink,#CA92A8,#CA92A8,Laelia Pink,4
+255,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+255,4,2,Pyrite Yellow,#CAB356,#CAB356,Pyrite Yellow,4
+255,4,3,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,4
+255,4,4,Black,#111314,#111314,Black,4
+256,4,1,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,4
+256,4,2,Orange,#F37420,#F37420,Orange,4
+256,4,3,Dull Viridian Green,#009465,#009465,Dull Viridian Green,4
+256,4,4,Black,#111314,#111314,Black,4
+257,4,1,Spectrum Red,#E31F26,#E31F26,Spectrum Red,4
+257,4,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,4
+257,4,3,Blue,#006EB8,#006EB8,Blue,4
+257,4,4,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+258,4,1,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,4
+258,4,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,4
+258,4,3,Olive,#837E31,#837E31,Olive,4
+258,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+259,4,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+259,4,2,Green Blue,#099197,#099197,Green Blue,4
+259,4,3,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,4
+259,4,4,Warm Gray,#A1A39A,#A1A39A,Warm Gray,4
+260,4,1,Old Rose,#D46D7A,#D46D7A,Old Rose,4
+260,4,2,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,4
+260,4,3,Glaucous Green,#B4CDC2,#B4CDC2,Glaucous Green,4
+260,4,4,Sea Green,#00B49B,#00B49B,Sea Green,4
+261,4,1,Red,#A72144,#A72144,Red,4
+261,4,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+261,4,3,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,4
+261,4,4,Warm Gray,#A1A39A,#A1A39A,Warm Gray,4
+262,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+262,4,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,4
+262,4,3,Citrine,#B09F36,#B09F36,Citrine,4
+262,4,4,Cossack Green,#437742,#437742,Cossack Green,4
+263,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+263,4,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,4
+263,4,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+263,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+264,4,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,4
+264,4,2,Red Orange,#DD4027,#DD4027,Red Orange,4
+264,4,3,Dark Greenish Glaucous,#B7C2A9,#B7C2A9,Dark Greenish Glaucous,4
+264,4,4,Cerulean Blue,#0093A5,#0093A5,Cerulean Blue,4
+265,4,1,Old Rose,#D46D7A,#D46D7A,Old Rose,4
+265,4,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,4
+265,4,3,Olive Yellow,#A6A159,#A6A159,Olive Yellow,4
+265,4,4,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,4
+266,4,1,Spectrum Red,#E31F26,#E31F26,Spectrum Red,4
+266,4,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,4
+266,4,3,Rainette Green,#8FA071,#8FA071,Rainette Green,4
+266,4,4,Benzol Green,#00978D,#00978D,Benzol Green,4
+267,4,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+267,4,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+267,4,3,Benzol Green,#00978D,#00978D,Benzol Green,4
+267,4,4,Blue,#006EB8,#006EB8,Blue,4
+268,4,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,4
+268,4,2,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+268,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+268,4,4,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+269,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+269,4,2,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,4
+269,4,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+269,4,4,Black,#111314,#111314,Black,4
+270,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+270,4,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+270,4,3,Olive Green,#6B7140,#6B7140,Olive Green,4
+270,4,4,Cossack Green,#437742,#437742,Cossack Green,4
+271,4,1,Pomegranate Purple,#B71F57,#B71F57,Pomegranate Purple,4
+271,4,2,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+271,4,3,Green Blue,#099197,#099197,Green Blue,4
+271,4,4,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,4
+272,4,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+272,4,2,Orange,#F37420,#F37420,Orange,4
+272,4,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+272,4,4,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,4
+273,4,1,Hermosa Pink,#F9C1CE,#F9C1CE,Hermosa Pink,4
+273,4,2,Pansy Purple,#7D133A,#7D133A,Pansy Purple,4
+273,4,3,Sudan Brown,#A36752,#A36752,Sudan Brown,4
+273,4,4,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,4
+274,4,1,Peach Red,#F15A30,#F15A30,Peach Red,4
+274,4,2,Dark Citrine,#8B835B,#8B835B,Dark Citrine,4
+274,4,3,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,4
+274,4,4,Light Mauve,#9A72AA,#9A72AA,Light Mauve,4
+275,4,1,Etruscan Red,#C55347,#C55347,Etruscan Red,4
+275,4,2,Ecru,#C2AE93,#C2AE93,Ecru,4
+275,4,3,Madder Brown,#762C19,#762C19,Madder Brown,4
+275,4,4,Taupe Brown,#7A4456,#7A4456,Taupe Brown,4
+276,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+276,4,2,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,4
+276,4,3,Yellow Green,#AFD472,#AFD472,Yellow Green,4
+276,4,4,Black,#111314,#111314,Black,4
+277,4,1,Spinel Red,#F27291,#F27291,Spinel Red,4
+277,4,2,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,4
+277,4,3,Olive,#837E31,#837E31,Olive,4
+277,4,4,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,4
+278,4,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+278,4,2,Olive Ocher,#D6B43E,#D6B43E,Olive Ocher,4
+278,4,3,Cossack Green,#437742,#437742,Cossack Green,4
+278,4,4,Dusky Green,#004F46,#004F46,Dusky Green,4
+279,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+279,4,2,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,4
+279,4,3,Ecru,#C2AE93,#C2AE93,Ecru,4
+279,4,4,Dark Tyrian Blue,#12354E,#12354E,Dark Tyrian Blue,4
+280,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+280,4,2,Lincoln Green,#555832,#555832,Lincoln Green,4
+280,4,3,Laelia Pink,#CA92A8,#CA92A8,Laelia Pink,4
+280,4,4,Taupe Brown,#7A4456,#7A4456,Taupe Brown,4
+281,4,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+281,4,2,Benzol Green,#00978D,#00978D,Benzol Green,4
+281,4,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+281,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+282,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+282,4,2,Maple,#C59F6B,#C59F6B,Maple,4
+282,4,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+282,4,4,Lilac,#B984AF,#B984AF,Lilac,4
+283,4,1,Ocher Red,#AB544D,#AB544D,Ocher Red,4
+283,4,2,Pale Burnt Lake,#802626,#802626,Pale Burnt Lake,4
+283,4,3,Chromium Green,#719470,#719470,Chromium Green,4
+283,4,4,Venice Green,#62C6BF,#62C6BF,Venice Green,4
+284,4,1,Eugenia Red A,#E2625E,#E2625E,Eugenia Red A,4
+284,4,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,4
+284,4,3,Sea Green,#00B49B,#00B49B,Sea Green,4
+284,4,4,Dusky Green,#004F46,#004F46,Dusky Green,4
+285,4,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,4
+285,4,2,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+285,4,3,Peach Red,#F15A30,#F15A30,Peach Red,4
+285,4,4,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+286,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+286,4,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,4
+286,4,3,Peacock Blue,#00939B,#00939B,Peacock Blue,4
+286,4,4,Violet Blue,#40456A,#40456A,Violet Blue,4
+287,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+287,4,2,Pyrite Yellow,#CAB356,#CAB356,Pyrite Yellow,4
+287,4,3,Pale King's Blue,#A7D4E4,#A7D4E4,Pale King's Blue,4
+287,4,4,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,4
+288,4,1,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+288,4,2,Sepia,#644B1E,#644B1E,Sepia,4
+288,4,3,Taupe Brown,#7A4456,#7A4456,Taupe Brown,4
+288,4,4,Black,#111314,#111314,Black,4
+289,4,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+289,4,2,Light Green Yellow,#C7D14F,#C7D14F,Light Green Yellow,4
+289,4,3,Violet Blue,#40456A,#40456A,Violet Blue,4
+289,4,4,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,4
+290,4,1,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,4
+290,4,2,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+290,4,3,Lincoln Green,#555832,#555832,Lincoln Green,4
+290,4,4,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+291,4,1,Light Green Yellow,#C7D14F,#C7D14F,Light Green Yellow,4
+291,4,2,Sea Green,#00B49B,#00B49B,Sea Green,4
+291,4,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+291,4,4,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,4
+292,4,1,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+292,4,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,4
+292,4,3,Isabella Color,#C5A56E,#C5A56E,Isabella Color,4
+292,4,4,Ecru,#C2AE93,#C2AE93,Ecru,4
+293,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+293,4,2,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+293,4,3,Artemisia Green,#709390,#709390,Artemisia Green,4
+293,4,4,Green,#489B6E,#489B6E,Green,4
+294,4,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+294,4,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+294,4,3,Cossack Green,#437742,#437742,Cossack Green,4
+294,4,4,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,4
+295,4,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+295,4,2,Yellow,#FFF200,#FFF200,Yellow,4
+295,4,3,Blue,#006EB8,#006EB8,Blue,4
+295,4,4,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,4
+296,4,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+296,4,2,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,4
+296,4,3,Pale Raw Umber,#71502F,#71502F,Pale Raw Umber,4
+296,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+297,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+297,4,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+297,4,3,Olive Green,#6B7140,#6B7140,Olive Green,4
+297,4,4,Violet Blue,#40456A,#40456A,Violet Blue,4
+298,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+298,4,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+298,4,3,Peach Red,#F15A30,#F15A30,Peach Red,4
+298,4,4,Black,#111314,#111314,Black,4
+299,4,1,Indian Lake,#C53C69,#C53C69,Indian Lake,4
+299,4,2,Vinaceous Cinnamon,#EEA78C,#EEA78C,Vinaceous Cinnamon,4
+299,4,3,Oil Green,#819238,#819238,Oil Green,4
+299,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+300,4,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,4
+300,4,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+300,4,3,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+300,4,4,Calamine Blue,#78CDD0,#78CDD0,Calamine Blue,4
+301,4,1,Spectrum Red,#E31F26,#E31F26,Spectrum Red,4
+301,4,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,4
+301,4,3,Rainette Green,#8FA071,#8FA071,Rainette Green,4
+301,4,4,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+302,4,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+302,4,2,Ecru,#C2AE93,#C2AE93,Ecru,4
+302,4,3,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+302,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+303,4,1,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,4
+303,4,2,Peach Red,#F15A30,#F15A30,Peach Red,4
+303,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+303,4,4,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,4
+304,4,1,Hay's Russet,#793327,#793327,Hay's Russet,4
+304,4,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+304,4,3,Dark Citrine,#8B835B,#8B835B,Dark Citrine,4
+304,4,4,Benzol Green,#00978D,#00978D,Benzol Green,4
+305,4,1,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,4
+305,4,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,4
+305,4,3,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,4
+305,4,4,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+306,4,1,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+306,4,2,Benzol Green,#00978D,#00978D,Benzol Green,4
+306,4,3,Dull Viridian Green,#009465,#009465,Dull Viridian Green,4
+306,4,4,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+307,4,1,Carmine,#CC1236,#CC1236,Carmine,4
+307,4,2,Grayish Lavender A,#B5B1D8,#B5B1D8,Grayish Lavender A,4
+307,4,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+307,4,4,Cotinga Purple,#501345,#501345,Cotinga Purple,4
+308,4,1,Fawn,#D1B0A7,#D1B0A7,Fawn,4
+308,4,2,Scarlet,#CB2F43,#CB2F43,Scarlet,4
+308,4,3,English Red,#D96629,#D96629,English Red,4
+308,4,4,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+309,4,1,Golden Yellow,#F3A257,#F3A257,Golden Yellow,4
+309,4,2,Apricot Orange,#F68C50,#F68C50,Apricot Orange,4
+309,4,3,Violet Blue,#40456A,#40456A,Violet Blue,4
+309,4,4,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,4
+310,4,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+310,4,2,Pinkish Cinnamon,#EEB480,#EEB480,Pinkish Cinnamon,4
+310,4,3,Olive,#837E31,#837E31,Olive,4
+310,4,4,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+311,4,1,Pompeian Red,#AB2439,#AB2439,Pompeian Red,4
+311,4,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+311,4,3,Dark Greenish Glaucous,#B7C2A9,#B7C2A9,Dark Greenish Glaucous,4
+311,4,4,Light Green Yellow,#C7D14F,#C7D14F,Light Green Yellow,4
+312,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+312,4,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+312,4,3,Artemisia Green,#709390,#709390,Artemisia Green,4
+312,4,4,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,4
+313,4,1,Carmine,#CC1236,#CC1236,Carmine,4
+313,4,2,Yellow,#FFF200,#FFF200,Yellow,4
+313,4,3,Diamine Green,#1A7444,#1A7444,Diamine Green,4
+313,4,4,Black,#111314,#111314,Black,4
+314,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+314,4,2,Hay's Russet,#793327,#793327,Hay's Russet,4
+314,4,3,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,4
+314,4,4,Dusky Madder Violet,#4E1D4C,#4E1D4C,Dusky Madder Violet,4
+315,4,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,4
+315,4,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+315,4,3,Golden Yellow,#F3A257,#F3A257,Golden Yellow,4
+315,4,4,Eupatorium Purple,#BF5892,#BF5892,Eupatorium Purple,4
+316,4,1,Vandyke Red,#82241F,#82241F,Vandyke Red,4
+316,4,2,Dull Viridian Green,#009465,#009465,Dull Viridian Green,4
+316,4,3,Violet,#4F4086,#4F4086,Violet,4
+316,4,4,Red Violet,#59256A,#59256A,Red Violet,4
+317,4,1,Light Pinkish Cinnamon,#FCC79B,#FCC79B,Light Pinkish Cinnamon,4
+317,4,2,Ecru,#C2AE93,#C2AE93,Ecru,4
+317,4,3,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+317,4,4,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+318,4,1,Light Brownish Olive,#806E4B,#806E4B,Light Brownish Olive,4
+318,4,2,Blackish Olive,#42533E,#42533E,Blackish Olive,4
+318,4,3,Dusky Green,#004F46,#004F46,Dusky Green,4
+318,4,4,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,4
+319,4,1,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+319,4,2,Apricot Yellow,#FFDD00,#FFDD00,Apricot Yellow,4
+319,4,3,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+319,4,4,Cossack Green,#437742,#437742,Cossack Green,4
+320,4,1,Coral Red,#F58E84,#F58E84,Coral Red,4
+320,4,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+320,4,3,Oil Green,#819238,#819238,Oil Green,4
+320,4,4,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,4
+321,4,1,Light Brown Drab,#B59392,#B59392,Light Brown Drab,4
+321,4,2,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+321,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+321,4,4,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,4
+322,4,1,Spectrum Red,#E31F26,#E31F26,Spectrum Red,4
+322,4,2,Brick Red,#A84222,#A84222,Brick Red,4
+322,4,3,Eupatorium Purple,#BF5892,#BF5892,Eupatorium Purple,4
+322,4,4,Blue Violet,#6450A1,#6450A1,Blue Violet,4
+323,4,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,4
+323,4,2,Citron Yellow,#B2B73E,#B2B73E,Citron Yellow,4
+323,4,3,Madder Brown,#762C19,#762C19,Madder Brown,4
+323,4,4,Black,#111314,#111314,Black,4
+324,4,1,Pompeian Red,#AB2439,#AB2439,Pompeian Red,4
+324,4,2,Olympic Blue,#5A82B3,#5A82B3,Olympic Blue,4
+324,4,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+324,4,4,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,4
+325,4,1,Eugenia Red B,#DA525D,#DA525D,Eugenia Red B,4
+325,4,2,Naples Yellow,#FBE6A0,#FBE6A0,Naples Yellow,4
+325,4,3,Yellow Ocher,#E2B540,#E2B540,Yellow Ocher,4
+325,4,4,Deep Slate Green,#112F2C,#112F2C,Deep Slate Green,4
+326,4,1,Sulphur Yellow,#F5ECC2,#F5ECC2,Sulphur Yellow,4
+326,4,2,Peach Red,#F15A30,#F15A30,Peach Red,4
+326,4,3,Yellow Green,#AFD472,#AFD472,Yellow Green,4
+326,4,4,Night Green,#87C540,#87C540,Night Green,4
+327,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+327,4,2,Raw Sienna,#BB7125,#BB7125,Raw Sienna,4
+327,4,3,Ecru,#C2AE93,#C2AE93,Ecru,4
+327,4,4,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,4
+328,4,1,Brick Red,#A84222,#A84222,Brick Red,4
+328,4,2,Apricot Orange,#F68C50,#F68C50,Apricot Orange,4
+328,4,3,Vandyke Brown,#4B3317,#4B3317,Vandyke Brown,4
+328,4,4,Light Porcelain Green,#00908A,#00908A,Light Porcelain Green,4
+329,4,1,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+329,4,2,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,4
+329,4,3,Cotinga Purple,#501345,#501345,Cotinga Purple,4
+329,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+330,4,1,Olive Buff,#C1C494,#C1C494,Olive Buff,4
+330,4,2,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+330,4,3,Salvia Blue,#97ACC8,#97ACC8,Salvia Blue,4
+330,4,4,Green Blue,#099197,#099197,Green Blue,4
+331,4,1,Indian Lake,#C53C69,#C53C69,Indian Lake,4
+331,4,2,Dull Violet Black,#1E0E3F,#1E0E3F,Dull Violet Black,4
+331,4,3,Light Mauve,#9A72AA,#9A72AA,Light Mauve,4
+331,4,4,Violet,#4F4086,#4F4086,Violet,4
+332,4,1,Coral Red,#F58E84,#F58E84,Coral Red,4
+332,4,2,Scarlet,#CB2F43,#CB2F43,Scarlet,4
+332,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+332,4,4,Dusky Green,#004F46,#004F46,Dusky Green,4
+333,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+333,4,2,Lemon Yellow,#F8ED43,#F8ED43,Lemon Yellow,4
+333,4,3,Cobalt Green,#96D1AA,#96D1AA,Cobalt Green,4
+333,4,4,Blue,#006EB8,#006EB8,Blue,4
+334,4,1,Seashell Pink,#FDD4BD,#FDD4BD,Seashell Pink,4
+334,4,2,Olive,#837E31,#837E31,Olive,4
+334,4,3,Yellow Green,#AFD472,#AFD472,Yellow Green,4
+334,4,4,Antwerp Blue,#007190,#007190,Antwerp Blue,4
+335,4,1,Vandyke Red,#82241F,#82241F,Vandyke Red,4
+335,4,2,Yellow Orange,#F99D1B,#F99D1B,Yellow Orange,4
+335,4,3,Violet,#4F4086,#4F4086,Violet,4
+335,4,4,Slate Color,#34454C,#34454C,Slate Color,4
+336,4,1,Eosine Pink,#F37F94,#F37F94,Eosine Pink,4
+336,4,2,Hay's Russet,#793327,#793327,Hay's Russet,4
+336,4,3,Pale Lemon Yellow,#FFEFAE,#FFEFAE,Pale Lemon Yellow,4
+336,4,4,Blackish Olive,#42533E,#42533E,Blackish Olive,4
+337,4,1,Vistoris Lake,#6D4145,#6D4145,Vistoris Lake,4
+337,4,2,Laelia Pink,#CA92A8,#CA92A8,Laelia Pink,4
+337,4,3,Violet Carmine,#713B4C,#713B4C,Violet Carmine,4
+337,4,4,Black,#111314,#111314,Black,4
+338,4,1,Carmine Red,#A62C37,#A62C37,Carmine Red,4
+338,4,2,Orange Yellow,#FCB315,#FCB315,Orange Yellow,4
+338,4,3,Dusky Green,#004F46,#004F46,Dusky Green,4
+338,4,4,Grayish Lavender B,#C0A9B3,#C0A9B3,Grayish Lavender B,4
+339,4,1,Ochraceous Salmon,#D8A37B,#D8A37B,Ochraceous Salmon,4
+339,4,2,English Red,#D96629,#D96629,English Red,4
+339,4,3,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,4
+339,4,4,Violet Blue,#40456A,#40456A,Violet Blue,4
+340,4,1,Peach Red,#F15A30,#F15A30,Peach Red,4
+340,4,2,Sea Green,#00B49B,#00B49B,Sea Green,4
+340,4,3,Neutral Gray,#B6BFC1,#B6BFC1,Neutral Gray,4
+340,4,4,Black,#111314,#111314,Black,4
+341,4,1,Grenadine Pink,#F48067,#F48067,Grenadine Pink,4
+341,4,2,Cossack Green,#437742,#437742,Cossack Green,4
+341,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+341,4,4,Light Glaucous Blue,#A5C8D1,#A5C8D1,Light Glaucous Blue,4
+342,4,1,Corinthian Pink,#F8B6BA,#F8B6BA,Corinthian Pink,4
+342,4,2,Cream Yellow,#FDBF68,#FDBF68,Cream Yellow,4
+342,4,3,Orange Citrine,#986F2D,#986F2D,Orange Citrine,4
+342,4,4,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+343,4,1,Burnt Sienna,#AE5224,#AE5224,Burnt Sienna,4
+343,4,2,Ivory Buff,#EBD3A2,#EBD3A2,Ivory Buff,4
+343,4,3,Deep Grayish Olive,#635A3A,#635A3A,Deep Grayish Olive,4
+343,4,4,Vandar Poel's Blue,#064F6E,#064F6E,Vandar Poel's Blue,4
+344,4,1,Cinnamon Buff,#FDC57E,#FDC57E,Cinnamon Buff,4
+344,4,2,Deep Lyons Blue,#1C4286,#1C4286,Deep Lyons Blue,4
+344,4,3,Aconite Violet,#A36AA5,#A36AA5,Aconite Violet,4
+344,4,4,Black,#111314,#111314,Black,4
+345,4,1,Hay's Russet,#793327,#793327,Hay's Russet,4
+345,4,2,Nile Blue,#BCE4E5,#BCE4E5,Nile Blue,4
+345,4,3,Venice Green,#62C6BF,#62C6BF,Venice Green,4
+345,4,4,Blue Violet,#6450A1,#6450A1,Blue Violet,4
+346,4,1,Rosolane Purple,#B73F74,#B73F74,Rosolane Purple,4
+346,4,2,Turquoise Green,#B5DECC,#B5DECC,Turquoise Green,4
+346,4,3,Light Green Yellow,#C7D14F,#C7D14F,Light Green Yellow,4
+346,4,4,Andover Green,#6D7E77,#6D7E77,Andover Green,4
+347,4,1,Olive Yellow,#A6A159,#A6A159,Olive Yellow,4
+347,4,2,Sea Green,#00B49B,#00B49B,Sea Green,4
+347,4,3,Helvetia Blue,#005B8D,#005B8D,Helvetia Blue,4
+347,4,4,Lilac,#B984AF,#B984AF,Lilac,4
+348,4,1,Olive Buff,#C1C494,#C1C494,Olive Buff,4
+348,4,2,Cossack Green,#437742,#437742,Cossack Green,4
+348,4,3,Deep Slate Olive,#253122,#253122,Deep Slate Olive,4
+348,4,4,Cotinga Purple,#501345,#501345,Cotinga Purple,4
