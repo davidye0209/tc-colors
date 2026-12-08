@@ -1,6 +1,7 @@
 """Merge Wada colors + combos into colors_db.js. Run with a python that has opencc:
    /tmp/venv_oc/bin/python scripts/build_wada_db.py   (from repo root)"""
 import json,csv,colorsys,math,collections,os,opencc
+from pypinyin import lazy_pinyin, pinyin   # pip install pypinyin (in /tmp/venv_oc)
 ROOT=os.getcwd()
 # ---- load existing db
 src=open('colors_db.js',encoding='utf-8').read()
@@ -51,7 +52,9 @@ new=[];review=[]
 for r in cols:
     h=r['hex'].upper();ht=hant(r['japanese']);hs=t2s.convert(ht)
     if int(r['num']) in NAME_OVERRIDE: ht,hs=NAME_OVERRIDE[int(r['num'])]   # user-specified Chinese names
-    e={'nameHans':hs,'nameHant':ht,'namePy':'','categoryHans':'和田','categoryHant':'和田','term':'','hex':h,
+    py=' '.join(lazy_pinyin(hs,v_to_u=False)).upper()
+    if hs.endswith('色'): py=py.rsplit(' ',1)[0]+' SE'   # 褪色 would read shai; names always use se   # same style as old entries: upper case, space-separated, no tones, lv not lü
+    e={'nameHans':hs,'nameHant':ht,'namePy':py,'categoryHans':'和田','categoryHant':'和田','term':'','hex':h,
        'rgb':dict(zip('rgb',rgb(h))),'hsl':hsl(h),'hue':hue_of(h),'fiveElements':'',
        'sentenceHans':'','sentenceHant':'','authorHans':'','authorHant':'','sentenceFromHans':'','sentenceFromHant':'',
        'fontColor':'#2F2F2F' if lum(h)>0.45 else '#FFFFFF',
@@ -60,7 +63,7 @@ for r in cols:
     if float(n['nn_dE00'])<3:e['dupOf']=n['nn_old_hex'].upper()
     new.append(e)
     odd=[c for c in ht if c not in corpus]
-    review.append([r['num'],r['japanese'],ht,hs,' '.join(odd),'changed' if ht!=r['japanese'] else ''])
+    review.append([r['num'],r['japanese'],ht,hs,' '.join(odd),'changed' if ht!=r['japanese'] else '',py])
 hexes={o['hex'].upper() for o in old}
 assert not any(e['hex'] in hexes for e in new),'exact hex clash with old set'
 combos=[]
@@ -72,6 +75,6 @@ import re
 head=re.sub(r'Total: [^\n]*','Total: %d colors (%d from the 24 Solar Terms + %d Wada)'%(len(allc),len(old),len(new)),head,count=1)
 out=head+json.dumps(allc,ensure_ascii=False,indent=2)+tail.rstrip('\n')+MARK+' = '+json.dumps(combos,ensure_ascii=False)+';\n'
 open('colors_db.js','w',encoding='utf-8').write(out)
-w=csv.writer(open('sanzo/name_review.csv','w',newline='',encoding='utf-8'));w.writerow(['num','japanese','nameHant','nameHans','chars_not_in_old_corpus','changed']);w.writerows(review)
+w=csv.writer(open('sanzo/name_review.csv','w',newline='',encoding='utf-8'));w.writerow(['num','japanese','nameHant','nameHans','chars_not_in_old_corpus','changed','namePy']);w.writerows(review)
 print(len(old),'old +',len(new),'wada; combos',len(combos),'; dupOf',sum('dupOf' in e for e in new))
 print('hue',collections.Counter(e['hue'] for e in new));print('font dark text',sum(e['fontColor']=='#2F2F2F' for e in new))
