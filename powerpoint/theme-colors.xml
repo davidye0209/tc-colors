@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrScheme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="中日传统色">
+  <a:dk1><a:srgbClr val="1E2732"/></a:dk1>
+  <a:lt1><a:srgbClr val="FFFFFF"/></a:lt1>
+  <a:dk2><a:srgbClr val="C12C1F"/></a:dk2>
+  <a:lt2><a:srgbClr val="EA5514"/></a:lt2>
+  <a:accent1><a:srgbClr val="6A5B6D"/></a:accent1>
+  <a:accent2><a:srgbClr val="91828F"/></a:accent2>
+  <a:accent3><a:srgbClr val="3271AE"/></a:accent3>
+  <a:accent4><a:srgbClr val="4C8045"/></a:accent4>
+  <a:accent5><a:srgbClr val="C67915"/></a:accent5>
+  <a:accent6><a:srgbClr val="3D8E86"/></a:accent6>
+  <a:hlink><a:srgbClr val="3271AE"/></a:hlink>
+  <a:folHlink><a:srgbClr val="6A5B6D"/></a:folHlink>
+</a:clrScheme>

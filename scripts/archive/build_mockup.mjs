@@ -1,4 +1,4 @@
-// Usage (repo root): node scripts/build_mockup.mjs  ->  mockups/palettes.html (self-contained, gitignored)
+// Usage (repo root): node scripts/archive/build_mockup.mjs  ->  mockups/palettes.html (self-contained, gitignored)
 // Shows legacy vs current engine palettes for any anchor, plus Wada combos. Re-run after editing js/palette-engine.js.
 import fs from "node:fs";
 import { execSync } from "node:child_process";
